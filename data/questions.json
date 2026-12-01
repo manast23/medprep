@@ -134,7 +134,7 @@
       "Inhibition of tubular creatinine secretion without true GFR change"
     ],
     "correct": 4,
-    "explanation": "Trimethoprim blocks the organic cation transporter in the proximal tubule, inhibiting tubular secretion of creatinine. This raises serum creatinine without any reduction in GFR — a pseudocreatininaemia. Cystatin C would remain unchanged, confirming preserved glomerular function. This is a well-recognised benign effect not to be confused with nephrotoxicity.",
+    "explanation": "Trimethoprim blocks the organic cation transporter in the proximal tubule, inhibiting tubular secretion of creatinine and raising serum creatinine without any true fall in GFR (a pseudo-elevation). Cystatin C would remain unchanged, confirming preserved glomerular function. The normal urinalysis without casts or proteinuria argues against interstitial nephritis, crystal obstruction or glomerular toxicity, so this is a benign effect that should not be mistaken for nephrotoxicity.",
     "reference": "Ganong's Review of Medical Physiology, 26th ed. — Chapter 38, Renal Function",
     "cognitive_level": "applying",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK513232/"
@@ -194,7 +194,7 @@
       "Carbidopa crossing the BBB and directly activating receptors"
     ],
     "correct": 2,
-    "explanation": "Levodopa-induced dyskinesias result from pulsatile, non-physiological dopamine receptor stimulation in the striatum, leading to receptor hypersensitivity and maladaptive changes in basal ganglia circuitry. Peak-dose dyskinesias correlate with maximum plasma levodopa levels — explaining the afternoon pattern after a morning dose.",
+    "explanation": "Levodopa-induced dyskinesias arise from pulsatile, non-physiological dopamine receptor stimulation in the striatum, causing receptor hypersensitivity and maladaptive changes in basal ganglia circuitry. Peak-dose dyskinesias track maximal plasma levodopa levels, which explains the worsening in the afternoon after a morning dose. They are not due to MAO-B inhibition or serotonin syndrome, and carbidopa does not cross the blood-brain barrier.",
     "reference": "Ganong's Review of Medical Physiology, 26th ed. — Chapter 14, Basal Ganglia",
     "cognitive_level": "applying",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK554552/"
@@ -2132,7 +2132,7 @@
       "Rapid influx of Na⁺ through fast channels"
     ],
     "correct": 0,
-    "explanation": "Phase 2 (plateau) is unique to cardiac muscle. After the initial rapid depolarization (Na⁺ influx), L-type (long-lasting) voltage-gated Ca²⁺ channels open. The slow inward Ca²⁺ current balances outward K⁺ currents, sustaining the plateau. This prolonged depolarization triggers Ca²⁺-induced Ca²⁺ release from the SR and is essential for excitation-contraction coupling. The long refractory period this creates prevents tetanus.",
+    "explanation": "Phase 2 is a characteristic feature of cardiac muscle: after the initial Na⁺-driven depolarisation, L-type (long-lasting) voltage-gated Ca²⁺ channels open, and the slow inward Ca²⁺ current balances outward K⁺ currents to sustain the plateau. This Ca²⁺ entry triggers Ca²⁺-induced Ca²⁺ release from the SR for excitation-contraction coupling, and the long refractory period it creates prevents tetanus. Fast Na⁺ channels inactivate after phase 0, so they cannot maintain the plateau.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 10, Rhythmical Excitation of the Heart",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK572070/"
@@ -2151,7 +2151,7 @@
       "Reduced antidiuretic hormone secretion from the posterior pituitary"
     ],
     "correct": 1,
-    "explanation": "In low-output states, reduced renal perfusion activates the RAAS. Renin converts angiotensinogen to angiotensin I → ACE converts it to angiotensin II, a potent vasoconstrictor. This raises SVR, maintaining MAP (= CO × SVR) despite reduced CO. Angiotensin II also stimulates aldosterone, promoting Na⁺/water retention to increase preload. In the short term this is compensatory; chronically it worsens cardiac remodeling — the rationale for ACE inhibitors in heart failure.",
+    "explanation": "In low-output states, reduced renal perfusion activates the RAAS, and angiotensin II is a potent vasoconstrictor that raises SVR, maintaining MAP (= CO × SVR) despite reduced CO. Angiotensin II also stimulates aldosterone, promoting Na⁺ and water retention to increase preload. This is compensatory in the short term but worsens cardiac remodelling chronically, which is the rationale for ACE inhibitors, whereas heart failure features increased sympathetic and reduced parasympathetic tone, the opposite of the other options.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 22, Cardiac Failure",
     "cognitive_level": "applying",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK430873/"
@@ -2170,7 +2170,7 @@
       "Increase fourfold"
     ],
     "correct": 2,
-    "explanation": "Poiseuille's law: R = 8ηL / πr⁴. Resistance is inversely proportional to the fourth power of the radius. If r is halved (r → r/2), then r⁴ → r⁴/16, so resistance increases by a factor of 16. This explains why small-vessel disease (e.g., arteriolar constriction, atherosclerosis) has a dramatically disproportionate effect on vascular resistance and blood pressure.",
+    "explanation": "Poiseuille's law gives R = 8ηL / πr⁴, so resistance is inversely proportional to the fourth power of the radius. Halving the radius (r → r/2) makes r⁴ one-sixteenth as large, so resistance increases sixteenfold. This is why small reductions in vessel radius, as in arteriolar constriction or atherosclerosis, have a disproportionate effect on vascular resistance and blood pressure.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 14, Overview of the Circulation; Biophysics of Pressure, Flow, and Resistance",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK554380/"
@@ -2189,7 +2189,7 @@
       "Increased sympathetic discharge causing tachycardia and vasoconstriction"
     ],
     "correct": 3,
-    "explanation": "On standing, venous pooling in the lower limbs reduces venous return and CO, dropping arterial pressure. Carotid sinus and aortic arch baroreceptors detect reduced stretch and decrease afferent firing to the NTS in the medulla. This disinhibits sympathetic outflow and inhibits parasympathetic tone → increased HR (chronotropy), increased contractility (inotropy), and arteriolar/venous vasoconstriction. This orthostatic reflex typically restores BP within seconds. Failure of this reflex = orthostatic hypotension.",
+    "explanation": "On standing, venous pooling reduces venous return and cardiac output, dropping arterial pressure. Reduced stretch at the carotid sinus and aortic arch baroreceptors lowers afferent firing to the NTS, disinhibiting sympathetic outflow and withdrawing parasympathetic tone, which raises heart rate and contractility and causes arteriolar and venous vasoconstriction. This reflex restores BP within seconds, and its failure causes orthostatic hypotension, whereas carotid body chemoreceptors respond to O₂ and CO₂ rather than this pressure change.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 18, Nervous Regulation of the Circulation and Rapid Control of Arterial Pressure",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK448192/"
@@ -2208,7 +2208,7 @@
       "Aortic valve opens as ventricular pressure exceeds aortic pressure"
     ],
     "correct": 0,
-    "explanation": "After mitral valve closure, the ventricle contracts against a closed aortic valve. Volume stays constant while pressure rises rapidly until it exceeds aortic diastolic pressure (~80 mmHg), at which point the aortic valve opens.",
+    "explanation": "After mitral valve closure the ventricle contracts against a closed aortic valve, so volume stays constant while pressure rises rapidly. Once ventricular pressure exceeds aortic diastolic pressure (~80 mmHg) the aortic valve opens and ejection begins. Mitral opening with filling belongs to diastole, and falling ventricular volume marks ejection, not isovolumetric contraction.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 9, The Cardiac Cycle",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK459327/"
@@ -2227,7 +2227,7 @@
       "Isovolumetric relaxation"
     ],
     "correct": 1,
-    "explanation": "Systolic myocardial compression nearly obliterates left coronary flow. During diastole, the relaxed myocardium allows perfusion driven by aortic diastolic pressure. The right coronary, less compressed, flows throughout the cycle. This is why tachycardia (shortened diastole) risks subendocardial ischemia.",
+    "explanation": "Systolic myocardial compression nearly obliterates left coronary flow, so most left coronary perfusion occurs in diastole, driven by aortic diastolic pressure across the relaxed myocardium. The right coronary artery is less compressed and flows throughout the cycle. Tachycardia shortens diastole, which is why it risks subendocardial ischaemia.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 21, Coronary Circulation and Ischemic Heart Disease",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK482413/"
@@ -2246,7 +2246,7 @@
       "140 mmHg"
     ],
     "correct": 1,
-    "explanation": "MAP ≈ DBP + 1/3(PP) = 100 + 1/3(60) = 100 + 20 = 120 mmHg. MAP reflects average perfusion pressure and is a better indicator of organ perfusion than systolic BP alone.",
+    "explanation": "MAP ≈ DBP + 1/3 (pulse pressure) = 100 + 1/3 (60) = 100 + 20 = 120 mmHg. MAP reflects average perfusion pressure over the cardiac cycle and is a better indicator of organ perfusion than systolic BP alone. Averaging systolic and diastolic pressure (130 mmHg) overestimates it, because diastole occupies about two-thirds of the cycle at normal heart rates.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 15, Vascular Distensibility and Functions of the Arterial and Venous Systems",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK482189/"
@@ -2284,7 +2284,7 @@
       "Distributive shock — decreased SVR"
     ],
     "correct": 0,
-    "explanation": "Trauma with the above picture = hemorrhagic (hypovolemic) shock. Blood loss → ↓venous return → ↓preload → ↓CO → compensatory tachycardia and vasoconstriction (cold, clammy skin). Reduced renal perfusion → oliguria. Primary defect is decreased preload, distinguishing it from cardiogenic (pump failure) or distributive (sepsis, vasodilation) shock.",
+    "explanation": "Trauma with hypotension, tachycardia, cold clammy skin and oliguria is hemorrhagic (hypovolemic) shock, in which blood loss reduces venous return and preload and so lowers cardiac output. The tachycardia and vasoconstriction (cold, clammy skin) are compensatory, and reduced renal perfusion causes oliguria. The primary defect is decreased preload, unlike cardiogenic shock (pump failure) or distributive shock (vasodilation, as in sepsis).",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 24, Circulatory Shock and Its Treatment",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK513297/"
@@ -2303,7 +2303,7 @@
       "Capillary hydrostatic pressure exceeds plasma oncotic pressure"
     ],
     "correct": 3,
-    "explanation": "Capillary HP drives fluid out; plasma oncotic pressure draws it in. When HP > oncotic pressure, net filtration into interstitium occurs. At the venous end, oncotic pressure dominates, reabsorbing fluid. Excess is returned via lymphatics. Disruption → edema.",
+    "explanation": "Capillary hydrostatic pressure drives fluid out of the capillary while plasma oncotic pressure draws it in, so net filtration occurs when hydrostatic pressure exceeds plasma oncotic pressure. At the venous end oncotic pressure dominates and fluid is reabsorbed, with the excess returned by lymphatics. Oncotic pressure exceeding hydrostatic pressure would favour reabsorption rather than filtration, and disruption of these forces or of lymphatic flow causes oedema.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 16, Microcirculation and Lymphatic System",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK537065/"
@@ -2322,7 +2322,7 @@
       "Decreased contractility from ischemia"
     ],
     "correct": 0,
-    "explanation": "Aortic stenosis creates fixed outflow obstruction → chronic pressure overload → LV wall stress increases → concentric hypertrophy (↑wall thickness, normal cavity size) to normalize wall stress per Laplace's law. Volume overload (e.g., AR, MR) causes eccentric hypertrophy instead.",
+    "explanation": "Aortic stenosis creates a fixed outflow obstruction, so chronic pressure overload raises LV wall stress and causes concentric hypertrophy (increased wall thickness, normal cavity size) that normalises wall stress according to Laplace's law. The slow-rising pulse, carotid-radiating systolic murmur and concentric LVH identify this pattern. Volume overload, as in aortic or mitral regurgitation, causes eccentric hypertrophy instead.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 22, Cardiac Failure",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK557534/"
@@ -2360,7 +2360,7 @@
       "Increased pulmonary capillary hydrostatic pressure"
     ],
     "correct": 3,
-    "explanation": "LV failure → ↑LVEDP → ↑pulmonary venous pressure → ↑pulmonary capillary HP. When it exceeds oncotic pressure (~25 mmHg), fluid floods the alveoli. Pink froth = fluid + red cells. Treated with diuretics, vasodilators, and positioning.",
+    "explanation": "LV failure raises LVEDP and pulmonary venous pressure, increasing pulmonary capillary hydrostatic pressure. When this exceeds the plasma oncotic pressure (~25 mmHg), fluid floods the alveoli, and the pink froth is fluid mixed with red cells. Cardiogenic pulmonary oedema is a hydrostatic problem rather than one of reduced oncotic pressure or lymphatic obstruction, and it is treated with diuretics, vasodilators and positioning.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 38, Pulmonary Edema",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK557611/"
@@ -2506,7 +2506,7 @@
       "Dopamine"
     ],
     "correct": 1,
-    "explanation": "Acetylcholine is released from motor nerve terminals at the NMJ, binds nicotinic ACh receptors on the motor end plate, causing Na⁺ influx and end plate potential, triggering muscle contraction. ACh is also used at all autonomic ganglia and parasympathetic end organs.",
+    "explanation": "Acetylcholine is released from motor nerve terminals at the NMJ and binds nicotinic ACh receptors on the motor end plate, causing Na⁺ influx, an end plate potential and muscle contraction. ACh is also the transmitter at all autonomic ganglia and parasympathetic end organs. Norepinephrine, serotonin and dopamine are not the transmitters at the skeletal muscle NMJ.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 7, Excitation of Skeletal Muscle",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK470413/"
@@ -2560,7 +2560,7 @@
       "Degeneration of dopaminergic neurons in the substantia nigra pars compacta"
     ],
     "correct": 3,
-    "explanation": "Parkinson's disease results from loss of dopaminergic neurons in the substantia nigra pars compacta, reducing dopamine in the striatum, imbalancing direct and indirect pathways, causing excessive thalamic inhibition and reduced cortical activation — bradykinesia, rigidity, resting tremor. Option D describes Huntington's disease.",
+    "explanation": "Parkinson's disease results from loss of dopaminergic neurons in the substantia nigra pars compacta, reducing striatal dopamine. This imbalances the direct and indirect pathways, causing excessive thalamic inhibition and reduced cortical activation, which produces bradykinesia, rigidity and resting tremor. Caudate degeneration with huntingtin accumulation is Huntington's disease, and Purkinje cell loss causes cerebellar ataxia rather than this picture.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 57, The Cerebellum and Basal Ganglia",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK536995/"
@@ -2578,7 +2578,7 @@
       "Beta waves (>13 Hz)"
     ],
     "correct": 0,
-    "explanation": "Delta waves (<4 Hz, high amplitude) characterize Stage N3 (deep NREM sleep). Alpha = relaxed wakefulness with eyes closed. Beta = active thinking/REM sleep. Theta = light sleep/drowsiness. Deep sleep is when growth hormone is secreted and memory consolidation occurs.",
+    "explanation": "Delta waves (<4 Hz, high amplitude) characterise Stage N3 (deep NREM sleep), when growth hormone is secreted and memory consolidation occurs. Alpha waves (8–13 Hz) mark relaxed wakefulness with eyes closed, and theta waves (4–8 Hz) mark light sleep or drowsiness. Beta waves (>13 Hz) occur during active thinking and in REM sleep.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 60, Sleep, Brain Waves, Epilepsy, Psychoses",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK526132/"
@@ -2632,7 +2632,7 @@
       "M2 muscarinic — SA node — decreased heart rate"
     ],
     "correct": 3,
-    "explanation": "M2 muscarinic receptors at the SA node mediate vagal bradycardia via increased K⁺ conductance and hyperpolarization. α1 causes vasoconstriction. β2 causes vasodilation and bronchodilation. Nicotinic receptors are at autonomic ganglia and the NMJ, not parasympathetic end organs.",
+    "explanation": "M2 muscarinic receptors at the SA node mediate vagal bradycardia by increasing K⁺ conductance and hyperpolarising the pacemaker cells. The other pairings are wrong because α1 receptors cause vasoconstriction rather than increased heart rate, and β2 receptors cause vasodilation and bronchodilation. Nicotinic receptors are found at autonomic ganglia and the NMJ, not at parasympathetic end organs.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 61, Autonomic Nervous System",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK553130/"
@@ -2668,7 +2668,7 @@
       "L4"
     ],
     "correct": 0,
-    "explanation": "L5 dermatome covers the lateral calf, dorsum of foot, and great toe. L4 covers the medial calf and medial foot. S1 covers the posterior calf, lateral foot, and small toe. The distribution described is classic L5 radiculopathy, often from L4/L5 disc herniation.",
+    "explanation": "The L5 dermatome covers the lateral calf, dorsum of the foot and great toe, so pain radiating down the posterior thigh, lateral calf and dorsum of the foot is classic L5 radiculopathy, often from L4/L5 disc herniation. L4 covers the medial calf and medial foot, and S1 covers the posterior calf, lateral foot and small toe. L3 supplies the anterior thigh and knee, so it does not fit this distribution.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 48, Somatic Sensations",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK560878/"
@@ -2686,7 +2686,7 @@
       "Functional residual capacity"
     ],
     "correct": 3,
-    "explanation": "FRC = ERV + RV. Residual volume cannot be exhaled and therefore cannot be measured by spirometry. FRC requires helium dilution, nitrogen washout, or body plethysmography. All other standard lung volumes and capacities that do not include RV can be measured by spirometry.",
+    "explanation": "FRC = ERV + RV, and residual volume cannot be exhaled, so FRC cannot be measured by spirometry alone. It requires helium dilution, nitrogen washout or body plethysmography. Tidal volume, IRV and ERV can all be measured directly by spirometry because none of them includes residual volume.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 37, Pulmonary Ventilation",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK500007/"
@@ -2704,7 +2704,7 @@
       "Decreased temperature"
     ],
     "correct": 0,
-    "explanation": "Right shift = decreased Hb affinity for O₂ = more O₂ released to tissues (Bohr effect). Caused by increased 2,3-DPG, CO₂, H⁺ (decreased pH), and temperature. Left shift = increased affinity = fetal Hb, hypothermia, decreased CO₂, alkalosis. 2,3-DPG rises in chronic hypoxia and anemia as a compensatory mechanism.",
+    "explanation": "A right shift means decreased Hb affinity for O₂ and more O₂ release to tissues (the Bohr effect), and it is caused by increased 2,3-DPG, CO₂, H⁺ (decreased pH) and temperature. 2,3-DPG rises in chronic hypoxia and anaemia as a compensatory mechanism. Increased pH, decreased PCO₂ and decreased temperature all shift the curve left, as does fetal Hb, increasing O₂ affinity.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 41, Transport of Oxygen and Carbon Dioxide",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK499818/"
@@ -2722,7 +2722,7 @@
       "Restrictive lung disease with reduced compliance"
     ],
     "correct": 2,
-    "explanation": "FEV1/FVC <0.70 = obstructive pattern. Increased TLC and RV indicate air trapping from loss of elastic recoil (emphysema) and dynamic airway collapse. Chronic productive cough indicates chronic bronchitis. Together = COPD. Restrictive disease shows reduced TLC with normal or increased FEV1/FVC.",
+    "explanation": "An FEV1/FVC below 0.70 indicates an obstructive pattern, and the increased TLC and RV reflect air trapping from loss of elastic recoil (emphysema) and dynamic airway collapse. The chronic productive cough indicates chronic bronchitis, and together these define COPD. Restrictive disease instead shows reduced TLC with a normal or increased FEV1/FVC.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 42, Respiratory Insufficiency",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK559281/"
@@ -2740,7 +2740,7 @@
       "Decreased CSF pH"
     ],
     "correct": 2,
-    "explanation": "Central chemoreceptors in the medulla are exquisitely sensitive to CO₂/H⁺. Rising PaCO₂ causes CO₂ to cross the BBB, forming carbonic acid, decreasing CSF pH and stimulating ventilation. Hypoxia stimulates peripheral chemoreceptors but is a weaker secondary stimulus. In chronic hypercapnia (COPD), hypoxic drive becomes primary.",
+    "explanation": "Central chemoreceptors in the medulla are exquisitely sensitive to CO₂ and H⁺, so rising PaCO₂ lowers CSF pH as CO₂ crosses the blood-brain barrier and stimulates ventilation, making it the most powerful normal stimulus. Hypoxia acts through peripheral chemoreceptors but is a weaker, secondary stimulus. In chronic hypercapnia, as in COPD, hypoxic drive becomes the primary stimulus.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 42, Regulation of Respiration",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK538146/"
@@ -2758,7 +2758,7 @@
       "Increased physiological dead space due to ventilated but unperfused alveoli"
     ],
     "correct": 3,
-    "explanation": "PE occludes pulmonary arteries, creating ventilated alveoli with no blood flow, increasing dead space (V/Q approaching infinity). Hypoxemia results from reflex bronchoconstriction, atelectasis, and V/Q mismatch. Low PaCO₂ reflects compensatory hyperventilation. OCPs + young woman = classic PE risk scenario.",
+    "explanation": "PE occludes pulmonary arteries, leaving alveoli that are ventilated but not perfused, which increases physiological dead space (V/Q approaching infinity). The hypoxaemia comes from reflex bronchoconstriction, atelectasis and V/Q mismatch, and the low PaCO₂ reflects compensatory hyperventilation. An oral contraceptive user with sudden pleuritic pain is a classic PE scenario, and it is not one of shunt from alveolar flooding or diffusion impairment from oedema.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 39, Pulmonary Circulation",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK539907/"
@@ -2776,7 +2776,7 @@
       "Increases lung compliance by relaxing smooth muscle"
     ],
     "correct": 1,
-    "explanation": "Surfactant (dipalmitoylphosphatidylcholine, DPPC) is produced by type II pneumocytes. It reduces alveolar surface tension, preventing collapse (atelectasis) especially in small alveoli. Without surfactant (e.g., neonatal respiratory distress syndrome), alveoli collapse on expiration. Surfactant also stabilizes alveoli of different sizes by reducing tension more in smaller alveoli.",
+    "explanation": "Surfactant (dipalmitoylphosphatidylcholine, DPPC) is produced by type II pneumocytes and reduces alveolar surface tension, preventing collapse (atelectasis), especially in small alveoli. It lowers tension more in smaller alveoli, which stabilises alveoli of different sizes. Without it, as in neonatal respiratory distress syndrome, alveoli collapse on expiration, and surfactant does not increase surface tension, aid oxygen diffusion or relax smooth muscle.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 37, Pulmonary Ventilation",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK546600/"
@@ -2794,7 +2794,7 @@
       "Acute respiratory alkalosis"
     ],
     "correct": 0,
-    "explanation": "pH 7.30 (acidosis) + elevated PaCO₂ 55 mmHg = respiratory acidosis. Normal HCO₃ indicates no metabolic compensation yet, making this acute. In severe asthma, airway obstruction causes CO₂ retention. A rising PaCO₂ in asthma is an ominous sign indicating respiratory muscle fatigue and impending respiratory failure.",
+    "explanation": "A pH of 7.30 with PaCO₂ 55 mmHg indicates respiratory acidosis, and the normal HCO₃⁻ shows that no metabolic compensation has developed yet, making it acute. In severe asthma, airway obstruction causes CO₂ retention, and a rising PaCO₂ is an ominous sign of respiratory muscle fatigue and impending respiratory failure. The low pH excludes the alkalosis options, and compensated metabolic acidosis would show a low HCO₃⁻.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 30, Acid-Base Regulation",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK526070/"
@@ -2812,7 +2812,7 @@
       "V/Q ratio is uniform throughout"
     ],
     "correct": 2,
-    "explanation": "In the upright lung, both ventilation and perfusion increase from apex to base, but perfusion increases more steeply. At the apex (Zone 1), perfusion is lowest relative to ventilation, giving the highest V/Q ratio (~3.3). At the base (Zone 3), perfusion exceeds ventilation proportionally, giving the lowest V/Q (~0.6). Overall V/Q ratio is ~0.8.",
+    "explanation": "In the upright lung both ventilation and perfusion increase from apex to base, but perfusion rises more steeply. At the apex (Zone 1) perfusion is lowest relative to ventilation, giving the highest V/Q ratio (~3.3), whereas at the base (Zone 3) perfusion exceeds ventilation proportionally, giving the lowest (~0.6). The overall V/Q ratio is ~0.8, so the ratio is not uniform throughout the lung.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 39, Pulmonary Circulation",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK539907/"
@@ -2830,7 +2830,7 @@
       "Simple pneumothorax causing ipsilateral lung collapse only"
     ],
     "correct": 2,
-    "explanation": "Tension pneumothorax: air enters the pleural space and cannot escape (one-way valve mechanism). Progressive pressure shifts the mediastinum contralaterally, compresses the contralateral lung, and kinks the great veins — reducing venous return and cardiac output. Tracheal deviation away from the lesion is the key clinical sign. Requires immediate needle decompression.",
+    "explanation": "Tension pneumothorax occurs when air enters the pleural space and cannot escape (a one-way valve), and the rising pressure shifts the mediastinum contralaterally, compresses the opposite lung and kinks the great veins, reducing venous return and cardiac output. Tracheal deviation away from the lesion with absent breath sounds is the key sign, and it requires immediate needle decompression. A simple pneumothorax collapses the ipsilateral lung without mediastinal shift, and haemothorax or effusion is less likely in a tall, thin man with sudden-onset pain.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 38, Pulmonary Edema and Respiratory Failure",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK559090/"
@@ -2848,7 +2848,7 @@
       "Dissolved CO₂ in plasma"
     ],
     "correct": 2,
-    "explanation": "~70% of CO₂ is transported as HCO₃⁻. CO₂ enters RBCs, combines with H₂O via carbonic anhydrase to form H₂CO₃, which dissociates to H⁺ + HCO₃⁻. HCO₃⁻ is exchanged for Cl⁻ (chloride shift) and enters plasma. ~23% is carried as carbaminohemoglobin, ~7% dissolved. This system also plays a key role in acid-base balance.",
+    "explanation": "About 70% of CO₂ is transported as bicarbonate: CO₂ enters red cells and combines with H₂O via carbonic anhydrase to form H₂CO₃, which dissociates to H⁺ and HCO₃⁻, and HCO₃⁻ leaves the cell in exchange for Cl⁻ (the chloride shift). About 23% is carried as carbaminohaemoglobin and about 7% is dissolved in plasma. This system also plays a key role in acid-base balance.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 41, Transport of Oxygen and Carbon Dioxide",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK532988/"
@@ -2866,7 +2866,7 @@
       "Cerebral vasoconstriction to reduce altitude sickness"
     ],
     "correct": 1,
-    "explanation": "The immediate response to hypoxia at altitude is stimulation of carotid and aortic body peripheral chemoreceptors → hyperventilation. This raises PaO₂ but causes respiratory alkalosis (low PaCO₂). EPO rise takes days; 2,3-DPG increases over hours to days; cerebral vasodilation (not constriction) occurs. Acute mountain sickness results from rapid ascent without acclimatization.",
+    "explanation": "The immediate response to altitude hypoxia is stimulation of carotid and aortic body peripheral chemoreceptors, causing hyperventilation, which raises PaO₂ but produces respiratory alkalosis (low PaCO₂). EPO secretion takes days to raise RBC mass and 2,3-DPG increases over hours to days, so neither is the most immediate response. Cerebral vessels dilate rather than constrict in hypoxia, and acute mountain sickness results from rapid ascent without acclimatisation.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 43, Aviation, High Altitude, and Space Physiology",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK430716/"
@@ -2884,7 +2884,7 @@
       "Increases diffusion capacity by recruiting capillaries"
     ],
     "correct": 0,
-    "explanation": "HPV is a local reflex unique to the pulmonary circulation — opposite to the systemic response. When alveolar PO₂ falls, local pulmonary arterioles constrict, diverting blood to better-ventilated alveoli to optimize V/Q matching. Globally (e.g., at altitude), HPV causes pulmonary hypertension. It is mediated by inhibition of K⁺ channels in vascular smooth muscle.",
+    "explanation": "HPV is a local reflex unique to the pulmonary circulation, opposite to the systemic response: when alveolar PO₂ falls, local arterioles constrict and divert blood to better-ventilated alveoli, optimising V/Q matching. It is mediated by inhibition of K⁺ channels in vascular smooth muscle. When it becomes global, as at altitude, it raises pulmonary arterial pressure rather than lowering it or increasing total flow.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 38, Pulmonary Circulation",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK499962/"
@@ -2902,7 +2902,7 @@
       "Removal of hypoxic drive in a patient dependent on low PaO₂ to breathe"
     ],
     "correct": 3,
-    "explanation": "In chronic hypercapnic COPD, central chemoreceptors become desensitized to high CO₂. Breathing is maintained by hypoxic drive via peripheral chemoreceptors. High-flow O₂ abolishes this drive, causing hypoventilation and worsening hypercapnia. Target SpO₂ in COPD is 88–92% — controlled low-flow O₂ is safer than high-flow.",
+    "explanation": "In chronic hypercapnic COPD the central chemoreceptors become desensitised to high CO₂, so breathing is maintained by hypoxic drive via peripheral chemoreceptors. High-flow oxygen abolishes this drive, causing hypoventilation and worsening hypercapnia, which explains the drowsiness and slow respiratory rate. Target SpO₂ in COPD is 88–92%, so controlled low-flow oxygen is safer, and CO₂ narcosis is the consequence of the lost drive rather than the underlying mechanism.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 42, Regulation of Respiration",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK525962/"
@@ -2956,7 +2956,7 @@
       "75 mL/min"
     ],
     "correct": 0,
-    "explanation": "The normal GFR in a healthy adult is approximately 125 mL/min, which amounts to about 180 L/day of filtrate. Of this, roughly 99% is reabsorbed, resulting in only 1–2 L of urine per day. GFR is determined by the Starling forces across the glomerular capillary and the filtration coefficient (Kf). It is clinically estimated using creatinine clearance.",
+    "explanation": "Normal GFR in a healthy adult is about 125 mL/min, equal to roughly 180 L/day of filtrate, of which about 99% is reabsorbed, leaving only 1–2 L of urine per day. GFR is determined by the Starling forces across the glomerular capillary and the filtration coefficient (Kf). It is estimated clinically by creatinine clearance.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 26, Glomerular Filtration, Renal Blood Flow",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
@@ -2992,7 +2992,7 @@
       "Thick ascending limb"
     ],
     "correct": 0,
-    "explanation": "Aldosterone acts on principal cells of the late distal convoluted tubule and collecting duct. It binds to cytoplasmic mineralocorticoid receptors, leading to increased transcription of Na+/K+-ATPase and epithelial sodium channels (ENaC). This results in increased sodium reabsorption and potassium secretion. Aldosterone release is primarily stimulated by angiotensin II and hyperkalemia.",
+    "explanation": "Aldosterone acts on the principal cells of the late distal convoluted tubule and collecting duct, binding cytoplasmic mineralocorticoid receptors to increase transcription of Na⁺/K⁺-ATPase and ENaC. This increases sodium reabsorption and potassium secretion, and its release is stimulated mainly by angiotensin II and hyperkalaemia. The proximal tubule, descending limb and thick ascending limb handle sodium by aldosterone-independent mechanisms.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 30, Renal Regulation of Potassium, Calcium, Phosphate, and Magnesium",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK470339/"
@@ -3010,7 +3010,7 @@
       "Thiazide diuretics"
     ],
     "correct": 3,
-    "explanation": "Thiazide diuretics inhibit the Na+/Cl− cotransporter in the distal convoluted tubule, increasing sodium delivery to the collecting duct. This stimulates aldosterone-mediated Na+ reabsorption and K+ secretion, causing hypokalemia. The volume contraction also activates the renin-angiotensin-aldosterone system, and increased H+ secretion leads to metabolic alkalosis. Thiazides are a classic cause of hypokalemic metabolic alkalosis.",
+    "explanation": "Thiazides inhibit the Na⁺/Cl⁻ cotransporter in the distal convoluted tubule, increasing sodium delivery to the collecting duct, where aldosterone-mediated Na⁺ reabsorption drives K⁺ secretion and causes hypokalaemia. Volume contraction activates the RAAS and increased H⁺ secretion leads to metabolic alkalosis, making thiazides a classic cause of hypokalaemic metabolic alkalosis. ACE inhibitors and potassium-sparing diuretics raise potassium, and beta-blockers do not produce this picture.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 31, Diuretics and Kidney Disease",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK532918/"
@@ -3028,7 +3028,7 @@
       "Proximal convoluted tubule"
     ],
     "correct": 0,
-    "explanation": "The loop of Henle functions as a countercurrent multiplier. The descending limb is permeable to water but not solutes, concentrating the tubular fluid as it descends. The thick ascending limb actively transports NaCl out of the tubule (impermeable to water), diluting the fluid and depositing solutes in the medullary interstitium. This builds a progressively hypertonic gradient from cortex to medulla (300–1200 mOsm/kg), enabling concentration of urine in the collecting duct under ADH influence.",
+    "explanation": "The loop of Henle functions as the countercurrent multiplier: the descending limb is permeable to water but not solutes, concentrating the tubular fluid, while the thick ascending limb actively transports NaCl out (impermeable to water) and deposits solute in the medullary interstitium. This builds a hypertonic gradient from cortex to medulla (300–1200 mOsm/kg), allowing urine concentration in the collecting duct under ADH. The collecting duct uses this gradient but does not generate it.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 28, Urine Concentration and Dilution",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK470386/"
@@ -3100,7 +3100,7 @@
       "14 L, primarily containing K+ and phosphate"
     ],
     "correct": 1,
-    "explanation": "Total body water in a 70 kg adult is approximately 42 L (60% of body weight). Of this, two-thirds (~28 L) is intracellular fluid. The ICF is characterised by high concentrations of K+ (main cation), Mg²+, and phosphate/protein (main anions). The extracellular fluid (~14 L) is dominated by Na+ and Cl−. This ionic asymmetry is maintained by the Na+/K+-ATPase pump.",
+    "explanation": "Total body water in a 70 kg adult is about 42 L (60% of body weight), and two-thirds (~28 L) is intracellular. ICF is characterised by high K⁺ (the main cation), Mg²⁺, phosphate and protein, an asymmetry maintained by the Na⁺/K⁺-ATPase. The ~14 L ECF is dominated by Na⁺ and Cl⁻, so options pairing 14 L or Na⁺/Cl⁻ describe the ECF rather than the ICF.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 25, The Body Fluid Compartments",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK541059/"
@@ -3136,7 +3136,7 @@
       "Loss of negative feedback from low thyroid hormones"
     ],
     "correct": 3,
-    "explanation": "The hypothalamic-pituitary-thyroid axis operates via negative feedback. T3 and T4 suppress TSH secretion from thyrotrophs in the anterior pituitary. In primary hypothyroidism, low thyroid hormone levels remove this inhibition, causing TSH to rise markedly. TRH is secreted by the hypothalamus (not the posterior pituitary), and autonomous TSH secretion (TSH-secreting adenoma) would cause hyperthyroidism with suppressed, not elevated, T4.",
+    "explanation": "The hypothalamic-pituitary-thyroid axis works by negative feedback, with T3 and T4 suppressing TSH secretion from anterior pituitary thyrotrophs. In primary hypothyroidism, low thyroid hormone removes this inhibition and TSH rises markedly. TRH comes from the hypothalamus rather than the posterior pituitary, and a TSH-secreting adenoma would cause hyperthyroidism with raised, not low, T4.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 77, Thyroid Metabolic Hormones",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK279303/",
     "cognitive_level": "applying"
@@ -3154,7 +3154,7 @@
       "Triiodothyronine (T3)"
     ],
     "correct": 3,
-    "explanation": "T3 (triiodothyronine) is the biologically active form of thyroid hormone. Although the thyroid gland secretes predominantly T4, approximately 80% of circulating T3 is produced by peripheral deiodination of T4 by deiodinase enzymes (primarily type 1 and type 2). T3 binds nuclear thyroid hormone receptors with ~10× greater affinity than T4. Reverse T3 (rT3) is metabolically inactive and is produced by alternative deiodination of T4.",
+    "explanation": "T3 is the biologically active form of thyroid hormone: although the gland secretes mainly T4, about 80% of circulating T3 is made by peripheral deiodination of T4 (mainly by type 1 and type 2 deiodinases). T3 binds nuclear thyroid hormone receptors with ~10× greater affinity than T4. Reverse T3 is metabolically inactive, being produced by alternative deiodination of T4, and thyroglobulin is only the storage protein.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 77, Thyroid Metabolic Hormones",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK537039/",
     "cognitive_level": "recall"
@@ -3208,7 +3208,7 @@
       "Cortisol directly activating aldosterone receptors in the distal nephron"
     ],
     "correct": 0,
-    "explanation": "Excess cortisol causes hypertension through multiple mechanisms: it upregulates vascular smooth muscle sensitivity to catecholamines (increasing peripheral resistance), promotes sodium and water retention via mineralocorticoid receptor activation (cortisol has weak intrinsic mineralocorticoid activity and can overwhelm 11β-HSD2 enzyme capacity), and suppresses vasodilatory prostaglandins. Although cortisol can weakly activate mineralocorticoid receptors, the dominant mechanism is adrenergic sensitisation and sodium retention rather than acting purely as aldosterone.",
+    "explanation": "Excess cortisol causes hypertension through several mechanisms: it upregulates vascular smooth muscle sensitivity to catecholamines (raising peripheral resistance), promotes sodium and water retention (cortisol has weak mineralocorticoid activity and can overwhelm 11β-HSD2), and suppresses vasodilatory prostaglandins. The dominant mechanism is adrenergic sensitisation plus sodium retention. Cortisol does not act purely as aldosterone, and ACTH-driven aldosterone excess or renin release from renal ischaemia are not the main mechanisms.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 78, Adrenocortical Hormones",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK470218/",
     "cognitive_level": "applying"
@@ -3244,7 +3244,7 @@
       "Raised intracranial pressure from GH-driven CSF hypersecretion"
     ],
     "correct": 1,
-    "explanation": "The optic chiasm lies directly above the pituitary fossa. Suprasellar extension of a pituitary macroadenoma compresses the decussating nasal fibres of the optic chiasm, which carry temporal visual field information from both eyes. This produces the classic bitemporal hemianopia. GH itself does not cause demyelination or raised ICP. Cavernous sinus invasion would produce cranial nerve palsies (III, IV, VI, V1/V2) rather than bitemporal field loss.",
+    "explanation": "The optic chiasm lies directly above the pituitary fossa, so suprasellar extension of a macroadenoma compresses the decussating nasal fibres, which carry temporal field information from both eyes, producing bitemporal hemianopia. GH itself does not cause optic nerve demyelination or raised ICP. Cavernous sinus invasion would cause cranial nerve palsies (III, IV, VI, V1/V2) rather than bitemporal field loss.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 75, Pituitary Hormones and Their Control",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK554543/",
     "cognitive_level": "applying"
@@ -3280,7 +3280,7 @@
       "Gestational hyperthyroidism from hCG cross-reactivity with TSH receptors"
     ],
     "correct": 3,
-    "explanation": "Human chorionic gonadotropin (hCG) shares structural homology with TSH (both are glycoprotein hormones with a common α-subunit). At the high hCG levels seen in the first and early third trimester, hCG cross-reacts with TSH receptors, mildly stimulating thyroid hormone production. This transiently suppresses TSH and mildly elevates free T4 — a physiological state called gestational hyperthyroidism. It is usually asymptomatic and self-limiting. Additionally, oestrogen increases TBG, raising total (but not free) T4 levels in pregnancy.",
+    "explanation": "hCG shares a common α-subunit with TSH, so at the high hCG levels of the first and early third trimester it cross-reacts with TSH receptors, mildly stimulating thyroid hormone production, transiently suppressing TSH and mildly raising free T4. This physiological gestational hyperthyroidism is usually asymptomatic and self-limiting. Oestrogen-induced TBG raises total but not free T4, so it cannot explain an elevated free T4.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 77, Thyroid Metabolic Hormones",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK537039/",
     "cognitive_level": "recall"
@@ -3334,7 +3334,7 @@
       "ADH binds V2 receptors, activating Gs, raising cAMP, and inserting AQP2 water channels"
     ],
     "correct": 3,
-    "explanation": "ADH (vasopressin) acts on principal cells of the collecting duct via V2 receptors coupled to Gs protein. This activates adenylyl cyclase, raising intracellular cAMP, which activates PKA. PKA phosphorylates AQP2 (aquaporin-2) vesicles, causing their insertion into the apical membrane. This dramatically increases water permeability, allowing water to be reabsorbed along the osmotic gradient into the hypertonic medullary interstitium. AQP3 and AQP4 on the basolateral membrane are constitutively expressed.",
+    "explanation": "ADH acts on collecting duct principal cells via V2 receptors coupled to Gs, activating adenylyl cyclase to raise cAMP and activate PKA, which phosphorylates AQP2 vesicles and inserts them into the apical membrane. This greatly increases water permeability, so water is reabsorbed along the osmotic gradient into the hypertonic medullary interstitium. AQP3 and AQP4 on the basolateral membrane are constitutively expressed, and V1 receptors (Gq) mediate vasoconstriction rather than this action.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 29, Renal Tubular Reabsorption and Secretion",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK526069/",
     "cognitive_level": "recall"
@@ -3352,7 +3352,7 @@
       "Nephrogenic diabetes insipidus"
     ],
     "correct": 1,
-    "explanation": "The water deprivation test distinguishes causes of polyuria. In central DI, ADH production by the posterior pituitary is deficient. Urine fails to concentrate with dehydration alone, but responds briskly to exogenous ADH (desmopressin) — urine osmolality rises >50% — confirming an intact renal response. In nephrogenic DI, the collecting duct is unresponsive to ADH, so desmopressin fails to concentrate urine. In primary polydipsia, mild concentration occurs with dehydration and desmopressin adds little further. Diabetes mellitus causes osmotic polyuria with hyperglycaemia, not dilute urine at normal glucose.",
+    "explanation": "The water deprivation test separates the causes of polyuria: in central DI, ADH production is deficient, so urine fails to concentrate with dehydration but responds briskly to desmopressin (osmolality rises >50%), showing an intact renal response. In nephrogenic DI the collecting duct is unresponsive to ADH, so desmopressin fails to concentrate the urine, and in primary polydipsia mild concentration occurs with dehydration and desmopressin adds little. Diabetes mellitus causes osmotic polyuria with hyperglycaemia, not dilute urine at normal glucose.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 76, Posterior Pituitary Hormones",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK507701/",
     "cognitive_level": "applying"
@@ -3370,7 +3370,7 @@
       "Inhibiting parietal cell H⁺/K⁺-ATPase directly"
     ],
     "correct": 1,
-    "explanation": "H. pylori produces urease, which hydrolyses urea (diffusing from mucosal capillaries) into ammonia and CO₂. Ammonia neutralises local acid, creating a microenvironment with pH ~6–7 around the bacterium. This is the basis of the urea breath test — ingested labelled urea is cleaved and ¹³CO₂ is detected in exhaled breath. Chronic H. pylori infection disrupts mucosal defence, promoting peptic ulcer disease.",
+    "explanation": "H. pylori produces urease, which hydrolyses urea into ammonia and CO₂, and the ammonia neutralises local acid to create a microenvironment of pH ~6–7 around the bacterium. This is the basis of the urea breath test, in which ingested labelled urea is cleaved and ¹³CO₂ is detected in exhaled breath. The organism does not secrete bicarbonate, stimulate mucus hypersecretion or directly inhibit the parietal cell H⁺/K⁺-ATPase, and chronic infection disrupts mucosal defence, promoting peptic ulcer disease.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 65, Propulsion and Mixing of Food in the GIT",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK534792/",
     "cognitive_level": "applying"
@@ -3388,7 +3388,7 @@
       "Mucous neck cells"
     ],
     "correct": 0,
-    "explanation": "Parietal cells (oxyntic cells) of the gastric fundus and body secrete both hydrochloric acid (via H⁺/K⁺-ATPase) and intrinsic factor. Intrinsic factor is a glycoprotein essential for vitamin B12 absorption in the terminal ileum. Autoimmune destruction of parietal cells causes both achlorhydria and intrinsic factor deficiency, leading to pernicious anaemia. Chief cells secrete pepsinogen; G cells secrete gastrin.",
+    "explanation": "Parietal (oxyntic) cells of the gastric fundus and body secrete both hydrochloric acid, via H⁺/K⁺-ATPase, and intrinsic factor, the glycoprotein essential for vitamin B12 absorption in the terminal ileum. Autoimmune destruction of parietal cells therefore causes achlorhydria and intrinsic factor deficiency, leading to pernicious anaemia. Chief cells secrete pepsinogen and G cells secrete gastrin.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 65, Secretory Functions of the Alimentary Tract",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK537170/",
     "cognitive_level": "recall"
@@ -3406,7 +3406,7 @@
       "Malabsorption of B12 in the duodenum"
     ],
     "correct": 2,
-    "explanation": "Vitamin B12 absorption requires intrinsic factor (IF), secreted by gastric parietal cells. IF binds B12 in the stomach and the IF-B12 complex is absorbed via cubilin receptors in the terminal ileum. Gastrectomy removes the parietal cell-containing mucosa, eliminating IF production. Without IF, B12 absorption fails regardless of dietary intake. B12 deficiency impairs DNA synthesis (megaloblastic anaemia) and myelin production (subacute combined degeneration of the spinal cord).",
+    "explanation": "Vitamin B12 absorption requires intrinsic factor secreted by gastric parietal cells, and the IF-B12 complex is absorbed via cubilin receptors in the terminal ileum. Gastrectomy removes the parietal cell mucosa and therefore IF production, so B12 absorption fails regardless of dietary intake. Deficiency impairs DNA synthesis (megaloblastic anaemia) and myelin production (subacute combined degeneration), and the problem is loss of IF rather than reduced acid, bacterial overgrowth or duodenal malabsorption.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 66, Digestion and Absorption in the GIT",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK537170/",
     "cognitive_level": "applying"
@@ -3424,7 +3424,7 @@
       "Gastric distension"
     ],
     "correct": 1,
-    "explanation": "Secretin is released from S cells in the duodenal mucosa when luminal pH falls below ~4.5, triggered by acidic gastric chyme entering the duodenum. Secretin stimulates pancreatic ductal cells to secrete a large volume of bicarbonate-rich fluid, neutralising duodenal acid. It also inhibits gastric acid secretion and motility. CCK, released by fatty acids and protein, stimulates pancreatic enzyme secretion and gallbladder contraction.",
+    "explanation": "Secretin is released from duodenal S cells when luminal pH falls below ~4.5, triggered by acidic gastric chyme, and it stimulates pancreatic ductal cells to secrete a large volume of bicarbonate-rich fluid that neutralises duodenal acid. It also inhibits gastric acid secretion and motility. CCK, not secretin, is released by fatty acids and protein and stimulates pancreatic enzyme secretion and gallbladder contraction.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 65, Secretory Functions of the Alimentary Tract",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK537171/",
     "cognitive_level": "recall"
@@ -3442,7 +3442,7 @@
       "Bile salt deficiency from hepatic damage"
     ],
     "correct": 2,
-    "explanation": "The pancreas secretes lipase, colipase, and other enzymes essential for fat digestion. In chronic pancreatitis (common with alcohol use), progressive destruction of acinar cells causes exocrine insufficiency. When lipase output falls below ~10% of normal, fat digestion fails, producing steatorrhoea (pale, greasy, floating stools). Gastric lipase accounts for only ~10–30% of fat digestion and cannot compensate. Bile salts emulsify fat but cannot digest it without lipase.",
+    "explanation": "In chronic pancreatitis, common with alcohol use, progressive acinar cell destruction causes exocrine insufficiency, and when lipase output falls below ~10% of normal, fat digestion fails and produces steatorrhoea (pale, greasy, floating stools). The pancreas supplies lipase and colipase, which are essential for fat digestion. Gastric lipase accounts for only ~10–30% of fat digestion and cannot compensate, and bile salts emulsify fat but cannot digest it without lipase.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 66, Digestion and Absorption in the GIT",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK551620/",
     "cognitive_level": "understanding"
@@ -3460,7 +3460,7 @@
       "Peristaltic waves initiated by swallowing that propel food through the oesophagus"
     ],
     "correct": 0,
-    "explanation": "The migrating motor complex (MMC) is a cyclical pattern of electrical and motor activity occurring every 90–120 minutes during fasting. It originates in the stomach and migrates distally through the small intestine, sweeping residual food, bacteria, and debris into the colon — sometimes called the 'intestinal housekeeper'. The MMC is mediated by motilin and is suppressed when eating begins, replaced by irregular fed-state mixing contractions. Disruption of the MMC (e.g. in diabetes, post-surgical) leads to bacterial overgrowth.",
+    "explanation": "The migrating motor complex is a cyclical pattern of electrical and motor activity every 90–120 minutes during fasting, starting in the stomach and migrating distally to sweep residual food, bacteria and debris into the colon, hence the name 'intestinal housekeeper'. It is mediated by motilin and is suppressed when eating begins, being replaced by irregular fed-state mixing contractions. Disruption of the MMC (for example in diabetes or after surgery) leads to bacterial overgrowth, and the other options describe LES tone, fed-state segmentation and swallowing peristalsis.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 63, Movements of the GIT",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK535425/",
     "cognitive_level": "recall"
@@ -3478,7 +3478,7 @@
       "Na⁺/glucose co-transport via SGLT1"
     ],
     "correct": 0,
-    "explanation": "Cholera toxin permanently activates Gs protein in enterocytes, massively raising cAMP. Elevated cAMP inhibits apical NHE3 (Na⁺/H⁺ exchanger 3), reducing Na⁺ and water absorption, while simultaneously opening CFTR Cl⁻ channels, driving massive Cl⁻ secretion into the lumen. Water follows osmotically, producing the characteristic 'rice-water' diarrhoea. Critically, SGLT1 (Na⁺/glucose co-transport) is unaffected — the basis for oral rehydration therapy (glucose + Na⁺ solution).",
+    "explanation": "Cholera toxin permanently activates Gs in enterocytes, raising cAMP massively, and elevated cAMP inhibits apical NHE3 (Na⁺/H⁺ exchanger 3), reducing Na⁺ and water absorption. It simultaneously opens CFTR channels, driving large Cl⁻ secretion into the lumen (increased rather than impaired), and water follows osmotically to give 'rice-water' diarrhoea. SGLT1-mediated Na⁺/glucose co-transport is unaffected, which is the basis of oral rehydration therapy.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 66, Digestion and Absorption in the GIT",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK431054/",
     "cognitive_level": "understanding"
@@ -3496,7 +3496,7 @@
       "Stomach"
     ],
     "correct": 1,
-    "explanation": "Approximately 95% of bile salts are reabsorbed in the terminal ileum via the apical sodium-dependent bile acid transporter (ASBT). They are returned to the liver via the portal circulation for re-secretion — the enterohepatic circulation. This cycle occurs 6–10 times per day. Only ~5% of bile salts are lost in faeces; the liver synthesises new bile salts to replenish this. Disease or resection of the terminal ileum (e.g. Crohn's disease) interrupts this cycle, depleting the bile salt pool and causing fat malabsorption.",
+    "explanation": "About 95% of bile salts are reabsorbed in the terminal ileum via the apical sodium-dependent bile acid transporter (ASBT) and return to the liver via the portal circulation, the enterohepatic circulation, which cycles 6–10 times per day. Only ~5% is lost in faeces and replaced by hepatic synthesis. Disease or resection of the terminal ileum (e.g. Crohn's disease) interrupts the cycle, depleting the bile salt pool and causing fat malabsorption.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 71, Liver and Biliary System",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK470209/",
     "cognitive_level": "recall"
@@ -3514,7 +3514,7 @@
       "Malabsorption of vitamin C required for iron transport"
     ],
     "correct": 0,
-    "explanation": "Iron is primarily absorbed in the duodenum and proximal jejunum via DMT1 (divalent metal transporter 1) on enterocyte brush borders. In coeliac disease, gluten-triggered immune destruction causes villous atrophy, dramatically reducing the absorptive surface area precisely in the iron-absorbing segment. This leads to iron deficiency anaemia despite normal dietary intake. Coeliac disease is a common cause of refractory iron deficiency in young women and should be excluded before other investigations.",
+    "explanation": "Iron is absorbed mainly in the duodenum and proximal jejunum via DMT1 on enterocyte brush borders. In coeliac disease, gluten-triggered immune destruction causes villous atrophy, sharply reducing absorptive surface precisely in the iron-absorbing segment, so iron deficiency anaemia develops despite adequate intake. It is a common cause of refractory iron deficiency in young women and should be excluded early, and transferrin receptor autoantibodies are not the mechanism.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 66, Digestion and Absorption in the GIT",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK441901/",
     "cognitive_level": "understanding"
@@ -3532,7 +3532,7 @@
       "Cholecystokinin (CCK)"
     ],
     "correct": 3,
-    "explanation": "Cholecystokinin (CCK) is released from I cells of the duodenum and jejunum in response to fat and protein in the duodenal lumen. CCK acts on CCK-A receptors on gallbladder smooth muscle to cause contraction, expelling bile into the duodenum. It also stimulates pancreatic acinar cells to secrete digestive enzymes (lipase, amylase, proteases). CCK acts synergistically with secretin (which drives bicarbonate secretion). Secretin's primary action is bicarbonate secretion from pancreatic ductal cells.",
+    "explanation": "CCK is released from I cells of the duodenum and jejunum in response to fat and protein in the lumen, acting on CCK-A receptors to contract the gallbladder and on pancreatic acinar cells to secrete lipase, amylase and proteases. It acts synergistically with secretin. Secretin's primary action is bicarbonate secretion from pancreatic ductal cells, and gastrin and motilin do not mediate this response.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 65, Secretory Functions of the Alimentary Tract",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK537171/",
     "cognitive_level": "recall"
@@ -3550,7 +3550,7 @@
       "Direct invasion of the colonic epithelium by C. difficile"
     ],
     "correct": 1,
-    "explanation": "C. difficile causes disease through two exotoxins. Toxin A (enterotoxin) and Toxin B (cytotoxin) glucosylate and inactivate Rho GTPases within enterocytes, disrupting the actin cytoskeleton and tight junctions. This causes cell rounding, apoptosis, and loss of mucosal barrier integrity, leading to fluid secretion, inflammation, and the characteristic pseudomembranous colitis. C. difficile does not invade the mucosa itself. Antibiotic disruption of normal flora allows C. difficile overgrowth, but the toxins are the direct cause of tissue damage.",
+    "explanation": "C. difficile causes disease through Toxin A (enterotoxin) and Toxin B (cytotoxin), which glucosylate and inactivate Rho GTPases in enterocytes, disrupting the actin cytoskeleton and tight junctions. This causes cell rounding, apoptosis and loss of barrier integrity, leading to fluid secretion, inflammation and pseudomembranous colitis. The organism does not invade the mucosa, and antibiotics merely permit its overgrowth, so the toxins are the direct cause of damage.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 68, Physiology of GIT Disorders",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK519518/",
     "cognitive_level": "understanding"
@@ -3568,7 +3568,7 @@
       "Peritubular interstitial cells of the renal cortex"
     ],
     "correct": 3,
-    "explanation": "EPO is produced predominantly (~90%) by peritubular interstitial cells (fibroblast-like cells) of the renal cortex in response to hypoxia, via HIF-1α stabilisation. EPO stimulates erythroid progenitor proliferation and differentiation in bone marrow. The liver produces ~10% of EPO (dominant in fetal life). Renal disease causes anaemia primarily through EPO deficiency.",
+    "explanation": "EPO is produced mainly (~90%) by peritubular interstitial fibroblast-like cells of the renal cortex in response to hypoxia, via HIF-1α stabilisation, and it stimulates erythroid progenitor proliferation and differentiation in the bone marrow. The liver produces ~10%, and is dominant in fetal life. The bone marrow is EPO's target rather than its source, and renal disease causes anaemia mainly through EPO deficiency.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 32, Red Blood Cells and Anaemia",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK537191/",
     "cognitive_level": "recall"
@@ -3586,7 +3586,7 @@
       "EPO receptor signalling in erythroid progenitors"
     ],
     "correct": 1,
-    "explanation": "Haem is synthesised by insertion of Fe²⁺ into protoporphyrin IX by ferrochelatase in mitochondria. Iron deficiency limits this step, reducing haem and therefore haemoglobin production. Erythroblasts continue dividing with less cytoplasm per division, producing small (microcytic) pale (hypochromic) red cells. Low ferritin confirms depleted iron stores; low transferrin saturation confirms reduced iron delivery.",
+    "explanation": "Haem is made when ferrochelatase inserts Fe²⁺ into protoporphyrin IX in mitochondria, so iron deficiency limits this step and reduces haemoglobin production. Erythroblasts keep dividing with less cytoplasm per division, producing small (microcytic) pale (hypochromic) red cells. Low ferritin confirms depleted stores and low transferrin saturation confirms reduced iron delivery, whereas B12 deficiency or EPO signalling defects would not give a microcytic picture.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 32, Red Blood Cells and Anaemia",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK448065/",
     "cognitive_level": "understanding"
@@ -3622,7 +3622,7 @@
       "Factor VII"
     ],
     "correct": 0,
-    "explanation": "X-linked recessive inheritance (affected males, carrier females, maternal uncle affected) combined with isolated aPTT prolongation (intrinsic pathway) and normal PT (extrinsic pathway) is classic for Haemophilia A — factor VIII deficiency. Factor VIII is a cofactor for factor IXa in the intrinsic pathway; its absence prolongs aPTT. PT tests the extrinsic/common pathway and is unaffected. Von Willebrand disease typically also prolongs bleeding time and affects platelet adhesion.",
+    "explanation": "X-linked recessive inheritance (affected males, carrier females, affected maternal uncle) with isolated aPTT prolongation and a normal PT is classic for haemophilia A, factor VIII deficiency. Factor VIII is a cofactor for factor IXa in the intrinsic pathway, so its absence prolongs the aPTT while the PT, which tests the extrinsic and common pathways, is unaffected. Von Willebrand disease is autosomal and typically also prolongs bleeding time because of impaired platelet adhesion.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 37, Haemostasis and Blood Coagulation",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK470265/",
     "cognitive_level": "recall"
@@ -3640,7 +3640,7 @@
       "Absent H antigen due to non-functional FUT1 gene"
     ],
     "correct": 2,
-    "explanation": "Blood group O individuals inherit non-functional alleles for both A and B glycosyltransferases. The H antigen (fucose residue added by FUT1) is present but unmodified. Group A adds N-acetylgalactosamine to H; group B adds galactose. Group O red cells display only H antigen and carry anti-A and anti-B antibodies in plasma. The rare Bombay phenotype (hh) lacks FUT1 function and has no H antigen — reacts with all ABO groups.",
+    "explanation": "Blood group O individuals inherit non-functional alleles for both A and B glycosyltransferases, so the H antigen (formed by fucosylation by FUT1) stays unmodified, whereas group A adds N-acetylgalactosamine to H and group B adds galactose. Group O red cells display only H antigen, and the plasma carries anti-A and anti-B antibodies. The rare Bombay phenotype (hh) lacks FUT1 function and therefore has no H antigen, which is distinct from group O.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 35, Blood Groups and Transfusion",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK559276/",
     "cognitive_level": "recall"
@@ -3658,7 +3658,7 @@
       "Fetal IgG production against maternal Rh antigen"
     ],
     "correct": 1,
-    "explanation": "During the first Rh-positive pregnancy, fetal red cells sensitise the Rh-negative mother, generating IgG anti-D memory cells. In a subsequent Rh-positive pregnancy, these IgG antibodies cross the placenta (IgG is the only immunoglobulin class that crosses), opsonise fetal Rh-positive red cells, and trigger extravascular haemolysis by fetal macrophages — causing haemolytic disease of the fetus/newborn (HDFN). IgM does not cross the placenta. Anti-D prophylaxis (Rhesus immunoglobulin) prevents maternal sensitisation.",
+    "explanation": "In the first Rh-positive pregnancy fetal red cells sensitise the Rh-negative mother, generating IgG anti-D memory, and in the next Rh-positive pregnancy IgG anti-D crosses the placenta, opsonises fetal Rh-positive red cells and causes extravascular haemolysis by fetal macrophages, giving haemolytic disease of the fetus and newborn. IgG is the only immunoglobulin class that crosses the placenta, so IgM anti-D cannot be responsible, and the fetus does not make the antibody. Anti-D prophylaxis prevents sensitisation, and ABO incompatibility does not explain this picture.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 35, Blood Groups and Transfusion",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK559276/",
     "cognitive_level": "understanding"
@@ -3676,7 +3676,7 @@
       "Degrades fibrin clots by activating plasminogen"
     ],
     "correct": 2,
-    "explanation": "Thrombomodulin is an endothelial surface receptor that binds thrombin, altering its substrate specificity — the thrombin-thrombomodulin complex no longer cleaves fibrinogen but instead activates protein C. Activated protein C (with cofactor protein S) proteolytically inactivates factors Va and VIIIa, limiting coagulation. This is a key endothelial anticoagulant mechanism. TFPI inhibits the factor VIIa-tissue factor complex; tPA activates plasminogen.",
+    "explanation": "Thrombomodulin is an endothelial receptor that binds thrombin and changes its specificity, so the complex no longer cleaves fibrinogen but instead activates protein C. Activated protein C, with cofactor protein S, inactivates factors Va and VIIIa, limiting coagulation. TFPI inhibits the factor VIIa-tissue factor complex and tPA activates plasminogen, so those are separate mechanisms.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 37, Haemostasis and Blood Coagulation",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK507850/",
     "cognitive_level": "recall"
@@ -3694,7 +3694,7 @@
       "Blocking vitamin K epoxide reductase, impairing γ-carboxylation of factors II, VII, IX, X"
     ],
     "correct": 3,
-    "explanation": "Warfarin inhibits vitamin K epoxide reductase (VKORC1), preventing recycling of oxidised vitamin K back to its active reduced form. Vitamin K (reduced) is required as a cofactor for γ-carboxylation of glutamate residues on factors II, VII, IX, X, and proteins C and S — carboxylation is essential for their calcium-binding and activation. Factor VII has the shortest half-life (~6 hours), so PT/INR rises first. Warfarin has no direct effect on thrombin or platelets.",
+    "explanation": "Warfarin inhibits vitamin K epoxide reductase (VKORC1), preventing recycling of oxidised vitamin K to its reduced active form, the cofactor for γ-carboxylation of glutamate residues on factors II, VII, IX, X and proteins C and S. This carboxylation is essential for their calcium binding and activation, and factor VII has the shortest half-life (~6 hours), so the PT/INR rises first. Warfarin does not act directly on thrombin or platelets and does not activate antithrombin.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 37, Haemostasis and Blood Coagulation",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK470412/",
     "cognitive_level": "understanding"
@@ -3712,7 +3712,7 @@
       "Na⁺ influx"
     ],
     "correct": 3,
-    "explanation": "Depolarisation is caused by rapid Na⁺ influx through voltage-gated Na⁺ channels (activated at ~–55 mV threshold). The membrane potential rises toward the Na⁺ equilibrium potential (~+60 mV). Repolarisation is then driven by Na⁺ channel inactivation and delayed K⁺ efflux through voltage-gated K⁺ channels. Ca²⁺ influx drives depolarisation at cardiac SA node and presynaptic terminals, not myelinated axons.",
+    "explanation": "Depolarisation results from rapid Na⁺ influx through voltage-gated Na⁺ channels, activated at a threshold of about –55 mV, driving the membrane potential toward the Na⁺ equilibrium potential (~+60 mV). Repolarisation follows from Na⁺ channel inactivation and delayed K⁺ efflux through voltage-gated K⁺ channels. Ca²⁺ influx drives depolarisation at the cardiac SA node and at presynaptic terminals, not in myelinated axons.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 5, Membrane Potentials and Action Potentials",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK538143/",
     "cognitive_level": "understanding"
@@ -3730,7 +3730,7 @@
       "Deficiency of acetylcholinesterase at the neuromuscular junction"
     ],
     "correct": 1,
-    "explanation": "Myasthenia gravis is caused by IgG autoantibodies against postsynaptic nicotinic ACh receptors (AChR), reducing functional receptor density. Repeated nerve stimulation depletes presynaptic ACh quanta; with fewer receptors, end-plate potentials progressively fail to reach threshold — producing the decremental response. Fatigability worsening through the day and improvement with cold (ice-pack test) are characteristic. Lambert-Eaton syndrome involves presynaptic Ca²⁺ channel antibodies and shows an incremental response.",
+    "explanation": "Myasthenia gravis is caused by IgG autoantibodies against postsynaptic nicotinic ACh receptors, which reduce functional receptor density. With repeated stimulation presynaptic ACh quanta are depleted and end-plate potentials progressively fail to reach threshold, producing the decremental response and the fatigability that worsens through the day. Lambert-Eaton syndrome involves presynaptic Ca²⁺ channel antibodies and shows an incremental response, which does not match this picture.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 7, Neuromuscular Junction",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK559131/",
     "cognitive_level": "understanding"
@@ -3748,7 +3748,7 @@
       "Binding troponin C, causing tropomyosin to shift and expose myosin-binding sites on actin"
     ],
     "correct": 3,
-    "explanation": "Ca²⁺ released from the SR binds troponin C (part of the troponin-tropomyosin complex on actin filaments). This conformational change shifts tropomyosin away from the myosin-binding sites on actin, allowing myosin heads to attach and cycle. In the resting state, tropomyosin physically blocks these sites. Myosin light-chain phosphorylation by calmodulin-dependent kinase is the mechanism in smooth muscle, not skeletal muscle.",
+    "explanation": "Ca²⁺ released from the SR binds troponin C, causing a conformational change that shifts tropomyosin away from the myosin-binding sites on actin so that myosin heads can attach and cycle. At rest tropomyosin physically blocks these sites. Ryanodine receptors are on the SR membrane rather than the T-tubule, and myosin light-chain phosphorylation via calmodulin is the smooth muscle mechanism, not the skeletal one.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 6, Contraction of Skeletal Muscle",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK537140/",
     "cognitive_level": "recall"
@@ -3802,7 +3802,7 @@
       "Peripheral nerve myelin sheaths"
     ],
     "correct": 3,
-    "explanation": "This is Guillain-Barré syndrome (acute inflammatory demyelinating polyneuropathy). Molecular mimicry between infectious antigens and peripheral nerve myelin (Schwann cell) components triggers autoimmune demyelination. Loss of myelin slows saltatory conduction, reducing motor nerve conduction velocity. Demyelination of motor and sensory fibres causes ascending weakness, areflexia, and sensory loss. Anterior horn cell destruction (polio) would show normal conduction velocity with reduced amplitude.",
+    "explanation": "This is Guillain-Barré syndrome (acute inflammatory demyelinating polyneuropathy), in which molecular mimicry between infectious antigens and peripheral nerve myelin triggers autoimmune demyelination of motor and sensory fibres. Loss of myelin slows saltatory conduction, reducing motor conduction velocity, and causes ascending weakness, areflexia and sensory loss. Anterior horn cell destruction (e.g. polio) would show normal conduction velocity with reduced amplitude, and muscle or NMJ disease would not slow conduction velocity.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 5, Membrane Potentials and Action Potentials",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK532254/",
     "cognitive_level": "understanding"
@@ -3838,7 +3838,7 @@
       "Rhodopsin activation → Gq → IP3 → Ca²⁺ release → depolarisation"
     ],
     "correct": 2,
-    "explanation": "Light isomerises retinal in rhodopsin, activating transducin (Gt). Transducin activates phosphodiesterase, which hydrolyses cGMP. In darkness, cGMP keeps CNG (cyclic nucleotide-gated) Na⁺ channels open, maintaining depolarisation. Light reduces cGMP, closing these channels, hyperpolarising the rod, and reducing glutamate release onto bipolar cells — an inhibitory-to-excitatory signal shift.",
+    "explanation": "Light isomerises retinal in rhodopsin, activating transducin (Gt), which activates phosphodiesterase to hydrolyse cGMP. In darkness cGMP keeps cyclic nucleotide-gated Na⁺ channels open and the rod depolarised, whereas light lowers cGMP, closes the channels and hyperpolarises the rod, reducing glutamate release onto bipolar cells. The pathway does not involve Gi, adenylyl cyclase or Gq-IP3 signalling.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 51, The Eye: Receptor and Neural Function",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK10806/",
     "cognitive_level": "recall"
@@ -3856,7 +3856,7 @@
       "Müller glial cells"
     ],
     "correct": 0,
-    "explanation": "Age-related macular degeneration (AMD) begins with dysfunction and loss of retinal pigment epithelium (RPE) cells. RPE cells phagocytose shed photoreceptor outer segments, recycle retinoids, and maintain the blood-retinal barrier. RPE failure leads to drusen accumulation, photoreceptor death, and central vision loss. In wet AMD, VEGF from stressed RPE drives choroidal neovascularisation.",
+    "explanation": "Age-related macular degeneration begins with dysfunction and loss of retinal pigment epithelium cells, which phagocytose shed photoreceptor outer segments, recycle retinoids and maintain the blood-retinal barrier. RPE failure leads to drusen accumulation, photoreceptor death and central vision loss, and in wet AMD VEGF from stressed RPE drives choroidal neovascularisation. Peripheral rods, ganglion cells and Müller cells are not the primary early target in a macular disease with drusen.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 51, The Eye: Receptor and Neural Function",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK551689/",
     "cognitive_level": "understanding"
@@ -3874,7 +3874,7 @@
       "Tectorial membrane"
     ],
     "correct": 2,
-    "explanation": "The organ of Corti sits on the basilar membrane within the cochlea. Sound-induced pressure waves cause frequency-specific basilar membrane vibration — high frequencies at the base, low frequencies at the apex (tonotopic organisation). Hair cell stereocilia deflect against the tectorial membrane, opening mechanically gated K⁺ channels, depolarising hair cells and releasing glutamate onto auditory nerve fibres. The semicircular canals and utricle detect rotational and linear acceleration respectively.",
+    "explanation": "The organ of Corti sits on the basilar membrane in the cochlea, where sound pressure waves cause frequency-specific vibration (high frequencies at the base, low at the apex: tonotopic organisation). Hair cell stereocilia deflect against the tectorial membrane, opening mechanically gated K⁺ channels, depolarising the cell and releasing glutamate onto auditory nerve fibres. The tectorial membrane overlies the hair cells but contains none, and the utricle and semicircular canals detect linear and rotational acceleration.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 52, The Sense of Hearing",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK10900/",
     "cognitive_level": "understanding"
@@ -3910,7 +3910,7 @@
       "They are the only sensory neurons that synapse directly in the thalamus"
     ],
     "correct": 1,
-    "explanation": "Olfaction is unique — olfactory receptor neurons project via the olfactory bulb directly to the primary olfactory cortex (piriform cortex) and amygdala without a thalamic relay. All other senses synapse in the thalamus before reaching cortex. This direct limbic connection explains the powerful emotional and memory associations of smell. Olfactory neurons are also notable for being among the few CNS neurons capable of regeneration from basal stem cells.",
+    "explanation": "Olfactory receptor neurons project via the olfactory bulb directly to the primary olfactory cortex (piriform) and amygdala without a thalamic relay, whereas all other senses synapse in the thalamus first. This direct limbic connection explains the strong emotional and memory associations of smell. They are also among the few neurons capable of regeneration from basal stem cells, but their turnover is far faster than every 10 years.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 54, The Chemical Senses: Taste and Smell",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK10812/",
     "cognitive_level": "understanding"
@@ -3928,7 +3928,7 @@
       "Olfactory nerve filaments (CN I) passing through the cribriform plate"
     ],
     "correct": 3,
-    "explanation": "Olfactory receptor neuron axons travel as thin filaments (fila olfactoria) through the perforations of the cribriform plate of the ethmoid bone to synapse in the olfactory bulb. Cribriform plate fracture shears these delicate filaments, causing anosmia. Post-traumatic anosmia from cribriform plate injury is often permanent. The trigeminal nerve detects chemical irritants (not smell) and is unaffected here.",
+    "explanation": "Olfactory receptor neuron axons pass as fila olfactoria through the perforations of the cribriform plate of the ethmoid to synapse in the olfactory bulb, so a cribriform plate fracture shears these delicate filaments and causes anosmia. Post-traumatic anosmia from this injury is often permanent. The trigeminal nerve detects chemical irritants rather than smell and is unaffected, and the CT finding points to the nerve filaments rather than the bulb vasculature or temporal cortex.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 54, The Chemical Senses: Taste and Smell",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK10812/",
     "cognitive_level": "applying"
@@ -3982,7 +3982,7 @@
       "Progesterone"
     ],
     "correct": 2,
-    "explanation": "hCG, secreted by the syncytiotrophoblast from implantation (~day 8), mimics LH and binds LH receptors on the corpus luteum, maintaining progesterone production. Without hCG, the corpus luteum regresses at day 14, progesterone falls, and menstruation occurs. hCG peaks at ~10 weeks, after which the placenta produces sufficient progesterone independently.",
+    "explanation": "hCG, secreted by the syncytiotrophoblast from implantation (~day 8), mimics LH and binds LH receptors on the corpus luteum, maintaining progesterone production. Without hCG the corpus luteum regresses at about day 14, progesterone falls and menstruation occurs. Levels peak at ~10 weeks, after which the placenta produces enough progesterone independently, so progesterone is the product maintained rather than the maintaining signal.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 83, Pregnancy and Lactation",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK537197/",
     "cognitive_level": "recall"
@@ -4000,7 +4000,7 @@
       "Increased GnRH sensitivity of gonadotrophs"
     ],
     "correct": 0,
-    "explanation": "At menopause, ovarian follicle depletion causes oestradiol and inhibin B to fall markedly. Both hormones normally suppress FSH via negative feedback on the anterior pituitary. Their loss removes this inhibition, causing FSH (and LH) to rise sharply. Elevated FSH (>25 IU/L) with amenorrhoea for 12 months confirms menopause.",
+    "explanation": "At menopause, ovarian follicle depletion causes oestradiol and inhibin B to fall markedly, and both normally suppress FSH by negative feedback on the anterior pituitary. Loss of this inhibition makes FSH (and LH) rise sharply, and FSH >25 IU/L with 12 months of amenorrhoea confirms menopause. The rise is not caused by rising LH acting on the pituitary, adrenal androgen excess or increased GnRH sensitivity.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 82, Female Reproductive Physiology",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK507826/",
     "cognitive_level": "recall"
