@@ -5836,7 +5836,7 @@
       "Clearance"
     ],
     "correct": 0,
-    "explanation": "Bioavailability (F) is the fraction of an administered dose that reaches systemic circulation in unchanged form. IV administration has 100% bioavailability. Oral bioavailability is reduced by incomplete absorption and first-pass hepatic metabolism. It determines the dose needed to achieve therapeutic plasma concentrations.",
+    "explanation": "Bioavailability (F) is the fraction of an administered dose that reaches the systemic circulation unchanged, and it is 100% by definition for IV administration. For oral drugs it is reduced by incomplete absorption and first-pass hepatic metabolism, which is why oral doses are often larger than IV doses. Volume of distribution, half-life and clearance describe where a drug goes and how fast it leaves, not what fraction of the dose reaches the circulation.",
     "reference": "Katzung's Basic & Clinical Pharmacology, 15th ed. — Chapter 3: Pharmacokinetics and Pharmacodynamics",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK557744/",
     "cognitive_level": "applying"
@@ -5944,7 +5944,7 @@
       "Has higher receptor affinity"
     ],
     "correct": 0,
-    "explanation": "Efficacy refers to the maximal response a drug can produce. A full agonist produces the maximum possible response (efficacy = 1) when it occupies receptors. A partial agonist produces a submaximal response even at 100% receptor occupancy (efficacy < 1). Affinity (EC50) and efficacy are independent properties — a partial agonist may have higher affinity than a full agonist.",
+    "explanation": "A full agonist produces the maximal possible response (efficacy = 1) when it occupies receptors, whereas a partial agonist produces only a submaximal response even at 100% occupancy. Efficacy and affinity are independent properties, so a full agonist does not necessarily bind more tightly or have a lower EC50. A partial agonist may in fact have higher affinity than a full agonist, so options based on affinity or EC50 do not define the difference.",
     "reference": "Katzung's Basic & Clinical Pharmacology, 15th ed. — Chapter 2: Drug Receptors and Pharmacodynamics",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK557744/",
     "cognitive_level": "understanding"
@@ -5980,7 +5980,7 @@
       "Protein binding of gentamicin increases in uraemia"
     ],
     "correct": 0,
-    "explanation": "Gentamicin is renally excreted unchanged. In renal failure, GFR decreases, reducing gentamicin clearance and prolonging its half-life. Accumulation leads to nephrotoxicity and ototoxicity. Dose adjustment (extended interval or reduced dose) is required, guided by drug level monitoring (trough levels). Creatinine clearance is used to estimate dose adjustments.",
+    "explanation": "Gentamicin is excreted unchanged by the kidney, so the fall in GFR in renal failure reduces its clearance and prolongs its half-life. Without an extended interval or reduced dose the drug accumulates, causing nephrotoxicity and ototoxicity, so dosing is adjusted using creatinine clearance and trough levels. It follows first-order kinetics at therapeutic doses and is not hepatically metabolised, so the other options misattribute the problem.",
     "reference": "Katzung's Basic & Clinical Pharmacology, 15th ed. — Chapter 3: Pharmacokinetics and Pharmacodynamics",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK557744/",
     "cognitive_level": "applying"
@@ -5998,7 +5998,7 @@
       "Conjugation reactions adding polar groups"
     ],
     "correct": 3,
-    "explanation": "Phase II reactions are conjugation reactions that attach polar molecules (glucuronate, sulfate, glutathione, acetate, glycine, methyl groups) to drugs or Phase I metabolites, increasing water solubility for renal or biliary excretion. Phase I reactions (oxidation, reduction, hydrolysis) typically produce reactive intermediates; Phase II generally inactivates drugs and facilitates elimination.",
+    "explanation": "Phase II reactions are conjugation reactions that attach polar groups (glucuronate, sulfate, glutathione, acetate, glycine or methyl groups) to a drug or its Phase I metabolite. This increases water solubility and generally inactivates the drug, facilitating renal or biliary excretion. Oxidation, reduction, hydrolysis and CYP450-mediated hydroxylation are Phase I reactions, which can produce reactive intermediates rather than conjugates.",
     "reference": "Katzung's Basic & Clinical Pharmacology, 15th ed. — Chapter 4: Drug Biotransformation",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK544346/",
     "cognitive_level": "applying"
@@ -6052,7 +6052,7 @@
       "Volume of distribution and desired plasma concentration"
     ],
     "correct": 3,
-    "explanation": "Loading dose = (Vd × desired plasma concentration) / bioavailability. Vd determines how much drug is needed to fill the apparent volume of distribution and achieve the target concentration rapidly. Clearance determines maintenance dose. Loading doses are used when a rapid therapeutic effect is required (e.g. digoxin, amiodarone, phenytoin).",
+    "explanation": "Loading dose = (Vd × desired plasma concentration) / bioavailability, so it is set by the volume of distribution and the target concentration. Vd determines how much drug is needed to fill the apparent distribution volume and reach the target quickly, which is why loading doses are used for drugs such as digoxin, amiodarone and phenytoin. Clearance and dosing interval govern the maintenance dose, not the loading dose.",
     "reference": "Katzung's Basic & Clinical Pharmacology, 15th ed. — Chapter 3: Pharmacokinetics and Pharmacodynamics",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK557744/",
     "cognitive_level": "applying"
@@ -6106,7 +6106,7 @@
       "Beta-2"
     ],
     "correct": 3,
-    "explanation": "Beta-2 adrenoceptors mediate bronchodilation, uterine relaxation, and vasodilation in skeletal muscle. Activation stimulates Gs-adenylyl cyclase-cAMP pathway, relaxing smooth muscle. Beta-1 receptors mediate cardiac stimulation. Alpha-1 mediates vasoconstriction and mydriasis. Selective Beta-2 agonists (salbutamol) are used in asthma to minimise cardiac side effects.",
+    "explanation": "Beta-2 adrenoceptors mediate bronchodilation, acting through the Gs-adenylyl cyclase-cAMP pathway to relax bronchial smooth muscle. This is why selective beta-2 agonists such as salbutamol are used in asthma, with minimal cardiac side effects. Beta-1 receptors mediate cardiac stimulation and alpha-1 receptors mediate vasoconstriction and mydriasis, not bronchodilation.",
     "reference": "Katzung's Basic & Clinical Pharmacology, 15th ed. — Chapter 9: Adrenoceptor Agonists",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK534204/",
     "cognitive_level": "applying"
@@ -6124,7 +6124,7 @@
       "Nicotinic receptors at the cardiac ganglia"
     ],
     "correct": 1,
-    "explanation": "Atropine is a competitive muscarinic antagonist. Blocking M2 receptors at the SA node removes vagal (parasympathetic) tone, increasing heart rate. This is used therapeutically in bradycardia and organophosphate poisoning. M1 receptors mediate gastric secretion; M3 mediate glandular secretion and smooth muscle contraction.",
+    "explanation": "Atropine is a competitive muscarinic antagonist, and blocking M2 receptors at the SA node removes vagal tone and increases heart rate. This is why it is used in bradycardia and organophosphate poisoning. Beta-1 and alpha-1 adrenoceptors are not atropine targets, and cardiac ganglionic nicotinic receptors are not responsible for its effect on heart rate.",
     "reference": "Katzung's Basic & Clinical Pharmacology, 15th ed. — Chapter 8: Cholinoceptor-Blocking Drugs",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK507798/",
     "cognitive_level": "applying"
@@ -6142,7 +6142,7 @@
       "Naloxone and flumazenil"
     ],
     "correct": 1,
-    "explanation": "Organophosphate poisoning inhibits acetylcholinesterase, causing ACh accumulation at muscarinic (SLUDGE: salivation, lacrimation, urination, defecation, GI cramps, emesis; bradycardia, bronchospasm, miosis) and nicotinic synapses (fasciculations, paralysis). Atropine blocks muscarinic effects; pralidoxime (2-PAM) reactivates AChE if given early (before 'ageing').",
+    "explanation": "Organophosphates inhibit acetylcholinesterase, causing ACh accumulation at muscarinic synapses (salivation, lacrimation, urination, defecation, GI cramps, emesis, bradycardia, bronchospasm, miosis) and nicotinic synapses (fasciculations, paralysis). Atropine blocks the muscarinic effects, while pralidoxime (2-PAM) reactivates AChE if given early, before the enzyme 'ages'. Physostigmine and neostigmine are cholinesterase inhibitors and would worsen the toxicity.",
     "reference": "Katzung's Basic & Clinical Pharmacology, 15th ed. — Chapter 7: Cholinoceptor-Activating Drugs",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK507726/",
     "cognitive_level": "understanding"
@@ -6232,7 +6232,7 @@
       "Depolarising neuromuscular blocking agent"
     ],
     "correct": 3,
-    "explanation": "Succinylcholine (suxamethonium) is a depolarising neuromuscular blocker that binds nicotinic receptors and causes persistent depolarisation (Phase I block). Initial fasciculations reflect this depolarisation before flaccid paralysis ensues. Unlike non-depolarising agents, it is not reversed by neostigmine; it is metabolised by plasma cholinesterase. Used for rapid sequence intubation.",
+    "explanation": "Succinylcholine is a depolarising neuromuscular blocker that binds nicotinic receptors and causes persistent depolarisation (Phase I block), and the initial fasciculations reflect this depolarisation before flaccid paralysis develops. It is metabolised by plasma cholinesterase and is used for rapid sequence intubation. Non-depolarising agents are competitive nicotinic antagonists that cause no fasciculations and are reversed by neostigmine, which does not reverse succinylcholine.",
     "reference": "Katzung's Basic & Clinical Pharmacology, 15th ed. — Chapter 27: Skeletal Muscle Relaxants",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK499898/",
     "cognitive_level": "understanding"
@@ -6268,7 +6268,7 @@
       "Diabetes mellitus"
     ],
     "correct": 2,
-    "explanation": "Non-selective beta-blockers (propranolol) block beta-2 receptors in the bronchi, causing bronchoconstriction. This is dangerous in patients with asthma or COPD. Cardioselective beta-1 blockers (metoprolol, atenolol) are relatively safer in these patients but should still be used cautiously. Beta-blockers also mask hypoglycaemia symptoms in diabetics, but bronchospasm is the primary concern here.",
+    "explanation": "Non-selective beta-blockers such as propranolol block beta-2 receptors in bronchial smooth muscle, causing bronchoconstriction that can be severe in asthma or COPD. Cardioselective beta-1 blockers (metoprolol, atenolol) are relatively safer but still need caution in these patients. Diabetes is the main distractor because beta-blockers can mask hypoglycaemia symptoms, but bronchospasm is the primary danger here.",
     "reference": "Katzung's Basic & Clinical Pharmacology, 15th ed. — Chapter 10: Adrenoceptor Antagonists",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK534204/",
     "cognitive_level": "applying"
@@ -6304,7 +6304,7 @@
       "Pyridostigmine"
     ],
     "correct": 1,
-    "explanation": "Edrophonium (Tensilon) is an ultra-short-acting reversible AChE inhibitor used in the Tensilon test. In myasthenia gravis, IV edrophonium transiently increases ACh at the NMJ, briefly improving muscle strength. Its rapid onset and short duration (5 minutes) make it ideal for diagnostic use. Pyridostigmine (longer-acting) is used for chronic treatment.",
+    "explanation": "Edrophonium is an ultra-short-acting reversible AChE inhibitor used in the Tensilon test, in which IV edrophonium transiently raises ACh at the NMJ and briefly improves muscle strength in myasthenia gravis. Its rapid onset and short duration of a few minutes make it suitable for diagnosis. Pyridostigmine is longer-acting and is used for chronic treatment rather than diagnosis.",
     "reference": "Katzung's Basic & Clinical Pharmacology, 15th ed. — Chapter 7: Cholinoceptor-Activating Drugs",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK507726/",
     "cognitive_level": "applying"
@@ -6358,7 +6358,7 @@
       "Inhibiting ACh release from presynaptic motor nerve terminals"
     ],
     "correct": 3,
-    "explanation": "Botulinum toxin cleaves SNARE proteins (SNAP-25, synaptobrevin) required for acetylcholine vesicle fusion and release at the NMJ, causing flaccid paralysis. It is irreversible — recovery requires sprouting of new nerve terminals. Clinically used for focal dystonia, spasticity, hyperhidrosis, and cosmetic purposes. Lambert-Eaton syndrome involves autoantibodies against presynaptic VGCCs, not botulinum toxin.",
+    "explanation": "Botulinum toxin cleaves SNARE proteins (SNAP-25, synaptobrevin) needed for ACh vesicle fusion, so release from the presynaptic motor terminal fails and flaccid paralysis results. The effect is irreversible until new nerve terminals sprout, and it is used clinically for focal dystonia, spasticity, hyperhidrosis and cosmetic purposes. Lambert-Eaton syndrome involves autoantibodies against presynaptic voltage-gated calcium channels, which is a different mechanism from that of botulinum toxin.",
     "reference": "Katzung's Basic & Clinical Pharmacology, 15th ed. — Chapter 6: Introduction to Autonomic Pharmacology",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK507798/",
     "cognitive_level": "recall"
@@ -6757,7 +6757,7 @@
       "Triamterene"
     ],
     "correct": 1,
-    "explanation": "Furosemide is a loop diuretic that blocks the Na-K-2Cl cotransporter in the thick ascending limb of the loop of Henle, producing natriuresis and kaliuresis (urinary potassium wasting), which would help correct this patient's hyperkalaemia. Potassium-sparing diuretics — spironolactone, eplerenone, amiloride, and triamterene — block aldosterone or renal epithelial sodium channels, causing potassium retention and would dangerously worsen hyperkalaemia in this patient.",
+    "explanation": "Furosemide is a loop diuretic that blocks the Na-K-2Cl cotransporter in the thick ascending limb of the loop of Henle, lowering blood pressure through natriuresis. It also causes urinary potassium wasting, which would help correct hyperkalaemia rather than worsen it. Spironolactone, eplerenone, amiloride and triamterene are potassium-sparing diuretics that block aldosterone or epithelial sodium channels, so they cause potassium retention and would dangerously worsen hyperkalaemia.",
     "reference": "Katzung's Basic & Clinical Pharmacology, 15th ed. — Chapter 15",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK500032/",
     "cognitive_level": "applying"
@@ -7061,7 +7061,7 @@
       "Trimethoprim-sulfamethoxazole"
     ],
     "correct": 4,
-    "explanation": "Trimethoprim-sulfamethoxazole (co-trimoxazole) is contraindicated near term because sulfonamides displace bilirubin from albumin in the neonate, leading to kernicterus, and can cause haemolytic anaemia in neonates with G6PD deficiency. Trimethoprim is also a folate antagonist and is avoided in the first trimester. Nitrofurantoin is avoided at term (38–42 weeks) due to risk of neonatal haemolytic anaemia but is generally considered safe earlier in pregnancy. Amoxicillin and cephalexin are the safest options for UTI in pregnancy.",
+    "explanation": "Trimethoprim-sulfamethoxazole is contraindicated near term because sulfonamides displace bilirubin from albumin in the neonate, risking kernicterus, and can cause haemolytic anaemia in G6PD-deficient neonates. Trimethoprim is also a folate antagonist, which is why it is avoided in the first trimester as well. Nitrofurantoin carries a risk of neonatal haemolytic anaemia at term (38-42 weeks) but is generally acceptable earlier in pregnancy, while amoxicillin and cephalexin are safe options for UTI in pregnancy.",
     "reference": "Katzung's Basic & Clinical Pharmacology, 15th ed. — Chapter 46",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK532276/",
     "cognitive_level": "recall"
@@ -7688,7 +7688,7 @@
       "TNF-α blockade reduces neutrophil function, predisposing specifically to mycobacterial infection"
     ],
     "correct": 3,
-    "explanation": "TNF-α is a critical cytokine for the formation and structural integrity of granulomas — the immune structures that contain latent Mycobacterium tuberculosis infection. TNF-α inhibitors (etanercept, infliximab, adalimumab) disrupt granuloma maintenance, allowing reactivation of latent TB with risk of disseminated or miliary disease. All patients must be screened for latent TB before starting TNF-α inhibitors and treated with isoniazid prophylaxis if positive, before or concurrent with initiating the biologic. This risk applies to all TNF-α inhibitors as a class.",
+    "explanation": "TNF-α is essential for the formation and structural integrity of granulomas, the structures that contain latent Mycobacterium tuberculosis. TNF-α inhibitors (etanercept, infliximab, adalimumab) disrupt granuloma maintenance and can reactivate latent TB, sometimes as disseminated or miliary disease, so all patients are screened and given isoniazid prophylaxis if positive before or alongside the biologic. The risk is a class effect arising from granuloma disruption, not from altered isoniazid metabolism, direct stimulation of bacterial replication or neutrophil dysfunction.",
     "reference": "Katzung's Basic & Clinical Pharmacology, 15th ed. — Chapter 55",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK470410/",
     "cognitive_level": "recall"
@@ -9265,7 +9265,7 @@
       "Aspergillus fumigatus — septate hyphae at 45-degree angles, halo sign, treated with voriconazole"
     ],
     "correct": 4,
-    "explanation": "Invasive pulmonary aspergillosis (IPA) caused by Aspergillus fumigatus is the leading fungal infection in profoundly neutropenic patients; the halo sign on CT (ground-glass haemorrhagic infarction surrounding a central fungal nodule) represents angioinvasion and is an early radiological marker. Aspergillus produces septate hyphae with dichotomous branching at 45-degree angles — distinguishing it from Mucor/Rhizopus species which have broad, ribbon-like, pauci-septate hyphae branching at 90 degrees. Voriconazole is first-line treatment for IPA. The galactomannan antigen assay is a useful non-invasive diagnostic test for Aspergillus in high-risk patients.",
+    "explanation": "Invasive pulmonary aspergillosis due to Aspergillus fumigatus is the leading fungal infection in profoundly neutropenic patients, and the CT halo sign (haemorrhagic infarction around a fungal nodule) reflects angioinvasion. Aspergillus forms septate hyphae with dichotomous 45-degree branching, voriconazole is first-line treatment, and galactomannan antigen is a useful non-invasive test. Mucor/Rhizopus is the main distractor because it has broad, ribbon-like, pauci-septate hyphae branching at 90 degrees and is treated with amphotericin B.",
     "reference": "Jawetz, Melnick & Adelberg's Medical Microbiology, 28th ed. — Chapter 45",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK545171/",
     "cognitive_level": "recall"
@@ -9341,7 +9341,7 @@
       "Cyclospora cayetanensis — associated with imported raspberries"
     ],
     "correct": 1,
-    "explanation": "Cryptosporidium parvum causes self-limited watery diarrhoea in immunocompetent hosts but profuse, life-threatening cholera-like diarrhoea in severely immunocompromised patients (AIDS with CD4 <100). Its oocysts are small (4–6 μm), resist standard chlorination and most disinfectants (including many water treatment processes), and are detected by modified acid-fast staining. Nitazoxanide is the only approved antiparasitic but has minimal efficacy without immune reconstitution via ART. The organism completes its entire life cycle within a single host cell, residing in an intracellular but extracytoplasmic location that limits drug access.",
+    "explanation": "Cryptosporidium parvum causes self-limited diarrhoea in immunocompetent hosts but profuse, life-threatening diarrhoea in AIDS (CD4 <100), and its small 4-6 µm oocysts are detected by modified acid-fast staining. It is hard to treat because the oocysts resist chlorination, the parasite sits in an intracellular but extracytoplasmic niche that limits drug access, and nitazoxanide has minimal efficacy without immune reconstitution through ART. Isospora belli is the main distractor, as its oocysts are larger and it responds to TMP-SMX.",
     "reference": "Jawetz, Melnick & Adelberg's Medical Microbiology, 28th ed. — Chapter 50",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK534789/",
     "cognitive_level": "understanding"
@@ -10139,7 +10139,7 @@
       "Begins in mitochondria (ALA synthesis) → cytosol (steps 2–5) → returns to mitochondria (final steps including ferrochelatase)"
     ],
     "correct": 4,
-    "explanation": "Haem biosynthesis is a compartmentalised pathway: it begins in the mitochondria where ALA synthase condenses glycine and succinyl-CoA to form delta-aminolevulinic acid (ALA); ALA then moves to the cytosol for steps 2–5 (formation of porphobilinogen, hydroxymethylbilane, uroporphyrinogen III, and coproporphyrinogen III); the pathway then returns to the mitochondria for the final steps — oxidation of coproporphyrinogen III to protoporphyrinogen IX, oxidation to protoporphyrin IX, and finally insertion of ferrous iron by ferrochelatase to form haem. ALA synthase activity is feedback-inhibited by haem and induced by drugs that increase CYP450 demand.",
+    "explanation": "Haem synthesis begins in the mitochondria, where ALA synthase condenses glycine and succinyl-CoA to form ALA; ALA then moves to the cytosol for steps 2-5 (porphobilinogen through coproporphyrinogen III) and returns to the mitochondria for the final steps, ending with ferrochelatase inserting ferrous iron into protoporphyrin IX. ALA synthase is the regulated step, feedback-inhibited by haem and induced by drugs that increase CYP450 demand. The option placing the first step in the cytosol is wrong because glycine and succinyl-CoA condense in the mitochondria, not the cytosol.",
     "reference": "Lippincott's Illustrated Reviews: Biochemistry, 7th ed. — Chapter 21",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK544305/",
     "cognitive_level": "recall"
@@ -10614,7 +10614,7 @@
       "Galactokinase deficiency — galactose accumulation causing cataracts without liver involvement"
     ],
     "correct": 3,
-    "explanation": "Hereditary fructose intolerance (HFI) is caused by deficiency of aldolase B in the liver, kidney, and intestine; after fructose ingestion, fructokinase rapidly phosphorylates fructose to fructose-1-phosphate, which accumulates because aldolase B cannot cleave it, causing inhibition of glycogenolysis and gluconeogenesis (severe hypoglycaemia) and direct hepatotoxicity. Symptoms occur only after fructose or sucrose exposure (fruit juice, table sugar) — the infant was fine on breast milk or lactose-based formula. Reducing substances in urine reflect fructosuria (fructose is a reducing sugar), but glucose oxidase strips are negative because the reducing substance is fructose not glucose. Strict fructose avoidance prevents progression to cirrhosis.",
+    "explanation": "Hereditary fructose intolerance is caused by aldolase B deficiency, so fructose-1-phosphate accumulates after fructokinase phosphorylates fructose, inhibiting glycogenolysis and gluconeogenesis (severe hypoglycaemia) and injuring the liver. Symptoms appear only after fructose or sucrose exposure such as fruit juice, and urinary reducing substances reflect fructosuria while the glucose oxidase strip stays negative because the sugar is not glucose. Classic galactosaemia (GALT deficiency) is the main distractor, as it presents with jaundice and vomiting after milk (lactose) feeding, not fruit juice.",
     "reference": "Lippincott's Illustrated Reviews: Biochemistry, 7th ed. — Chapter 12",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK542243/",
     "cognitive_level": "recall"
