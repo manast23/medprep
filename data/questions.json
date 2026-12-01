@@ -4054,7 +4054,7 @@
       "Decreased triglyceride synthesis"
     ],
     "correct": 1,
-    "explanation": "Alcohol impairs hepatocyte function by increasing fatty acid synthesis, inhibiting beta-oxidation, and decreasing apolipoprotein synthesis — which is required for VLDL assembly. The net result is accumulation of triglycerides as lipid droplets within hepatocytes (steatosis).",
+    "explanation": "Alcohol impairs hepatocyte lipid handling by increasing fatty acid synthesis, inhibiting beta-oxidation and decreasing apolipoprotein synthesis, which is needed to assemble and export VLDL. The net result is accumulation of triglycerides as lipid droplets within hepatocytes (steatosis). Increased beta-oxidation would deplete fat rather than cause steatosis, so the options describing it or reduced triglyceride synthesis do not fit.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 2: Cell Injury, Cell Death, and Adaptations",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK541059/",
     "cognitive_level": "understanding"
@@ -4072,7 +4072,7 @@
       "Kidney"
     ],
     "correct": 0,
-    "explanation": "Coagulative necrosis occurs in most solid organs (heart, kidney, spleen) following ischemic infarction — cell outlines are preserved due to protein denaturation. The brain is the exception: ischemic brain infarcts undergo liquefactive necrosis because the CNS is rich in lipids and proteolytic enzymes, leading to dissolution of tissue.",
+    "explanation": "Coagulative necrosis occurs after ischaemic infarction in most solid organs (heart, kidney, spleen), with cell outlines preserved because protein denaturation blocks enzymatic digestion. The brain is the exception: ischaemic brain infarcts undergo liquefactive necrosis because the CNS is rich in lipids and proteolytic enzymes, leading to dissolution of tissue. The heart, kidney and spleen all show the typical coagulative pattern.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 2: Cell Injury, Cell Death, and Adaptations",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK557790/",
     "cognitive_level": "recall"
@@ -4090,7 +4090,7 @@
       "Fat necrosis"
     ],
     "correct": 0,
-    "explanation": "Caseous necrosis is the hallmark of tuberculosis and other granulomatous infections. Grossly it appears cheese-like (Latin: caseus); microscopically it shows amorphous eosinophilic debris without preserved cell outlines, surrounded by a granulomatous inflammatory reaction with Langhans giant cells.",
+    "explanation": "Caseous necrosis is the hallmark of tuberculosis and other granulomatous infections, appearing grossly cheese-like (Latin: caseus). Microscopically it shows amorphous eosinophilic debris without preserved cell outlines, surrounded by a granulomatous reaction with Langhans giant cells. Coagulative necrosis preserves cell outlines, liquefactive necrosis is typical of abscesses and the brain, and fat necrosis occurs in pancreatitis and breast trauma.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 2: Cell Injury, Cell Death, and Adaptations",
     "reference_url": "https://www.statpearls.com/articlemix/NBK557790/",
     "cognitive_level": "applying"
@@ -4108,7 +4108,7 @@
       "Coagulative necrosis of adipocytes"
     ],
     "correct": 2,
-    "explanation": "Fat necrosis in acute pancreatitis results from release of pancreatic lipases that digest peripancreatic fat. Free fatty acids released from triglycerides bind calcium ions to form calcium soaps (saponification), producing the characteristic chalky-white deposits seen grossly and microscopically.",
+    "explanation": "Fat necrosis in acute pancreatitis results from release of pancreatic lipases that digest peripancreatic fat. The free fatty acids released from triglycerides bind calcium ions to form calcium soaps (saponification), producing the chalky-white deposits seen grossly and microscopically. Caseous, liquefactive and coagulative necrosis do not explain this calcium-soap appearance.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 2: Cell Injury, Cell Death, and Adaptations",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK557790/",
     "cognitive_level": "understanding"
@@ -4126,7 +4126,7 @@
       "Cell shrinkage with chromatin condensation"
     ],
     "correct": 3,
-    "explanation": "Apoptosis is characterized by cell shrinkage, chromatin condensation (pyknosis), nuclear fragmentation (karyorrhexis), and formation of apoptotic bodies — all without membrane rupture or inflammatory response. Necrosis involves cell swelling, membrane disruption, and release of cellular contents that trigger inflammation.",
+    "explanation": "Apoptosis is characterised by cell shrinkage, chromatin condensation (pyknosis), nuclear fragmentation (karyorrhexis) and formation of apoptotic bodies, all without membrane rupture or an inflammatory response. Necrosis, in contrast, involves cell swelling, membrane disruption and release of cellular contents that trigger inflammation. Inflammation, plasma membrane rupture and cell swelling are therefore features of necrosis, not apoptosis.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 2: Cell Injury, Cell Death, and Adaptations",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK27361/",
     "cognitive_level": "understanding"
@@ -4144,7 +4144,7 @@
       "TNF receptor-associated proteins"
     ],
     "correct": 0,
-    "explanation": "The intrinsic pathway is regulated by the BCL-2 family. Pro-apoptotic members (BAX, BAK) promote mitochondrial outer membrane permeabilization, releasing cytochrome c. Anti-apoptotic members (BCL-2, BCL-XL) inhibit this. Cytochrome c forms the apoptosome with APAF-1, activating caspase-9 and the caspase cascade.",
+    "explanation": "The intrinsic pathway is regulated by the BCL-2 family: pro-apoptotic members (BAX, BAK) promote mitochondrial outer membrane permeabilisation, releasing cytochrome c, while anti-apoptotic members (BCL-2, BCL-XL) inhibit this. Cytochrome c forms the apoptosome with APAF-1, activating caspase-9 and the caspase cascade. Fas/Fas ligand and TNF receptor-associated proteins belong to the extrinsic pathway, and caspases are executioners rather than the regulators.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 2: Cell Injury, Cell Death, and Adaptations",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK27361/",
     "cognitive_level": "recall"
@@ -4234,7 +4234,7 @@
       "C4b"
     ],
     "correct": 2,
-    "explanation": "C3b is the principal opsonin of the complement system. It covalently coats microorganisms and is recognized by complement receptor 1 (CR1/CD35) on phagocytes, greatly enhancing phagocytosis. C5a is a potent chemotactic agent and anaphylatoxin. C4b also has opsonizing activity but is less potent than C3b.",
+    "explanation": "C3b is the principal opsonin of the complement system: it covalently coats microorganisms and is recognised by complement receptor 1 (CR1/CD35) on phagocytes, greatly enhancing phagocytosis. C4b also has opsonising activity but is less potent than C3b. C5a is a potent chemotactic agent and anaphylatoxin rather than an opsonin, and C1q mainly initiates the classical pathway.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 3: Inflammation and Repair",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK459254/",
     "cognitive_level": "applying"
@@ -4252,7 +4252,7 @@
       "C5-C9 deficiency"
     ],
     "correct": 1,
-    "explanation": "Hereditary angioedema is caused by C1 inhibitor (C1-INH) deficiency. C1-INH normally inhibits C1r/C1s as well as kallikrein and factor XIIa. Deficiency leads to uncontrolled classical pathway activation, complement consumption, and bradykinin accumulation — causing episodic angioedema. Low C4 between attacks is a diagnostic clue.",
+    "explanation": "Hereditary angioedema is caused by C1 inhibitor (C1-INH) deficiency, and C1-INH normally inhibits C1r/C1s as well as kallikrein and factor XIIa. Deficiency leads to uncontrolled classical pathway activation, complement consumption and bradykinin accumulation, causing episodic angioedema without urticaria. Persistently low C4 between attacks is a diagnostic clue, whereas C3, factor D and terminal component deficiencies do not produce this picture.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 5: Diseases of the Immune System",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK459254/",
     "cognitive_level": "applying"
@@ -4324,7 +4324,7 @@
       "EGF"
     ],
     "correct": 0,
-    "explanation": "VEGF (Vascular Endothelial Growth Factor) is the primary stimulus for angiogenesis. It promotes endothelial cell proliferation, migration, and tube formation. It is induced by hypoxia via HIF-1α. TGF-β drives fibrosis and ECM synthesis; PDGF recruits pericytes and smooth muscle cells; EGF promotes epithelial and fibroblast proliferation.",
+    "explanation": "VEGF is the primary stimulus for angiogenesis, promoting endothelial cell proliferation, migration and tube formation, and it is induced by hypoxia via HIF-1α. TGF-β drives fibrosis and ECM synthesis, PDGF recruits pericytes and smooth muscle cells, and EGF promotes epithelial and fibroblast proliferation. These other growth factors act on the healing wound but are not the main angiogenic signal.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 3: Inflammation and Repair",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK553033/",
     "cognitive_level": "applying"
@@ -4414,7 +4414,7 @@
       "LDL"
     ],
     "correct": 3,
-    "explanation": "LDL is the primary atherogenic lipoprotein. Oxidized LDL is taken up by macrophages via scavenger receptors, forming foam cells. Elevated LDL is the strongest modifiable lipid risk factor for atherosclerosis. HDL is protective, as it mediates reverse cholesterol transport from vessel walls to the liver.",
+    "explanation": "LDL is the primary atherogenic lipoprotein: oxidised LDL is taken up by macrophages via scavenger receptors, forming foam cells. Elevated LDL is the strongest modifiable lipid risk factor for atherosclerosis. HDL is protective because it mediates reverse cholesterol transport from vessel walls to the liver, whereas VLDL and IDL are less strongly associated.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 11: Blood Vessels",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK507799/",
     "cognitive_level": "applying"
@@ -4450,7 +4450,7 @@
       "Atherosclerosis"
     ],
     "correct": 3,
-    "explanation": "Atherosclerosis is the most common cause of abdominal aortic aneurysm (AAA). Atherosclerotic plaque disrupts the media, causing thinning and weakening of the aortic wall. AAAs typically occur infrarenally, affect men over 50, and carry risk of rupture — the most feared complication. Syphilis characteristically affects the thoracic aorta.",
+    "explanation": "Atherosclerosis is the most common cause of abdominal aortic aneurysm, because atherosclerotic plaque disrupts the media and causes thinning and weakening of the aortic wall. AAAs typically occur infrarenally, affect men over 50 and carry a risk of rupture, the most feared complication. Syphilitic aortitis characteristically affects the thoracic aorta, and cystic medial degeneration and Takayasu arteritis are less common causes.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 11: Blood Vessels",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK441963/",
     "cognitive_level": "understanding"
@@ -4486,7 +4486,7 @@
       "Dense collagen scar"
     ],
     "correct": 0,
-    "explanation": "At 1–3 days post-MI, the infarct shows coagulative necrosis with dense neutrophilic infiltration. The sequence: 0–4 hrs (no light microscopy change), 4–12 hrs (wavy fibers, early coagulative necrosis), 1–3 days (neutrophils peak), 3–7 days (macrophages replace neutrophils), 1–3 weeks (granulation tissue), >2 months (dense collagen scar).",
+    "explanation": "At 1–3 days after an MI the infarct shows coagulative necrosis with a dense neutrophilic infiltration, as neutrophils peak in this window. The sequence is 0–4 hours (no light microscopy change), 4–12 hours (wavy fibres, early coagulative necrosis), 1–3 days (neutrophils peak), 3–7 days (macrophages replace neutrophils), 1–3 weeks (granulation tissue) and over 2 months (dense collagen scar). Macrophages with granulation tissue and a dense scar appear later, so they do not fit day 3.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 12: The Heart",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK537076/",
     "cognitive_level": "applying"
@@ -4504,7 +4504,7 @@
       "Papillary muscle infarction"
     ],
     "correct": 1,
-    "explanation": "Free wall rupture most commonly occurs at 3–7 days post-MI when neutrophil-derived proteases maximally digest necrotic myocardium, creating the weakest point in the infarct zone. The softened, necrotic wall (myomalacia cordis) cannot withstand intracardiac pressure, resulting in rupture and cardiac tamponade.",
+    "explanation": "Free wall rupture most commonly occurs at 3–7 days post-MI, when neutrophil-derived proteases and macrophage activity maximally digest necrotic myocardium, creating the weakest point in the infarct zone. The softened, necrotic wall (myomalacia cordis) cannot withstand intracardiac pressure, resulting in rupture and cardiac tamponade. Fibroblast infiltration and scarring come later and add strength, and papillary muscle infarction causes mitral regurgitation rather than free wall rupture.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 12: The Heart",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK537076/",
     "cognitive_level": "applying"
@@ -4540,7 +4540,7 @@
       "Carcinoid syndrome"
     ],
     "correct": 1,
-    "explanation": "Libman-Sacks endocarditis is a non-bacterial thrombotic endocarditis associated with SLE and antiphospholipid syndrome. It is characterized by small, sterile, warty vegetations on both surfaces of the mitral and tricuspid valves — a distinguishing feature from rheumatic disease (line of closure only) and infective endocarditis (larger, destructive).",
+    "explanation": "Libman-Sacks endocarditis is a non-bacterial thrombotic endocarditis associated with SLE and antiphospholipid syndrome. It produces small, sterile, warty vegetations on both surfaces of the mitral and tricuspid valves. This distinguishes it from rheumatic disease (vegetations along the line of closure only) and from infective endocarditis (larger, destructive vegetations).",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 12: The Heart",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK534857/",
     "cognitive_level": "applying"
@@ -4612,7 +4612,7 @@
       "Haemolytic anaemia"
     ],
     "correct": 1,
-    "explanation": "Megaloblastic anaemia (B12 or folate deficiency) impairs DNA synthesis, causing defective nuclear maturation with continued cytoplasmic growth. This produces macro-ovalocytes and hypersegmented neutrophils (≥5 lobes in >5% of neutrophils). The MCV is elevated. Iron deficiency causes microcytic hypochromic anaemia; anaemia of chronic disease is normocytic.",
+    "explanation": "Megaloblastic anaemia (B12 or folate deficiency) impairs DNA synthesis, causing defective nuclear maturation with continued cytoplasmic growth. This produces macro-ovalocytes and hypersegmented neutrophils (≥5 lobes in >5% of neutrophils), with an elevated MCV. Iron deficiency causes a microcytic hypochromic anaemia and anaemia of chronic disease is normocytic, and neither gives hypersegmented neutrophils.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 14: Red Cell and Bleeding Disorders",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK441923/",
     "cognitive_level": "understanding"
@@ -4630,7 +4630,7 @@
       "Hepcidin-mediated sequestration of iron"
     ],
     "correct": 3,
-    "explanation": "Hepcidin, an acute-phase reactant elevated in chronic inflammation, blocks ferroportin on macrophages and enterocytes — trapping iron intracellularly and reducing its availability for erythropoiesis. This produces a normocytic (sometimes microcytic) anaemia with low serum iron, low TIBC, and elevated ferritin, distinguishing it from iron deficiency anaemia.",
+    "explanation": "Hepcidin, an acute-phase reactant raised in chronic inflammation, blocks ferroportin on macrophages and enterocytes, trapping iron intracellularly and reducing its availability for erythropoiesis. This produces a normocytic (sometimes microcytic) anaemia with low serum iron, low TIBC and elevated ferritin, which distinguishes it from iron deficiency anaemia. Reduced EPO and red cell destruction contribute less, and B12 deficiency is unrelated.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 14: Red Cell and Bleeding Disorders",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK441923/",
     "cognitive_level": "understanding"
@@ -4756,7 +4756,7 @@
       "BCL-6"
     ],
     "correct": 0,
-    "explanation": "Burkitt lymphoma is defined by translocation t(8;14), juxtaposing MYC on chromosome 8 with the IgH locus on chromosome 14, causing constitutive MYC overexpression and unchecked cell proliferation. Variant translocations t(2;8) and t(8;22) involve kappa and lambda light chain loci. EBV is implicated in the endemic (African) form. The 'starry sky' pattern reflects high turnover with apoptosis.",
+    "explanation": "Burkitt lymphoma is defined by the t(8;14) translocation, which juxtaposes MYC on chromosome 8 with the IgH locus on chromosome 14, causing constitutive MYC overexpression and unchecked proliferation. Variant translocations t(2;8) and t(8;22) involve the kappa and lambda light chain loci, and EBV is implicated in the endemic (African) form. The 'starry sky' pattern reflects high cell turnover with apoptosis, and BCL-2, cyclin D1 and BCL-6 are partners in other lymphomas.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 13: White Cell Disorders",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK537322/",
     "cognitive_level": "understanding"
@@ -4774,7 +4774,7 @@
       "Chronic lymphocytic leukaemia"
     ],
     "correct": 3,
-    "explanation": "The immunophenotype CD5+, CD19+, CD20 (dim), CD23+ is characteristic of CLL/SLL. CLL is the most common adult leukaemia in the Western world. CD5 co-expression with B-cell markers is a key feature. Mantle cell lymphoma also expresses CD5 but is CD23− and carries t(11;14)/cyclin D1 overexpression. Hairy cell leukaemia expresses CD11c, CD25, CD103, and TRAP.",
+    "explanation": "The immunophenotype CD5+, CD19+, CD20 (dim), CD23+ is characteristic of CLL/SLL, the most common adult leukaemia in the Western world, and CD5 co-expression with B-cell markers is a key feature. Mantle cell lymphoma also expresses CD5 but is CD23− and carries t(11;14) with cyclin D1 overexpression. Hairy cell leukaemia expresses CD11c, CD25, CD103 and TRAP, and follicular lymphoma is typically CD5−.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 13: White Cell Disorders",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK470235/",
     "cognitive_level": "understanding"
@@ -4792,7 +4792,7 @@
       "IgM"
     ],
     "correct": 1,
-    "explanation": "IgG is the most common M-protein in multiple myeloma (~55%), followed by IgA (~25%). IgM overproduction is characteristic of Waldenström macroglobulinaemia (lymphoplasmacytic lymphoma), not myeloma. Myeloma plasma cells express CD138 (syndecan-1) and CD38 but lack CD19 and CD20. Bence Jones proteins (free light chains in urine) cause tubular damage.",
+    "explanation": "IgG is the most common M-protein in multiple myeloma (~55%), followed by IgA (~25%). IgM overproduction is characteristic of Waldenström macroglobulinaemia (lymphoplasmacytic lymphoma), not myeloma. Myeloma plasma cells express CD138 (syndecan-1) and CD38 but lack CD19 and CD20, and Bence Jones proteins (free light chains in urine) cause tubular damage.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 13: White Cell Disorders",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK547rn/",
     "cognitive_level": "understanding"
@@ -4846,7 +4846,7 @@
       "Cigarette smoking"
     ],
     "correct": 3,
-    "explanation": "Centriacinar (centrilobular) emphysema predominantly affects the respiratory bronchioles in the upper lobes and is strongly associated with cigarette smoking. Panacinar emphysema affecting the entire acinus and predominantly involving the lower lobes is characteristic of alpha-1 antitrypsin deficiency.",
+    "explanation": "Centriacinar (centrilobular) emphysema predominantly affects the respiratory bronchioles in the upper lobes and is strongly associated with cigarette smoking. Panacinar emphysema affects the entire acinus, predominantly in the lower lobes, and is characteristic of alpha-1 antitrypsin deficiency. Coal worker's pneumoconiosis and intravenous drug use are linked to other patterns of lung injury.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 15: The Lung",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK482217/",
     "cognitive_level": "understanding"
@@ -4864,7 +4864,7 @@
       "Fibrosis obliterating alveolar spaces"
     ],
     "correct": 2,
-    "explanation": "Alpha-1 antitrypsin (AAT) is the main inhibitor of neutrophil elastase. AAT deficiency allows unopposed elastase activity, destroying alveolar walls and causing panacinar emphysema. The lower lobe predominance reflects greater perfusion and neutrophil traffic. The same mechanism in smokers is accelerated because cigarette smoke both recruits neutrophils and oxidatively inactivates AAT.",
+    "explanation": "Alpha-1 antitrypsin (AAT) is the main inhibitor of neutrophil elastase, so AAT deficiency allows unopposed elastase activity that destroys alveolar walls and causes panacinar emphysema. The lower lobe predominance reflects greater perfusion and neutrophil traffic there. The same mechanism is accelerated in smokers because cigarette smoke both recruits neutrophils and oxidatively inactivates AAT, whereas mucus plugging and fibrosis are not the cause.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 15: The Lung",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK482217/",
     "cognitive_level": "understanding"
@@ -4918,7 +4918,7 @@
       "Large cell carcinoma"
     ],
     "correct": 0,
-    "explanation": "Adenocarcinoma is the most common lung cancer overall and the most common type in non-smokers and women. It arises peripherally from bronchial mucosal glands, often with EGFR, ALK, or KRAS mutations. Squamous cell carcinoma is most strongly linked to smoking and arises centrally. Small cell carcinoma is the most aggressive, nearly always smoking-related, and centrally located.",
+    "explanation": "Adenocarcinoma is the most common lung cancer overall and the most common type in non-smokers and women. It arises peripherally from bronchial mucosal glands, often with EGFR, ALK or KRAS mutations. Squamous cell carcinoma is most strongly linked to smoking and arises centrally, and small cell carcinoma is the most aggressive, nearly always smoking-related and centrally located.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 15: The Lung",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK482357/",
     "cognitive_level": "understanding"
@@ -4954,7 +4954,7 @@
       "Type II pneumocytes"
     ],
     "correct": 1,
-    "explanation": "SCLC arises from Kulchitsky cells — neuroendocrine cells of the bronchial epithelium — and exhibits neuroendocrine differentiation (neurosecretory granules, expression of synaptophysin, chromogranin, NSE). This explains its paraneoplastic syndromes: SIADH (ectopic ADH), Cushing syndrome (ectopic ACTH), and Lambert-Eaton myasthenic syndrome.",
+    "explanation": "SCLC arises from Kulchitsky cells, the neuroendocrine cells of the bronchial epithelium, and shows neuroendocrine differentiation with neurosecretory granules and expression of synaptophysin, chromogranin and NSE. This explains its paraneoplastic syndromes: SIADH (ectopic ADH), Cushing syndrome (ectopic ACTH) and Lambert-Eaton myasthenic syndrome. Squamous cells, mucous gland cells and type II pneumocytes give rise to squamous carcinoma, mucinous tumours and adenocarcinoma respectively.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 15: The Lung",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK482357/",
     "cognitive_level": "understanding"
@@ -5008,7 +5008,7 @@
       "Adenocarcinoma"
     ],
     "correct": 3,
-    "explanation": "Barrett's oesophagus — intestinal metaplasia of the distal oesophageal squamous epithelium from chronic GERD — is the major risk factor for oesophageal adenocarcinoma. Squamous cell carcinoma arises in the upper/mid oesophagus and is associated with smoking, alcohol, and achalasia.",
+    "explanation": "Barrett's oesophagus is intestinal metaplasia of the distal oesophageal squamous epithelium from chronic GERD, and it is the major risk factor for oesophageal adenocarcinoma. Squamous cell carcinoma arises in the upper and mid oesophagus and is associated with smoking, alcohol and achalasia. Small cell carcinoma and leiomyosarcoma are rare and are not linked to Barrett's oesophagus.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 17: The Gastrointestinal Tract",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK441938/",
     "cognitive_level": "understanding"
@@ -5044,7 +5044,7 @@
       "Normal mucosa to dysplasia to carcinoma"
     ],
     "correct": 1,
-    "explanation": "The Correa cascade describes the stepwise progression driven by H. pylori: chronic gastritis to atrophic gastritis to intestinal metaplasia to dysplasia to intestinal-type gastric adenocarcinoma. Eradication of H. pylori halts or reverses early steps in this cascade.",
+    "explanation": "The Correa cascade describes the stepwise progression driven by H. pylori: chronic gastritis to atrophic gastritis, then intestinal metaplasia, then dysplasia, and finally intestinal-type gastric adenocarcinoma. Eradication of H. pylori halts or reverses early steps in this cascade. Squamous metaplasia, simple hyperplasia and direct progression from normal mucosa to dysplasia skip the key atrophic and metaplastic stages.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 17: The Gastrointestinal Tract",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK534233/",
     "cognitive_level": "understanding"
@@ -5134,7 +5134,7 @@
       "Iron-containing ferritin aggregates"
     ],
     "correct": 1,
-    "explanation": "Mallory-Denk bodies are intracytoplasmic eosinophilic inclusions composed of aggregated, ubiquitinated intermediate filaments (CK8 and CK18). Classically associated with alcoholic hepatitis, they are also seen in NASH, Wilson disease, and primary biliary cholangitis, reflecting impaired protein degradation under oxidative stress.",
+    "explanation": "Mallory-Denk bodies are intracytoplasmic eosinophilic inclusions composed of aggregated, ubiquitinated intermediate filaments (cytokeratins CK8 and CK18). They are classically associated with alcoholic hepatitis but are also seen in NASH, Wilson disease and primary biliary cholangitis, reflecting impaired protein degradation under oxidative stress. They are not glycogen, viral inclusions or ferritin aggregates, which are seen in other liver conditions.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 18: Liver and Biliary Tract",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK541059/",
     "cognitive_level": "understanding"
@@ -5170,7 +5170,7 @@
       "Zone 3 (centrilobular)"
     ],
     "correct": 3,
-    "explanation": "Zone 3 hepatocytes are farthest from the portal blood supply, receiving the most deoxygenated blood — making them most vulnerable to ischaemia. CYP2E1 (which activates paracetamol to NAPQI) is also highest in Zone 3, explaining centrilobular necrosis in paracetamol toxicity and right heart failure.",
+    "explanation": "Zone 3 hepatocytes are farthest from the portal blood supply and receive the most deoxygenated blood, making them most vulnerable to ischaemia. CYP2E1, which activates paracetamol to NAPQI, is also highest in Zone 3, explaining centrilobular necrosis in paracetamol toxicity and in right heart failure. Zone 1 (periportal) hepatocytes, closest to the oxygenated supply, are instead more affected by viral hepatitis and toxins such as phosphorus.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 18: Liver and Biliary Tract",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK541059/",
     "cognitive_level": "recall"
@@ -5206,7 +5206,7 @@
       "Choledocholithiasis"
     ],
     "correct": 1,
-    "explanation": "Primary sclerosing cholangitis (PSC) causes fibro-obliterative inflammation of both intra- and extrahepatic bile ducts, producing the classic beaded appearance on cholangiography. It is strongly associated with IBD (UC in ~75% of PSC cases), pANCA is positive in ~80%, and it carries significant risk of cholangiocarcinoma.",
+    "explanation": "Primary sclerosing cholangitis (PSC) causes fibro-obliterative inflammation of both intra- and extrahepatic bile ducts, producing the classic beaded appearance on cholangiography. It is strongly associated with IBD (ulcerative colitis in ~75% of PSC cases), pANCA is positive in ~80%, and it carries a significant risk of cholangiocarcinoma. Primary biliary cholangitis affects small intrahepatic ducts with anti-mitochondrial antibodies and does not show this beaded pattern.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 18: Liver and Biliary Tract",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK459365/",
     "cognitive_level": "recall"
@@ -5224,7 +5224,7 @@
       "Membranoproliferative GN"
     ],
     "correct": 1,
-    "explanation": "Post-streptococcal (post-infectious) glomerulonephritis shows subepithelial hump-shaped immune deposits (IgG, C3) on EM, corresponding to 'lumpy-bumpy' granular immunofluorescence. It presents 1–4 weeks after streptococcal infection with nephritic syndrome and is usually self-limiting in children.",
+    "explanation": "Post-streptococcal (post-infectious) glomerulonephritis shows subepithelial hump-shaped immune deposits (IgG, C3) on electron microscopy, corresponding to the 'lumpy-bumpy' granular immunofluorescence. It presents 1–4 weeks after streptococcal infection with nephritic syndrome and is usually self-limiting in children. Membranous nephropathy shows subepithelial spike-and-dome deposits, and IgA nephropathy shows mesangial deposits.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 20: The Kidney",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK534204/",
     "cognitive_level": "recall"
@@ -5350,7 +5350,7 @@
       "WT1"
     ],
     "correct": 3,
-    "explanation": "Wilms tumour is associated with loss-of-function mutations in WT1 (chromosome 11p13), a transcription factor essential for renal and gonadal development. WT1 mutations are found in sporadic cases and in WAGR syndrome (Wilms, Aniridia, Genitourinary anomalies, intellectual disability) and Denys-Drash syndrome.",
+    "explanation": "Wilms tumour is associated with loss-of-function mutations in WT1 (chromosome 11p13), a transcription factor essential for renal and gonadal development. WT1 mutations occur in sporadic cases and in WAGR syndrome (Wilms, aniridia, genitourinary anomalies, intellectual disability) and Denys-Drash syndrome. RB1 is linked to retinoblastoma, VHL to renal cell carcinoma and APC to colorectal cancer.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 10: Neoplasia",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK554349/",
     "cognitive_level": "recall"
@@ -5368,7 +5368,7 @@
       "Glomerulus"
     ],
     "correct": 0,
-    "explanation": "Ischaemic ATN primarily injures the proximal convoluted tubule (PCT) and the medullary thick ascending limb (TAL), which have the highest metabolic demands and are most vulnerable to ATP depletion. Tubular epithelial cell necrosis and casts cause luminal obstruction and back-leak of filtrate, resulting in oliguric acute kidney injury.",
+    "explanation": "Ischaemic ATN primarily injures the proximal convoluted tubule and the medullary thick ascending limb, which have the highest metabolic demands and are most vulnerable to ATP depletion. Tubular epithelial cell necrosis and casts cause luminal obstruction and back-leak of filtrate, resulting in oliguric acute kidney injury. The glomerulus, distal tubule and collecting duct are relatively spared in ischaemic injury.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 20: The Kidney",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK441959/",
     "cognitive_level": "recall"
@@ -5404,7 +5404,7 @@
       "Trichomonas vaginalis"
     ],
     "correct": 0,
-    "explanation": "HPV 16 and 18 (high-risk serotypes) are responsible for ~70% of cervical cancers. E6 protein degrades p53; E7 inactivates Rb — together driving uncontrolled cell proliferation. Infection occurs at the squamocolumnar transformation zone. Cervical cytology (Pap smear) and HPV vaccination are the cornerstones of prevention.",
+    "explanation": "HPV 16 and 18 (high-risk types) are responsible for ~70% of cervical cancers, with the E6 protein degrading p53 and E7 inactivating Rb, together driving uncontrolled cell proliferation. Infection occurs at the squamocolumnar transformation zone, and Pap cytology and HPV vaccination are the cornerstones of prevention. HSV-2, Chlamydia trachomatis and Trichomonas vaginalis are sexually transmitted but are not the causal oncogenic agents.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 22: The Female Genital Tract",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK441946/",
     "cognitive_level": "recall"
@@ -5422,7 +5422,7 @@
       "Hypoestrogenism"
     ],
     "correct": 2,
-    "explanation": "Type I endometrial carcinoma (endometrioid, ~80%) is driven by unopposed oestrogen stimulation causing endometrial hyperplasia progressing to carcinoma. Risk factors include obesity, anovulation, oestrogen-only HRT, and tamoxifen. PTEN mutation is the most common molecular alteration. Type II (serous, clear cell) is oestrogen-independent.",
+    "explanation": "Type I endometrial carcinoma (endometrioid, ~80%) is driven by unopposed oestrogen stimulation, causing endometrial hyperplasia that progresses to carcinoma. Risk factors include obesity, anovulation, oestrogen-only HRT and tamoxifen, and PTEN mutation is the most common molecular alteration. Type II (serous, clear cell) is oestrogen-independent, and progesterone excess is protective rather than causal.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 22: The Female Genital Tract",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK441946/",
     "cognitive_level": "recall"
@@ -5440,7 +5440,7 @@
       "Ovarian teratoma"
     ],
     "correct": 1,
-    "explanation": "Endometriosis is the presence of endometrial glands and stroma outside the uterus. Ovarian involvement produces endometriomas (chocolate cysts) filled with old haemorrhagic fluid. The retrograde menstruation theory (Sampson) is the most accepted pathogenesis. Complications include infertility, adhesions, and a small increased risk of ovarian carcinoma.",
+    "explanation": "Endometriosis is the presence of endometrial glands and stroma outside the uterus, and ovarian involvement produces endometriomas (chocolate cysts) filled with old haemorrhagic fluid. The retrograde menstruation theory (Sampson) is the most accepted pathogenesis, and complications include infertility, adhesions and a small increased risk of ovarian carcinoma. PCOS shows multiple small follicular cysts, and PID and teratoma do not produce chocolate cysts.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 22: The Female Genital Tract",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK279Brother/",
     "cognitive_level": "applying"
@@ -5476,7 +5476,7 @@
       "TP53"
     ],
     "correct": 1,
-    "explanation": "Hereditary ovarian carcinoma is predominantly caused by germline BRCA1 (chromosome 17q) and BRCA2 (chromosome 13q) mutations, accounting for ~15% of all ovarian cancers. High-grade serous carcinoma is the most common subtype; TP53 mutations are nearly universal in sporadic high-grade serous tumours but BRCA mutations drive the hereditary form.",
+    "explanation": "Hereditary ovarian carcinoma is predominantly caused by germline BRCA1 (chromosome 17q) and BRCA2 (chromosome 13q) mutations, which account for ~15% of all ovarian cancers. High-grade serous carcinoma is the most common subtype. TP53 mutations are nearly universal in sporadic high-grade serous tumours, but BRCA mutations drive the hereditary form, and MLH1 is linked to Lynch syndrome and KRAS to mucinous tumours.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 22: The Female Genital Tract",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK441946/",
     "cognitive_level": "recall"
@@ -5566,7 +5566,7 @@
       "Autoantibodies blocking thyroid peroxidase"
     ],
     "correct": 0,
-    "explanation": "Graves disease is caused by thyroid-stimulating immunoglobulins (TSI) — IgG autoantibodies that bind and chronically activate TSH receptors, driving unregulated thyroid hormone synthesis. It is the most common cause of hyperthyroidism and uniquely presents with diffuse goitre, exophthalmos, and pretibial myxoedema.",
+    "explanation": "Graves disease is caused by thyroid-stimulating immunoglobulins (TSI), IgG autoantibodies that bind and chronically activate TSH receptors, driving unregulated thyroid hormone synthesis. It is the most common cause of hyperthyroidism and uniquely presents with diffuse goitre, exophthalmos and pretibial myxoedema. Follicular cell destruction (thyroiditis) and TPO-blocking antibodies (Hashimoto) lower or transiently release hormone, and an ectopic TSH-secreting adenoma is a rare central cause.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 24: The Endocrine System",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK459262/",
     "cognitive_level": "understanding"
@@ -5584,7 +5584,7 @@
       "Anaplastic carcinoma"
     ],
     "correct": 0,
-    "explanation": "Papillary thyroid carcinoma (PTC) — the most common thyroid malignancy — shows diagnostic nuclear features: ground-glass 'Orphan Annie eye' nuclei, nuclear grooves, and pseudoinclusions. Psammoma bodies (concentric calcifications) are characteristic. PTC spreads via lymphatics and has an excellent prognosis. BRAF V600E mutation is the most common molecular alteration.",
+    "explanation": "Papillary thyroid carcinoma, the most common thyroid malignancy, shows diagnostic nuclear features: ground-glass 'Orphan Annie eye' nuclei, nuclear grooves and pseudoinclusions, along with psammoma bodies (concentric calcifications). It spreads via lymphatics and has an excellent prognosis, and BRAF V600E is the most common molecular alteration. Medullary carcinoma shows amyloid, follicular carcinoma lacks these nuclear features, and anaplastic carcinoma is highly aggressive with pleomorphic cells.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 24: The Endocrine System",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK459262/",
     "cognitive_level": "recall"
@@ -5656,7 +5656,7 @@
       "Parathyroid, adrenal cortex, pituitary"
     ],
     "correct": 0,
-    "explanation": "MEN1 (Wermer syndrome) is caused by germline MEN1 (menin) mutation and involves: parathyroid hyperplasia/adenoma (hyperparathyroidism — most common, >90%), pancreatic endocrine tumours (gastrinoma/Zollinger-Ellison most common), and anterior pituitary adenomas (prolactinoma most common). MEN2A involves thyroid (MTC), adrenal (phaeochromocytoma), and parathyroid.",
+    "explanation": "MEN1 (Wermer syndrome) is caused by germline MEN1 (menin) mutation and involves parathyroid hyperplasia or adenoma (hyperparathyroidism, the most common feature at >90%), pancreatic endocrine tumours (gastrinoma/Zollinger-Ellison most common) and anterior pituitary adenomas (prolactinoma most common). These are the three Ps: parathyroid, pituitary and pancreas. MEN2A instead involves thyroid (MTC), adrenal (phaeochromocytoma) and parathyroid.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 24: The Endocrine System",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK537339/",
     "cognitive_level": "recall"
@@ -5692,7 +5692,7 @@
       "Osteosarcoma"
     ],
     "correct": 3,
-    "explanation": "Osteosarcoma is the most common primary malignant bone tumour in adolescents. It arises in the metaphysis (distal femur, proximal tibia) and produces osteoid. Radiological features include a sunburst pattern (periosteal new bone) and Codman triangle (elevated periosteum). RB1 and TP53 mutations are implicated.",
+    "explanation": "Osteosarcoma is the most common primary malignant bone tumour in adolescents, arising in the metaphysis (distal femur, proximal tibia) and producing osteoid. Radiological features include a sunburst pattern (periosteal new bone) and a Codman triangle (elevated periosteum), and RB1 and TP53 mutations are implicated. Giant cell tumour affects the epiphysis, Ewing sarcoma shows onion-skin periosteal reaction in the diaphysis, and chondrosarcoma produces cartilage matrix.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 26: Bones, Joints, and Soft Tissue Tumours",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK549868/",
     "cognitive_level": "recall"
@@ -5728,7 +5728,7 @@
       "Hyperplastic synovial tissue with macrophages and fibroblasts"
     ],
     "correct": 3,
-    "explanation": "Pannus in rheumatoid arthritis is hyperplastic, invasive synovial tissue composed of proliferating synoviocytes, macrophages, and fibroblasts driven by TNF-α and IL-1. It erodes cartilage and subchondral bone via proteases and RANKL-mediated osteoclast activation, causing the characteristic joint destruction.",
+    "explanation": "Pannus in rheumatoid arthritis is hyperplastic, invasive synovial tissue composed of proliferating synoviocytes, macrophages and fibroblasts, driven by TNF-α and IL-1. It erodes cartilage and subchondral bone via proteases and RANKL-mediated osteoclast activation, causing the characteristic joint destruction. Urate crystals characterise gout, and neutrophilic exudate and fibrocartilage overgrowth do not form the pannus.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 26: Bones, Joints, and Soft Tissue Tumours",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK441987/",
     "cognitive_level": "recall"
@@ -5764,7 +5764,7 @@
       "Lichenoid interface dermatitis"
     ],
     "correct": 2,
-    "explanation": "Psoriasis shows regular epidermal acanthosis (thickening), parakeratosis (retained nuclei in stratum corneum), collections of neutrophils in the stratum corneum (Munro microabscesses), and thinning of the suprapapillary plate with dilated dermal papillary vessels — explaining the Auspitz sign (pinpoint bleeding on scale removal).",
+    "explanation": "Psoriasis shows regular epidermal acanthosis (thickening), parakeratosis (retained nuclei in the stratum corneum) and collections of neutrophils in the stratum corneum (Munro microabscesses). There is also thinning of the suprapapillary plate with dilated dermal papillary vessels, which explains the Auspitz sign (pinpoint bleeding on scale removal). Spongiosis suggests eczema, subepidermal blisters with IgG suggest pemphigoid, and lichenoid interface dermatitis suggests lichen planus.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 25: The Skin",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK559260/",
     "cognitive_level": "recall"
@@ -5800,7 +5800,7 @@
       "Hyperglycaemia with metabolic alkalosis"
     ],
     "correct": 0,
-    "explanation": "DKA results from absolute (or near-absolute) insulin deficiency, causing unrestrained lipolysis and hepatic ketogenesis (acetoacetate, beta-hydroxybutyrate). Accumulation of ketoacids produces a high anion gap metabolic acidosis. Hyperglycaemia causes osmotic diuresis with dehydration and electrolyte loss. Hyperglycaemic hyperosmolar state occurs in Type 2 DM with sufficient insulin to suppress ketosis.",
+    "explanation": "DKA results from absolute (or near-absolute) insulin deficiency, causing unrestrained lipolysis and hepatic ketogenesis (acetoacetate, beta-hydroxybutyrate), and accumulation of these ketoacids produces a high anion gap metabolic acidosis. Hyperglycaemia causes osmotic diuresis with dehydration and electrolyte loss. The hyperglycaemic hyperosmolar state occurs in type 2 diabetes, where residual insulin is sufficient to suppress ketosis, and DKA produces acidosis rather than alkalosis.",
     "reference": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. — Chapter 24: The Endocrine System",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK560723/",
     "cognitive_level": "recall"
