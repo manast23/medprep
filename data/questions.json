@@ -34,7 +34,7 @@
       "Flexor carpi ulnaris"
     ],
     "correct": 2,
-    "explanation": "Abductor pollicis brevis (APB) is innervated exclusively by the recurrent branch of the median nerve, which exits the carpal tunnel distally. Weakness here is specific to median nerve compression at the wrist. The first dorsal interosseous is ulnar-innervated. APB testing is the most clinically reliable confirmation of carpal tunnel syndrome.",
+    "explanation": "Abductor pollicis brevis (APB) is supplied by the recurrent (thenar) branch of the median nerve, so weakness of thumb abduction is the most reliable motor confirmation of median nerve compression at the wrist. Nocturnal paraesthesia in the lateral three and a half digits with a positive Tinel's sign at the wrist fits carpal tunnel syndrome. The first dorsal interosseous and flexor carpi ulnaris are ulnar-innervated, abductor pollicis longus is radial (posterior interosseous), and flexor digitorum profundus to the index and middle fingers is supplied by the anterior interosseous nerve, which arises proximal to the wrist.",
     "reference": "Gray's Anatomy, 42nd ed. — Chapter 50, Wrist and Hand",
     "cognitive_level": "applying",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK448179/"
@@ -213,7 +213,7 @@
       "Lateral epicondyle"
     ],
     "correct": 2,
-    "explanation": "The radial nerve winds around the spiral groove of the mid-shaft of the humerus. Fractures here commonly injure the radial nerve, resulting in wrist drop.",
+    "explanation": "The radial nerve winds around the spiral groove on the posterior mid-shaft of the humerus. Fractures here commonly injure it, causing wrist drop and sensory loss over the dorsal first web space. Surgical neck fractures endanger the axillary nerve instead, and the anatomical neck and lateral epicondyle are not the usual sites of radial nerve injury.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 9, Upper Limb",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK534840/"
@@ -232,7 +232,7 @@
       "Musculocutaneous nerve"
     ],
     "correct": 0,
-    "explanation": "The axillary nerve passes through the quadrangular space and lies in close relation to the surgical neck of the humerus. Injury causes paralysis of the deltoid and loss of sensation over the regimental badge area.",
+    "explanation": "The axillary nerve passes through the quadrangular space in close relation to the surgical neck of the humerus. Injury causes paralysis of the deltoid and loss of sensation over the 'regimental badge' area. The radial nerve is at risk in mid-shaft fractures, the ulnar nerve at the medial epicondyle, and the musculocutaneous nerve lies in the anterior compartment away from this site.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 9, Upper Limb",
     "cognitive_level": "applying",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK493212/"
@@ -251,7 +251,7 @@
       "Brachioradialis"
     ],
     "correct": 3,
-    "explanation": "Brachioradialis is the most powerful flexor when the forearm is in the mid-prone position. Brachialis is the true workhorse flexor in all positions, but brachioradialis dominates in mid-prone.",
+    "explanation": "Brachioradialis contributes most notably to elbow flexion when the forearm is in the mid-prone (neutral) position. Brachialis is the true workhorse flexor in all positions, but brachioradialis is the one that stands out in mid-prone. Biceps brachii flexes most effectively when the forearm is supinated, and pronator teres is mainly a pronator.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 9, Upper Limb",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK526110/"
@@ -270,7 +270,7 @@
       "Anterior interosseous nerve"
     ],
     "correct": 0,
-    "explanation": "Carpal tunnel syndrome compresses the median nerve, causing wasting of the thenar eminence (LOAF muscles — Lumbricals 1&2, Opponens pollicis, Abductor pollicis brevis, Flexor pollicis brevis) and loss of pinch grip.",
+    "explanation": "Carpal tunnel syndrome compresses the median nerve at the wrist, causing wasting of the thenar eminence, inability to abduct the thumb and loss of pinch grip. The thenar muscles affected are remembered as LOAF: Lumbricals 1 and 2, Opponens pollicis, Abductor pollicis brevis and Flexor pollicis brevis. Ulnar compression at Guyon's canal spares the thenar muscles, radial nerve injury at the spiral groove causes wrist drop, and anterior interosseous nerve palsy affects flexor pollicis longus and pronator quadratus rather than thumb abduction.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 9, Upper Limb",
     "cognitive_level": "applying",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK448179/"
@@ -289,7 +289,7 @@
       "Adduction of the thumb"
     ],
     "correct": 3,
-    "explanation": "The ulnar nerve innervates adductor pollicis. Loss of thumb adduction is tested by Froment's sign, where the patient uses flexor pollicis longus (median nerve) to compensate.",
+    "explanation": "The ulnar nerve innervates adductor pollicis, so thumb adduction is lost after ulnar injury at the medial epicondyle. This is tested by Froment's sign, in which the patient compensates by flexing the thumb interphalangeal joint using flexor pollicis longus (median nerve). Thumb opposition is median-supplied, finger extension is radial, and wrist flexion is only partly affected because flexor carpi radialis (median) still acts.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 9, Upper Limb",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK499892/"
@@ -308,7 +308,7 @@
       "Medial cord"
     ],
     "correct": 2,
-    "explanation": "The musculocutaneous nerve arises from the lateral cord (C5, C6, C7) of the brachial plexus. It innervates the muscles of the anterior compartment of the arm and continues as the lateral cutaneous nerve of the forearm.",
+    "explanation": "The musculocutaneous nerve arises from the lateral cord (C5, C6, C7) of the brachial plexus. It innervates the muscles of the anterior compartment of the arm (coracobrachialis, biceps brachii, brachialis) and continues as the lateral cutaneous nerve of the forearm. The medial cord gives the ulnar nerve and the posterior cord gives the axillary and radial nerves.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 9, Upper Limb",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK534199/"
@@ -327,7 +327,7 @@
       "C5, C6"
     ],
     "correct": 3,
-    "explanation": "Erb's palsy results from injury to C5 and C6 roots, typically from excessive lateral neck flexion during difficult delivery. The classic waiter's tip posture results from loss of shoulder abduction, lateral rotation, and elbow flexion.",
+    "explanation": "Erb's palsy results from injury to the C5 and C6 roots, typically from excessive lateral neck flexion during a difficult delivery. The classic waiter's tip posture results from loss of shoulder abduction, lateral rotation and elbow flexion. Injury to C8 and T1 causes Klumpke's palsy with a claw hand instead, and the C6–C7 and C7–C8 combinations do not give this posture.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 9, Upper Limb",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK500016/"
@@ -346,7 +346,7 @@
       "Subclavian vein"
     ],
     "correct": 2,
-    "explanation": "The cephalic vein runs along the lateral aspect of the arm and drains into the axillary vein in the deltopectoral groove. It is commonly used for IV access and venous cutdown.",
+    "explanation": "The cephalic vein runs along the lateral aspect of the arm and drains into the axillary vein in the deltopectoral groove. It is commonly used for IV access and venous cutdown. The basilic vein, by contrast, joins the brachial veins to form the axillary vein, and the subclavian vein begins only at the lateral border of the first rib.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 9, Upper Limb",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK546676/"
@@ -365,7 +365,7 @@
       "Axilla"
     ],
     "correct": 2,
-    "explanation": "Injury to the posterior interosseous nerve (deep branch of radial nerve) at the lateral epicondyle spares triceps and brachioradialis but causes finger and wrist extension weakness. Wrist drop is incomplete as radial wrist extensors are spared.",
+    "explanation": "Injury to the posterior interosseous nerve (deep branch of the radial nerve) at the lateral epicondyle spares the triceps and brachioradialis but weakens finger and wrist extension. Wrist drop is incomplete because the radial wrist extensors are spared. A lesion in the spiral groove or axilla would produce more proximal deficits, including sensory loss, and the anatomical snuffbox contains only the superficial sensory branch.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 9, Upper Limb",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK541046/"
@@ -384,7 +384,7 @@
       "Ulnar artery"
     ],
     "correct": 1,
-    "explanation": "The radial artery crosses the floor of the anatomical snuffbox, passing between the tendons of extensor pollicis longus and extensor pollicis brevis. The scaphoid bone forms the floor and is at risk of avascular necrosis following fracture.",
+    "explanation": "The radial artery crosses the floor of the anatomical snuffbox, passing deep to the tendons of extensor pollicis longus and extensor pollicis brevis. The scaphoid forms part of the floor and is at risk of avascular necrosis after fracture. The brachial, ulnar and anterior interosseous arteries do not pass through the snuffbox.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 9, Upper Limb",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK482228/"
@@ -422,7 +422,7 @@
       "Pisiform"
     ],
     "correct": 3,
-    "explanation": "The flexor retinaculum attaches medially to the pisiform and hook of hamate, and laterally to the scaphoid tubercle and trapezium. It forms the roof of the carpal tunnel.",
+    "explanation": "The flexor retinaculum attaches medially to the pisiform and the hook of the hamate, and laterally to the scaphoid tubercle and the trapezium. It forms the roof of the carpal tunnel. The lunate lies in the carpal floor and is not an attachment of the retinaculum, and the scaphoid and trapezium are lateral attachments.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 9, Upper Limb",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK545198/"
@@ -441,7 +441,7 @@
       "Median nerve at the wrist"
     ],
     "correct": 0,
-    "explanation": "Ulnar nerve injury at the elbow affects the medial two lumbricals, all interossei, hypothenar muscles, and adductor pollicis. Clawing is more pronounced than wrist injury because flexor digitorum profundus to ring and little fingers is also affected.",
+    "explanation": "Ulnar nerve injury affects the medial two lumbricals, all interossei, the hypothenar muscles and adductor pollicis, producing clawing of the ring and little fingers, sensory loss over the medial 1.5 fingers and a positive Froment's sign. A lesion at the elbow also paralyses flexor carpi ulnaris and the medial half of flexor digitorum profundus, which paradoxically makes the claw less marked than a wrist lesion (the ulnar paradox). Median nerve lesions would spare the interossei and hypothenar muscles, so they do not fit this picture.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 9, Upper Limb",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK499892/"
@@ -460,7 +460,7 @@
       "Posterior interosseous nerve"
     ],
     "correct": 0,
-    "explanation": "The anterior interosseous nerve (branch of median nerve) innervates flexor pollicis longus, flexor digitorum profundus to index and middle fingers, and pronator quadratus. Injury causes inability to flex the distal phalanx of index finger and loss of the OK sign.",
+    "explanation": "The anterior interosseous nerve (a branch of the median nerve) innervates flexor pollicis longus, flexor digitorum profundus to the index and middle fingers, and pronator quadratus. Injury causes inability to flex the distal phalanx of the index finger and thumb, so the 'OK' sign is lost, with no cutaneous sensory loss. The ulnar nerve at the elbow would spare the index finger, carpal tunnel compression arises distal to the origin of this branch, and the posterior interosseous nerve is a radial branch for finger extension.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 9, Upper Limb",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK525956/"
@@ -479,7 +479,7 @@
       "Teres major"
     ],
     "correct": 3,
-    "explanation": "The quadrangular space is bounded superiorly by teres minor, inferiorly by teres major, medially by the long head of triceps, and laterally by the surgical neck of the humerus. The axillary nerve and posterior circumflex humeral artery pass through it.",
+    "explanation": "The quadrangular space is bounded superiorly by teres minor, inferiorly by teres major, medially by the long head of triceps and laterally by the surgical neck of the humerus. The axillary nerve and the posterior circumflex humeral artery pass through it. Teres minor therefore forms the superior boundary and the long head of triceps the medial boundary, not the inferior one.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 9, Upper Limb",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK537324/"
@@ -555,7 +555,7 @@
       "Intertrochanteric fracture"
     ],
     "correct": 1,
-    "explanation": "Anterior hip dislocation occurs when the hip is forced into abduction and external rotation. The femoral head displaces anteriorly and inferiorly toward the obturator foramen. Loss of internal rotation and adduction is characteristic. Posterior dislocation is more common and presents with the limb in flexion, adduction, and internal rotation.",
+    "explanation": "Anterior hip dislocation occurs when the hip is forced into abduction and external rotation, and the femoral head displaces anteriorly and inferiorly toward the obturator foramen. Loss of internal rotation and adduction is characteristic. Posterior dislocation is more common and presents with the limb flexed, adducted and internally rotated, while pubic rami and intertrochanteric fractures do not displace the femoral head from the acetabulum.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 5, Lower Limb",
     "cognitive_level": "applying",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK507814/"
@@ -574,7 +574,7 @@
       "Gastrocnemius lateral head"
     ],
     "correct": 0,
-    "explanation": "The popliteal fossa is bounded superolaterally by biceps femoris, superomedially by semimembranosus and semitendinosus, and inferiorly by the two heads of gastrocnemius. The common peroneal nerve runs along the medial border of biceps femoris through this space.",
+    "explanation": "The popliteal fossa is bounded superolaterally by biceps femoris, superomedially by semimembranosus and semitendinosus, and inferiorly by the two heads of gastrocnemius. The common peroneal nerve runs along the medial border of biceps femoris through this space. Semimembranosus and semitendinosus form the medial boundary, and the lateral head of gastrocnemius forms the inferolateral boundary.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 5, Lower Limb",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK532891/"
@@ -612,7 +612,7 @@
       "Inferior gluteal artery"
     ],
     "correct": 2,
-    "explanation": "The medial circumflex femoral artery, a branch of the profunda femoris, provides the dominant blood supply to the femoral head in adults via the retinacular arteries. Disruption in femoral neck fractures causes avascular necrosis — a major complication, especially in displaced fractures.",
+    "explanation": "The medial circumflex femoral artery, a branch of the profunda femoris, provides the dominant blood supply to the femoral head in adults via the retinacular arteries. Disruption in femoral neck fractures causes avascular necrosis, a major complication especially in displaced fractures. The lateral circumflex femoral and obturator arteries contribute little in adults, and the inferior gluteal artery supplies only a minor anastomosis.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 5, Lower Limb",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK546658/"
@@ -707,7 +707,7 @@
       "Femoral nerve"
     ],
     "correct": 2,
-    "explanation": "Posterior hip dislocation — the most common type — drives the femoral head posteriorly toward the sciatic nerve, which lies in this region. Sciatic nerve injury occurs in up to 10–20% of cases, most commonly affecting the peroneal division, causing foot drop.",
+    "explanation": "Posterior hip dislocation, the most common type, drives the femoral head posteriorly toward the sciatic nerve, which lies in this region. Sciatic nerve injury occurs in up to 10–20% of cases, most commonly affecting the peroneal division and causing foot drop. The obturator and femoral nerves lie anteriorly and medially, and the superior gluteal nerve lies above piriformis, so they are not at risk here.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 5, Lower Limb",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK459319/"
@@ -840,7 +840,7 @@
       "Sympathetic chain"
     ],
     "correct": 0,
-    "explanation": "The phrenic nerve (C3, C4, C5) supplies the pericardium and central diaphragm. Irritation of the pericardium refers pain to the shoulder tip via the C4 dermatome — the same principle applies in diaphragmatic irritation from subphrenic abscess or haemoperitoneum.",
+    "explanation": "The phrenic nerve (C3, C4, C5) supplies the pericardium and the central diaphragm. Irritation of the pericardium refers pain to the shoulder tip via the C4 dermatome, the same principle seen in diaphragmatic irritation from a subphrenic abscess or haemoperitoneum. The intercostal nerves supply the peripheral diaphragm and chest wall, and the vagus carries visceral fibres without referring pain to the shoulder.",
     "reference": "Gray's Anatomy, 42nd ed. — Chapter 57, Pericardium and Heart",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK482452/"
@@ -878,7 +878,7 @@
       "Posterior descending artery"
     ],
     "correct": 1,
-    "explanation": "The SA node is supplied by the SA nodal artery, which arises from the right coronary artery in approximately 60% of individuals and from the left circumflex in 40%. RCA occlusion can therefore cause sinus bradycardia or sick sinus syndrome in addition to inferior MI.",
+    "explanation": "The SA node is supplied by the SA nodal artery, which arises from the right coronary artery in approximately 60% of individuals and from the left circumflex in 40%. RCA occlusion can therefore cause sinus bradycardia or sick sinus syndrome in addition to an inferior MI. The posterior descending artery usually supplies the AV node rather than the SA node, and the LAD does not supply the SA node.",
     "reference": "Gray's Anatomy, 42nd ed. — Chapter 57, Coronary Circulation",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK541008/"
@@ -897,7 +897,7 @@
       "Left anterior descending artery"
     ],
     "correct": 0,
-    "explanation": "Inferior MI (ST elevation in II, III, aVF) results from right coronary artery occlusion in the majority of cases, as the RCA supplies the inferior wall of the left ventricle via the posterior descending artery. Radiation to the jaw reflects C3–C5 referred pain pathways from the pericardium and myocardium.",
+    "explanation": "Inferior MI (ST elevation in II, III and aVF) results from right coronary artery occlusion in most cases, because the RCA supplies the inferior wall of the left ventricle via the posterior descending artery. Radiation to the jaw reflects cervical referred pain pathways from the pericardium and myocardium. LAD occlusion produces anterior ST elevation, and circumflex occlusion produces lateral changes.",
     "reference": "Gray's Anatomy, 42nd ed. — Chapter 57, Coronary Circulation",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK470572/"
@@ -916,7 +916,7 @@
       "Manubrium of the sternum"
     ],
     "correct": 1,
-    "explanation": "The superior mediastinum is bounded anteriorly by the manubrium, posteriorly by the bodies of T1–T4 vertebrae, superiorly by the thoracic inlet, and inferiorly by the sternal angle (angle of Louis) — the landmark for the 2nd costal cartilage and the carina.",
+    "explanation": "The superior mediastinum is bounded posteriorly by the bodies of the T1–T4 vertebrae, anteriorly by the manubrium and superiorly by the thoracic inlet. Its inferior boundary is the transverse thoracic plane at the sternal angle (angle of Louis), which also marks the 2nd costal cartilage and the level of the carina. The aortic arch and trachea are contents of the superior mediastinum rather than its posterior boundary.",
     "reference": "Gray's Anatomy, 42nd ed. — Chapter 56, Mediastinum",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK539819/"
@@ -1011,7 +1011,7 @@
       "Broad ligament"
     ],
     "correct": 3,
-    "explanation": "The broad ligament is a double fold of peritoneum that carries the uterine tubes (mesosalpinx), ovaries (mesovarium), and round ligament of the uterus (mesometrium). The round ligament runs from the uterine horn through the inguinal canal to the labium majus — the female equivalent of the gubernaculum.",
+    "explanation": "The broad ligament is a double fold of peritoneum that carries the uterine tubes (mesosalpinx), the ovaries (mesovarium) and the round ligament of the uterus (mesometrium). The round ligament runs from the uterine horn through the inguinal canal to the labium majus, and is the female equivalent of the gubernaculum. The mesosalpinx carries only the uterine tube, the suspensory ligament of the ovary carries ovarian vessels, and the median umbilical fold covers the urachal remnant.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 5, Pelvis",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK499943/"
@@ -1068,7 +1068,7 @@
       "Haustra"
     ],
     "correct": 1,
-    "explanation": "The three taenia coli converge at the base of the appendix — the most reliable surgical landmark for identifying it. The appendix position is variable (retrocaecal most common at ~65%), but tracing the taenia coli always leads to its base regardless of position.",
+    "explanation": "The three taenia coli converge at the base of the appendix, making them the most reliable surgical landmark for identifying it. Appendix position is variable (retrocaecal most common at ~65%), but tracing the taenia coli always leads to its base regardless of position. The mesoappendix carries the appendicular artery but is not a consistent guide to the base, and the ileum and haustra are not landmarks for it.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 4, Abdomen",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK459205/"
@@ -1125,7 +1125,7 @@
       "Common iliac artery bifurcation"
     ],
     "correct": 3,
-    "explanation": "The ureter crosses the common iliac artery bifurcation at the pelvic brim, making it vulnerable during pelvic surgery, hysterectomy, and colorectal resections. The mnemonic 'water under the bridge' refers to the ureter passing under the uterine artery in females — another site of surgical risk.",
+    "explanation": "The ureter crosses the bifurcation of the common iliac artery at the pelvic brim, making it vulnerable during pelvic surgery, hysterectomy and colorectal resections. In females it also passes under the uterine artery ('water under the bridge'), another site of surgical risk. The obturator and external iliac arteries do not cross the ureter at the brim, and the internal iliac artery is crossed only after the bifurcation.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 5, Pelvis",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK532980/"
@@ -1220,7 +1220,7 @@
       "Damage to the internal iliac artery"
     ],
     "correct": 0,
-    "explanation": "Ureteric transection during hysterectomy causes urinary leakage presenting as watery vaginal discharge (ureterovaginal fistula) with upstream hydronephrosis. The ureter is most vulnerable where it passes under the uterine artery — 'water under the bridge.' Ligation would cause hydronephrosis without leakage.",
+    "explanation": "Ureteric transection during hysterectomy causes urinary leakage that presents as watery vaginal discharge (ureterovaginal fistula) with upstream hydronephrosis. The ureter is most vulnerable where it passes under the uterine artery, the 'water under the bridge' site. Ligation would cause hydronephrosis without leakage, bladder perforation would cause a vesicovaginal fistula without hydronephrosis, and internal iliac artery damage presents with haemorrhage.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 5, Pelvis",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK507817/"
@@ -1277,7 +1277,7 @@
       "Right facial nerve nucleus in the pons"
     ],
     "correct": 0,
-    "explanation": "A lower motor neuron facial nerve palsy (Bell's palsy) affects all ipsilateral facial muscles including the forehead, because the upper facial muscles receive bilateral cortical innervation — spared in UMN lesions. Taste and hearing are intact, localising the lesion distal to the chorda tympani and stapedius branch, i.e. at or below the stylomastoid foramen.",
+    "explanation": "A lower motor neuron facial nerve palsy (Bell's palsy) affects all ipsilateral facial muscles including the forehead, because the upper facial muscles receive bilateral cortical innervation that is spared in UMN lesions. Intact taste and hearing localise the lesion distal to the chorda tympani and the nerve to stapedius, that is, at or below the stylomastoid foramen. Internal capsule and cortical lesions are UMN lesions that would spare the forehead, and a pontine nuclear lesion would usually involve neighbouring structures.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 11, Head and Neck",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK482290/"
@@ -1315,7 +1315,7 @@
       "Internal branch of the superior laryngeal nerve"
     ],
     "correct": 1,
-    "explanation": "The recurrent laryngeal nerve innervates all intrinsic laryngeal muscles except cricothyroid. Injury causes hoarseness and loss of vocal power. The external branch of the superior laryngeal nerve innervates only cricothyroid (pitch control) — its isolated injury causes loss of high pitch without significant hoarseness. Both nerves are at risk during thyroidectomy.",
+    "explanation": "The recurrent laryngeal nerve innervates all the intrinsic laryngeal muscles except cricothyroid, and its injury causes hoarseness and loss of vocal power. The external branch of the superior laryngeal nerve innervates only cricothyroid (pitch control), and its isolated injury causes loss of high pitch without significant hoarseness. Both nerves lie close to the thyroid vessels and are at risk in thyroidectomy, whereas the hypoglossal nerve and the sensory internal branch do not cause this picture.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 11, Head and Neck",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK560832/"
@@ -1353,7 +1353,7 @@
       "Cholesteatoma"
     ],
     "correct": 3,
-    "explanation": "Cholesteatoma is an abnormal collection of keratinising squamous epithelium in the middle ear, appearing as a pearly white mass. It erodes ossicles and surrounding structures causing conductive hearing loss. Untreated, it can erode the tegmen, facial nerve canal, or semicircular canals. Acoustic neuroma causes sensorineural hearing loss.",
+    "explanation": "Cholesteatoma is an abnormal collection of keratinising squamous epithelium in the middle ear, appearing as a pearly white mass behind a retracted drum. It erodes the ossicles and surrounding structures, causing conductive hearing loss, and untreated it can erode the tegmen, facial nerve canal or semicircular canals. Acoustic neuroma causes sensorineural loss, otosclerosis has a normal drum, and otitis media with effusion shows a fluid level behind a dull drum.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 11, Head and Neck",
     "cognitive_level": "applying",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK448108/"
@@ -1448,7 +1448,7 @@
       "Parapharyngeal space"
     ],
     "correct": 2,
-    "explanation": "The lingual nerve passes through the pterygomandibular space, running medial to the mandible and just below the mucosa of the third molar region. It is vulnerable during inferior alveolar nerve blocks and lower wisdom tooth extraction, causing ipsilateral tongue numbness and altered taste.",
+    "explanation": "The lingual nerve passes through the pterygomandibular space, running medial to the mandible just below the mucosa of the third molar region. It is vulnerable during inferior alveolar nerve blocks and lower wisdom tooth extraction, causing ipsilateral tongue numbness and altered taste. The retropharyngeal and parapharyngeal spaces lie deeper and do not carry the lingual nerve toward the tongue.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 11, Head and Neck",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK546652/"
@@ -1524,7 +1524,7 @@
       "Trigeminal nerve"
     ],
     "correct": 2,
-    "explanation": "The facial nerve exits the stylomastoid foramen and enters the parotid gland, dividing into temporofacial and cervicofacial divisions and then into five terminal branches (temporal, zygomatic, buccal, marginal mandibular, cervical). Parotid tumours, surgery, or penetrating injuries risk facial nerve damage causing ipsilateral facial palsy.",
+    "explanation": "The facial nerve exits the stylomastoid foramen and enters the parotid gland, dividing into temporofacial and cervicofacial divisions and then into five terminal branches (temporal, zygomatic, buccal, marginal mandibular, cervical). Parotid tumours, surgery or penetrating injuries therefore risk ipsilateral facial palsy. The auriculotemporal nerve is related to the gland but carries sensation and secretomotor fibres, so neither it nor the glossopharyngeal and trigeminal nerves control facial expression.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 11, Head and Neck",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK554569/"
@@ -1619,7 +1619,7 @@
       "Week 6 — holoprosencephaly"
     ],
     "correct": 2,
-    "explanation": "Neural tube closure occurs during week 4. The rostral neuropore closes around day 25 — failure causes anencephaly. The caudal neuropore closes around day 27 — failure causes spina bifida. Folic acid supplementation before conception reduces the risk by approximately 70% by supporting normal neural tube closure.",
+    "explanation": "Neural tube closure occurs during week 4: the rostral neuropore closes around day 25, and failure causes anencephaly, while the caudal neuropore closes around day 27, and failure causes spina bifida. Folic acid supplementation before conception reduces the risk by approximately 70% by supporting normal neural tube closure. Week 3 is when neurulation begins, and holoprosencephaly arises from failed forebrain cleavage rather than neuropore closure.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 8, Neuroanatomy",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK557414/"
@@ -1638,7 +1638,7 @@
       "Corticospinal tract"
     ],
     "correct": 0,
-    "explanation": "Parkinson's disease results from degeneration of dopaminergic neurons in the substantia nigra pars compacta, depleting dopamine in the striatum. This disrupts the balance between direct (facilitatory) and indirect (inhibitory) basal ganglia pathways, resulting in reduced thalamic activation and the classic triad of tremor, rigidity, and bradykinesia.",
+    "explanation": "Parkinson's disease results from degeneration of dopaminergic neurons in the substantia nigra pars compacta, depleting dopamine in the striatum, so the nigrostriatal pathway is most affected. This disrupts the balance between the direct (facilitatory) and indirect (inhibitory) basal ganglia pathways, reducing thalamic activation and producing the classic triad of tremor, rigidity and bradykinesia. Cerebellar-thalamic lesions cause intention tremor and ataxia, dorsal column lesions cause sensory loss, and corticospinal lesions cause weakness and spasticity.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 8, Neuroanatomy",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK536995/"
@@ -1657,7 +1657,7 @@
       "CN IX and CN X"
     ],
     "correct": 1,
-    "explanation": "The oculomotor (CN III) nucleus lies in the midbrain at the level of the superior colliculus, and the trochlear (CN IV) nucleus at the inferior colliculus. CN V, VI, VII, and VIII nuclei are in the pons. CN IX, X, XI, and XII nuclei are in the medulla. CN IV is the only cranial nerve to exit dorsally from the brainstem.",
+    "explanation": "The oculomotor (CN III) nucleus lies in the midbrain at the level of the superior colliculus, and the trochlear (CN IV) nucleus lies at the level of the inferior colliculus. The nuclei of CN V, VI, VII and VIII lie in the pons and those of CN IX, X, XI and XII in the medulla, so the other pairings are not midbrain nuclei. CN IV is also the only cranial nerve to exit dorsally from the brainstem.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 8, Neuroanatomy",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK551509/"
@@ -1714,7 +1714,7 @@
       "Spastic paralysis and hyperreflexia from the outset"
     ],
     "correct": 1,
-    "explanation": "Acute spinal cord transection causes spinal shock — flaccid paralysis with absent reflexes below the lesion, due to sudden loss of descending facilitatory inputs. After days to weeks, spinal reflex arcs recover in isolation from supraspinal control, producing UMN signs: spastic paralysis, hyperreflexia, and extensor plantar responses.",
+    "explanation": "Acute spinal cord transection causes spinal shock, with flaccid paralysis and absent reflexes below the lesion because of the sudden loss of descending facilitatory input. After days to weeks the spinal reflex arcs recover in isolation from supraspinal control, producing UMN signs: spastic paralysis, hyperreflexia and extensor plantar responses. Spasticity and hyperreflexia from the outset do not occur because the shock phase comes first, and a transection produces motor loss together with sensory loss rather than sensory loss alone.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 8, Neuroanatomy",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK448163/"
@@ -1752,7 +1752,7 @@
       "Right posterior cerebral artery"
     ],
     "correct": 3,
-    "explanation": "The posterior cerebral artery supplies the visual cortex (occipital lobe). Right PCA occlusion causes left homonymous hemianopia. Macular sparing occurs because the macula has dual blood supply from both PCA and MCA branches at the occipital pole. AF is a major risk factor for cardioembolic strokes.",
+    "explanation": "The posterior cerebral artery supplies the visual cortex of the occipital lobe, so right PCA occlusion causes a left homonymous hemianopia. Macular sparing occurs because the occipital pole has a dual blood supply from PCA and MCA branches. Atrial fibrillation is a major risk factor for cardioembolic stroke, and a left-sided or MCA occlusion would produce right-sided field loss or hemiparesis and cortical signs rather than isolated hemianopia.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 8, Neuroanatomy",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK532296/"
@@ -1866,7 +1866,7 @@
       "Parietal cells"
     ],
     "correct": 3,
-    "explanation": "Parietal (oxyntic) cells secrete both hydrochloric acid (via H+/K+ ATPase) and intrinsic factor, essential for vitamin B12 absorption. Chief cells secrete pepsinogen. G cells secrete gastrin. Autoimmune destruction of parietal cells causes achlorhydria and pernicious anaemia due to loss of intrinsic factor.",
+    "explanation": "Parietal (oxyntic) cells secrete both hydrochloric acid, via H⁺/K⁺-ATPase, and intrinsic factor, which is essential for vitamin B12 absorption. Autoimmune destruction of parietal cells causes achlorhydria and pernicious anaemia through loss of intrinsic factor. Chief cells secrete pepsinogen, G cells secrete gastrin and mucous neck cells secrete mucus.",
     "reference": "Junqueira's Basic Histology, 15th ed. — Chapter 15, Digestive Tract",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK547758/"
@@ -1923,7 +1923,7 @@
       "Fibronectin"
     ],
     "correct": 0,
-    "explanation": "Collagen is the most abundant protein in the body, comprising about 30% of total protein mass. It provides tensile strength to tendons, ligaments, skin, and bone. Type I collagen is the most common overall. Elastin provides elastic recoil. Reticulin (type III collagen) forms the scaffolding of lymph nodes, spleen, and liver.",
+    "explanation": "Collagen is the most abundant protein in the body, making up about 30% of total protein mass, and it provides tensile strength to tendons, ligaments, skin and bone, with type I being the most common. Elastin provides elastic recoil, and reticulin (type III collagen) forms the scaffolding of lymph nodes, spleen and liver. Fibronectin is an adhesive glycoprotein that links cells to the extracellular matrix rather than a tensile fibre.",
     "reference": "Junqueira's Basic Histology, 15th ed. — Chapter 5, Connective Tissue",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK542226/"
@@ -2056,7 +2056,7 @@
       "Columnar metaplasia — predisposes to adenocarcinoma"
     ],
     "correct": 1,
-    "explanation": "Squamous metaplasia in the bronchial epithelium is a reversible adaptive response to chronic irritation from smoking. The protective pseudostratified epithelium is replaced by hardier stratified squamous epithelium. However, this predisposes to squamous cell carcinoma of the lung if the stimulus (smoking) persists. Cessation of smoking can allow reversal of metaplasia.",
+    "explanation": "Squamous metaplasia in the bronchial epithelium is a reversible adaptive response to chronic irritation from smoking, in which the protective pseudostratified ciliated epithelium is replaced by hardier stratified squamous epithelium. If the stimulus persists it predisposes to squamous cell carcinoma of the lung, and smoking cessation can allow reversal of the metaplasia. It is not hyperplasia (an increase in cell number), dysplasia (disordered growth) or columnar metaplasia, since the new epithelium is squamous.",
     "reference": "Junqueira's Basic Histology, 15th ed. — Chapter 17, Respiratory System",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK564510/"
@@ -2094,7 +2094,7 @@
       "Prolactinoma"
     ],
     "correct": 3,
-    "explanation": "Prolactinoma is the most common functioning pituitary adenoma. Histologically, pituitary adenomas show a monotonous sheet-like growth pattern replacing the normal acinar architecture, with granular cytoplasm reflecting hormone storage. Immunohistochemistry for prolactin confirms the diagnosis. Amenorrhoea-galactorrhoea syndrome is the classic clinical presentation.",
+    "explanation": "Prolactinoma is the most common functioning pituitary adenoma, and amenorrhoea-galactorrhoea syndrome is its classic presentation. Histologically, pituitary adenomas show a monotonous sheet-like growth pattern replacing the normal acinar architecture, with granular cytoplasm reflecting hormone storage, and immunohistochemistry positive for prolactin confirms the diagnosis. A non-functioning adenoma would not stain for prolactin, and meningioma and craniopharyngioma have different histology and do not produce hyperprolactinaemia from hormone secretion.",
     "reference": "Junqueira's Basic Histology, 15th ed. — Chapter 20, Endocrine Glands",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK459347/"
