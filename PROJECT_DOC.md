@@ -146,7 +146,7 @@ Overwhelmingly direct factual/mechanism/identification questions. A "clinical" q
 
 **Additional flags to check during QA passes:**
 - **"Too long to be wrong"** — don't let the correct option be conspicuously longer/more detailed than distractors.
-- **3-option items are acceptable** — don't force a 4th/5th filler distractor onto a topic that only supports 2–3 plausible wrong answers; forced fillers hurt quality more than fewer options.
+- **Option-count standard (decided Dec 2026):** every NEW question has exactly 5 options (A–E). Existing questions keep their current option count — the ~336 older 4-option questions (Anatomy, Physiology, Pathology, part of Pharmacology) are deliberately NOT being backfilled. If a new fact can't support 4 plausible wrong answers, pick a different fact or angle rather than adding a filler distractor.
 - **Negative-phrased items** (if ever unavoidable) capped at ~10% of any given test.
 
 ---
@@ -372,11 +372,11 @@ QA spot-checks across all subjects found the classification generally sound, wit
 - All 800 questions have valid `cognitive_level` and `type` values; all required schema fields present
 
 **Flagged, not auto-fixed (content decisions, not mechanical fixes):**
-- **Option count inconsistency**: Anatomy/Physiology/Pathology are mostly 4-option (NBME-style 5-option standard adopted later); Pharmacology is a 30/70 mix; Microbiology/Biochemistry/Community Medicine/Forensic Medicine are consistently 5-option. Reflects the standard evolving over the project's timeline — not itself an error, but worth deciding whether to backfill a 5th distractor into the older 4-option questions for consistency.
+- **Option count inconsistency**: Anatomy/Physiology/Pathology are mostly 4-option (NBME-style 5-option standard adopted later); Pharmacology is a 30/70 mix; Microbiology/Biochemistry/Community Medicine/Forensic Medicine are consistently 5-option. Reflects the standard evolving over the project's timeline — not an error. **DECIDED (Dec 2026): leave older questions as they are; the 5-option rule applies to new questions only.**
 - **Explanation sentence-count**: Community Medicine and Forensic Medicine are 100% exactly 3 sentences (per Section 6a standard); other subjects range 1–9 sentences (mostly 3–4), since the "exactly 3 sentences" rule was formalized after they were written.
 - **- ✅ **Anatomy `reference_url` backfill — COMPLETE.** All 105 Anatomy questions now have a verified StatPearls/NCBI Bookshelf source (one uses Radiopaedia — the neck lymph-node-levels question). Each URL was individually matched to the specific fact tested (not just the general topic) via live web search, with the article content checked against the question/answer before assigning. ✅ **Physiology `reference_url` backfill — COMPLETE.** All remaining 61 Physiology questions (Cardiovascular, Nervous System, Respiratory, Renal & Body Fluids, Endocrinology) now have a verified StatPearls/NCBI Bookshelf source, individually matched to the specific fact tested. Physiology's reference_url coverage is now 111/111 (100%).
 
-With all three remaining tasks complete, the question bank (800 questions, 8 subjects) and quiz sampling logic are considered production-ready. Any further work is optional content polish (backfilling Anatomy reference URLs, standardizing option counts, or tightening explanation lengths on the earlier-written subjects).
+With all three remaining tasks complete, the question bank (800 questions, 8 subjects) and quiz sampling logic are considered production-ready. Any further work is optional content polish. (Option-count standardization was decided against — see the option-count standard above; explanation lengths were normalized to 3 sentences in Dec 2026.)
 
 ---
 
@@ -480,3 +480,11 @@ Requested after launch prep: a medium batch (~50–100) spread across all 8 subj
 - `data/questions.json` is now over 1 MB, so the GitHub Contents API returns an empty `content` field. Fetch it with the header `Accept: application/vnd.github.raw+json` (get the `sha` from a normal metadata request) — decoding `data['content']` as base64 will fail.
 - Scratch files in the sandbox can disappear between turns; keep batch-builder scripts in a single call, or re-create them, and push each subject batch immediately after QA rather than holding several in the sandbox.
 - Fine-grained PATs expire; a 401 mid-session means ask for a fresh token (the finished batch stays in the sandbox until the next reset).
+
+---
+
+## Dec 2026 QA pass (post-launch)
+
+- **Explanations:** all 174 off-standard explanations (Anatomy 41, Physiology 72, Pathology 42, Pharmacology 15, Microbiology 2, Biochemistry 2) rewritten to exactly 3 sentences; the whole bank (880) now passes the 3-sentence check.
+- **Question fixes (IDs 13, 23, 29, 69, 145, 323, 367, 499, 503, 570):** ambiguous or inaccurate stems corrected, out-of-format case stems in Microbiology/Biochemistry converted to direct-fact stems, and weak distractors replaced. Correct answers unchanged.
+- **Option count:** decided to keep existing counts and use 5 options for all new questions only.
