@@ -243,7 +243,7 @@
     "topic": "Elbow Flexion",
     "subtopic": "Upper Limb",
     "type": "factual",
-    "question": "Which muscle is the main flexor of the elbow when the forearm is in mid-prone position?",
+    "question": "Which elbow flexor is most active when the forearm is in the mid-prone position?",
     "options": [
       "Biceps brachii",
       "Brachialis",
@@ -251,7 +251,7 @@
       "Brachioradialis"
     ],
     "correct": 3,
-    "explanation": "Brachioradialis contributes most notably to elbow flexion when the forearm is in the mid-prone (neutral) position. Brachialis is the true workhorse flexor in all positions, but brachioradialis is the one that stands out in mid-prone. Biceps brachii flexes most effectively when the forearm is supinated, and pronator teres is mainly a pronator.",
+    "explanation": "Brachioradialis is most active as an elbow flexor when the forearm is in the mid-prone (neutral) position, as when hammering or lifting a cup. Brachialis is the true workhorse flexor in all positions, and biceps brachii acts best when the forearm is supinated. Pronator teres is mainly a pronator and contributes little to elbow flexion.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 9, Upper Limb",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK526110/"
@@ -433,15 +433,15 @@
     "topic": "Ulnar Nerve Claw Hand",
     "subtopic": "Upper Limb",
     "type": "clinical",
-    "question": "A patient presents with clawing of the ring and little fingers, loss of sensation over the medial 1.5 fingers, and a positive Froment's sign. Which nerve is injured and where?",
+    "question": "Clawing of the ring and little fingers, loss of sensation over the medial 1.5 fingers and a positive Froment's sign indicate injury to which nerve?",
     "options": [
-      "Ulnar nerve at the elbow",
-      "Median nerve at the elbow",
-      "Ulnar nerve at the wrist",
-      "Median nerve at the wrist"
+      "Ulnar nerve",
+      "Median nerve",
+      "Radial nerve",
+      "Musculocutaneous nerve"
     ],
     "correct": 0,
-    "explanation": "Ulnar nerve injury affects the medial two lumbricals, all interossei, the hypothenar muscles and adductor pollicis, producing clawing of the ring and little fingers, sensory loss over the medial 1.5 fingers and a positive Froment's sign. A lesion at the elbow also paralyses flexor carpi ulnaris and the medial half of flexor digitorum profundus, which paradoxically makes the claw less marked than a wrist lesion (the ulnar paradox). Median nerve lesions would spare the interossei and hypothenar muscles, so they do not fit this picture.",
+    "explanation": "The ulnar nerve supplies the medial two lumbricals, the interossei, the hypothenar muscles and adductor pollicis, so its injury causes clawing of the ring and little fingers, loss of sensation over the medial 1.5 fingers and a positive Froment's sign. Froment's sign is compensatory flexion of the thumb interphalangeal joint by flexor pollicis longus (median nerve) when the patient tries to grip paper between thumb and index finger. The median nerve supplies the thenar muscles and the lateral three and a half digits, the radial nerve injury causes wrist drop, and the musculocutaneous nerve is confined to the anterior arm.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 9, Upper Limb",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK499892/"
@@ -547,7 +547,7 @@
     "topic": "Hip Dislocation",
     "subtopic": "Lower Limb",
     "type": "clinical",
-    "question": "A 70-year-old woman falls and develops severe groin pain. She cannot internally rotate or abduct her right hip. X-ray shows the femoral head displaced inferiorly and medially. What is the most likely diagnosis?",
+    "question": "A 70-year-old woman falls and develops severe groin pain. She holds her right leg abducted and externally rotated and cannot adduct or internally rotate it. X-ray shows the femoral head displaced inferiorly and medially. What is the most likely diagnosis?",
     "options": [
       "Posterior hip dislocation",
       "Anterior hip dislocation",
@@ -555,7 +555,7 @@
       "Intertrochanteric fracture"
     ],
     "correct": 1,
-    "explanation": "Anterior hip dislocation occurs when the hip is forced into abduction and external rotation, and the femoral head displaces anteriorly and inferiorly toward the obturator foramen. Loss of internal rotation and adduction is characteristic. Posterior dislocation is more common and presents with the limb flexed, adducted and internally rotated, while pubic rami and intertrochanteric fractures do not displace the femoral head from the acetabulum.",
+    "explanation": "Anterior hip dislocation occurs when the hip is forced into abduction and external rotation, and the femoral head displaces anteriorly and inferiorly toward the obturator foramen. The limb is held abducted and externally rotated, so adduction and internal rotation are lost. Posterior dislocation is more common and presents with the limb flexed, adducted and internally rotated, while pubic rami and intertrochanteric fractures do not displace the femoral head from the acetabulum.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 5, Lower Limb",
     "cognitive_level": "applying",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK507814/"
@@ -1307,7 +1307,7 @@
     "topic": "Thyroidectomy Nerve Injury",
     "subtopic": "Head & Neck",
     "type": "clinical",
-    "question": "A 65-year-old woman undergoes a total thyroidectomy. Postoperatively she has a hoarse voice and cannot raise her vocal pitch. Which nerve was injured?",
+    "question": "A 65-year-old woman undergoes a total thyroidectomy and is hoarse postoperatively. Which nerve was most likely injured?",
     "options": [
       "External branch of the superior laryngeal nerve",
       "Recurrent laryngeal nerve",
@@ -1315,7 +1315,7 @@
       "Internal branch of the superior laryngeal nerve"
     ],
     "correct": 1,
-    "explanation": "The recurrent laryngeal nerve innervates all the intrinsic laryngeal muscles except cricothyroid, and its injury causes hoarseness and loss of vocal power. The external branch of the superior laryngeal nerve innervates only cricothyroid (pitch control), and its isolated injury causes loss of high pitch without significant hoarseness. Both nerves lie close to the thyroid vessels and are at risk in thyroidectomy, whereas the hypoglossal nerve and the sensory internal branch do not cause this picture.",
+    "explanation": "The recurrent laryngeal nerve innervates all the intrinsic laryngeal muscles except cricothyroid, and its injury causes hoarseness and loss of vocal power. The external branch of the superior laryngeal nerve innervates only cricothyroid, so its isolated injury causes loss of high pitch without significant hoarseness. Both nerves lie close to the thyroid vessels and are at risk in thyroidectomy, but the hypoglossal nerve and the sensory internal branch do not cause hoarseness.",
     "reference": "Snell's Clinical Anatomy by Regions, 10th ed. — Chapter 11, Head and Neck",
     "cognitive_level": "understanding",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK560832/"
@@ -2737,10 +2737,10 @@
       "Decreased arterial PO₂",
       "Stimulation of peripheral chemoreceptors",
       "Increased arterial PCO₂",
-      "Decreased CSF pH"
+      "Metabolic acidosis (decreased arterial pH)"
     ],
     "correct": 2,
-    "explanation": "Central chemoreceptors in the medulla are exquisitely sensitive to CO₂ and H⁺, so rising PaCO₂ lowers CSF pH as CO₂ crosses the blood-brain barrier and stimulates ventilation, making it the most powerful normal stimulus. Hypoxia acts through peripheral chemoreceptors but is a weaker, secondary stimulus. In chronic hypercapnia, as in COPD, hypoxic drive becomes the primary stimulus.",
+    "explanation": "Central chemoreceptors in the medulla are exquisitely sensitive to CO₂ and H⁺, so rising PaCO₂ lowers CSF pH as CO₂ crosses the blood-brain barrier and stimulates ventilation, making it the most powerful normal stimulus. Hypoxia and metabolic acidosis act mainly through peripheral chemoreceptors and are weaker stimuli. In chronic hypercapnia, as in COPD, hypoxic drive becomes the primary stimulus.",
     "reference": "Guyton and Hall Medical Physiology, 14th ed. — Chapter 42, Regulation of Respiration",
     "cognitive_level": "recall",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK538146/"
@@ -5938,13 +5938,13 @@
     "type": "factual",
     "question": "A full agonist differs from a partial agonist in that a full agonist:",
     "options": [
-      "Produces maximal efficacy even at low receptor occupancy",
+      "Can produce the maximal response of the tissue (high intrinsic efficacy)",
       "Has a lower EC50",
       "Cannot be antagonised competitively",
       "Has higher receptor affinity"
     ],
     "correct": 0,
-    "explanation": "A full agonist produces the maximal possible response (efficacy = 1) when it occupies receptors, whereas a partial agonist produces only a submaximal response even at 100% occupancy. Efficacy and affinity are independent properties, so a full agonist does not necessarily bind more tightly or have a lower EC50. A partial agonist may in fact have higher affinity than a full agonist, so options based on affinity or EC50 do not define the difference.",
+    "explanation": "A full agonist has high intrinsic efficacy and can produce the maximal response of the tissue, whereas a partial agonist produces only a submaximal response even at full receptor occupancy. Efficacy and affinity are independent properties, so a full agonist does not necessarily bind more tightly or have a lower EC50. Both full and partial agonists can be competitively antagonised, so the remaining options do not define the difference.",
     "reference": "Katzung's Basic & Clinical Pharmacology, 15th ed. — Chapter 2: Drug Receptors and Pharmacodynamics",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK557744/",
     "cognitive_level": "understanding"
@@ -6748,7 +6748,7 @@
     "subject": "Pharmacology",
     "subtopic": "Cardiovascular Pharmacology",
     "type": "factual",
-    "question": "In a patient with hyperkalaemia and hypertension, which class of diuretics lowers blood pressure without worsening potassium levels?",
+    "question": "Which diuretic can lower blood pressure in hyperkalaemia without raising serum potassium?",
     "options": [
       "Amiloride",
       "Furosemide",
@@ -9256,13 +9256,13 @@
     "subject": "Microbiology",
     "subtopic": "Mycology & Parasitology",
     "type": "factual",
-    "question": "Bronchoalveolar lavage in a neutropenic patient shows septate hyphae branching at 45-degree angles, with a CT halo sign. Which organism is this, and what is first-line treatment?",
+    "question": "Which organism is the most common cause of invasive pulmonary mould infection in neutropenic patients, and what is its first-line treatment?",
     "options": [
       "Mucor species — broad aseptate hyphae branching at 90 degrees, treated with amphotericin B",
       "Pneumocystis jirovecii — cysts on silver stain, treated with trimethoprim-sulfamethoxazole",
       "Cryptococcus neoformans — encapsulated yeast, India ink positive, treated with amphotericin B + flucytosine",
       "Candida albicans — pseudohyphae, treated with fluconazole",
-      "Aspergillus fumigatus — septate hyphae at 45-degree angles, halo sign, treated with voriconazole"
+      "Aspergillus fumigatus — septate hyphae with acute-angle branching, treated with voriconazole"
     ],
     "correct": 4,
     "explanation": "Invasive pulmonary aspergillosis due to Aspergillus fumigatus is the leading fungal infection in profoundly neutropenic patients, and the CT halo sign (haemorrhagic infarction around a fungal nodule) reflects angioinvasion. Aspergillus forms septate hyphae with dichotomous 45-degree branching, voriconazole is first-line treatment, and galactomannan antigen is a useful non-invasive test. Mucor/Rhizopus is the main distractor because it has broad, ribbon-like, pauci-septate hyphae branching at 90 degrees and is treated with amphotericin B.",
@@ -9332,13 +9332,13 @@
     "subject": "Microbiology",
     "subtopic": "Mycology & Parasitology",
     "type": "factual",
-    "question": "Modified acid-fast stain of stool shows small (4–6 µm) pink oocysts in an immunocompromised patient. Why is this infection difficult to treat in AIDS?",
+    "question": "Which protozoan, identified by small (4–6 µm) acid-fast oocysts in stool, causes chronic life-threatening diarrhoea in AIDS with no reliably effective treatment without immune reconstitution?",
     "options": [
       "Giardia lamblia — quadrinucleate cysts, treated with metronidazole",
-      "Cryptosporidium parvum — self-limited in immunocompetent; chronic and life-threatening in AIDS with no reliably effective treatment without immune reconstitution",
+      "Cryptosporidium parvum — small 4–6 µm oocysts on modified acid-fast stain",
       "Isospora belli — larger acid-fast oocysts, treated with TMP-SMX",
-      "Microsporidia — modified trichrome stain, causes chronic diarrhoea in AIDS",
-      "Cyclospora cayetanensis — associated with imported raspberries"
+      "Microsporidia — spores seen on modified trichrome stain",
+      "Cyclospora cayetanensis — larger acid-fast oocysts, linked to imported raspberries"
     ],
     "correct": 1,
     "explanation": "Cryptosporidium parvum causes self-limited diarrhoea in immunocompetent hosts but profuse, life-threatening diarrhoea in AIDS (CD4 <100), and its small 4-6 µm oocysts are detected by modified acid-fast staining. It is hard to treat because the oocysts resist chlorination, the parasite sits in an intracellular but extracytoplasmic niche that limits drug access, and nitazoxanide has minimal efficacy without immune reconstitution through ART. Isospora belli is the main distractor, as its oocysts are larger and it responds to TMP-SMX.",
@@ -10604,8 +10604,8 @@
     "id": 570,
     "subject": "Biochemistry",
     "subtopic": "Carbohydrate Metabolism",
-    "type": "clinical",
-    "question": "A 1-year-old develops jaundice, vomiting, and hypoglycaemia after introduction of fruit juice. Urine has reducing substances but glucose oxidase strip is negative. Which diagnosis fits?",
+    "type": "factual",
+    "question": "Which condition presents with vomiting, hypoglycaemia and jaundice after fructose or sucrose ingestion, with reducing substances in the urine but a negative glucose oxidase strip?",
     "options": [
       "Classic galactosaemia — GALT deficiency causing galactose-1-phosphate accumulation in liver, brain, and kidneys",
       "Fructokinase deficiency — benign fructosuria with no organ damage",
