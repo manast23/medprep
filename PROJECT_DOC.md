@@ -488,3 +488,19 @@ Requested after launch prep: a medium batch (~50–100) spread across all 8 subj
 - **Explanations:** all 174 off-standard explanations (Anatomy 41, Physiology 72, Pathology 42, Pharmacology 15, Microbiology 2, Biochemistry 2) rewritten to exactly 3 sentences; the whole bank (880) now passes the 3-sentence check.
 - **Question fixes (IDs 13, 23, 29, 69, 145, 323, 367, 499, 503, 570):** ambiguous or inaccurate stems corrected, out-of-format case stems in Microbiology/Biochemistry converted to direct-fact stems, and weak distractors replaced. Correct answers unchanged.
 - **Option count:** decided to keep existing counts and use 5 options for all new questions only.
+
+---
+
+## Year 1 coverage plan & Anatomy gap-fill (started Dec 2026)
+
+**Decisions:** (1) Primary audience is medical college students, Year 1 first (Anatomy, Physiology, Biochemistry); NRE/graduate audience is a later side channel only. (2) Write enough questions per subtopic that a student practising it covers what the curriculum needs, working subject by subject in MBBS-year order. (3) Coverage rule: every syllabus bullet gets at least 2 questions testing different facts; no subtopic under 15 questions (Forensic Medicine currently has 10 subtopics under 10 questions).
+
+**Anatomy audit (against NRE 2023 syllabus, applied anatomy only):** 68 topic groups; 16 had zero questions, 7 had one. Biggest hole is developmental anatomy/embryology (3 of 8 groups touched). Zero-question groups: gut/urogenital, musculoskeletal, respiratory and skin/breast development; general embryology; hypothalamus; meninges; Dupuytren/hand infections; rotator cuff/frozen shoulder; ankle/bunion; prostate; perineum; pudendal block; head injury/mandible; scalp; orbit/eye. Upper Limb (17 questions) is nerve-injury heavy and misses clavicle/radius/ulna/hamate fractures, dislocations, rotator cuff, cannulation vessels and breast (~25 questions needed). Note the NRE syllabus is applied anatomy only; a Year 1 college course also needs core descriptive anatomy, so the real target depends on the pilot university's syllabus.
+
+**Embryology batch 1 (IDs 881-890, `subtopic: "Embryology"`):** Meckel diverticulum, omphalocele, Hirschsprung disease, horseshoe kidney, hypospadias, bicornuate uterus, anti-Mullerian hormone/Sertoli cells, syndactyly, oesophageal atresia types, ectopic pregnancy site. Cognitive mix 5 recall / 4 understanding / 1 applying (Anatomy target 45-55 / 35-45 / 10-15); 9 factual + 1 clinical (one-line trigger); 5 options each; correct-answer positions even (2 per letter); all explanations exactly 3 sentences. Bank total now 890.
+- References (all StatPearls/NCBI Bookshelf, confirmed via search): NBK499960 Meckel (confirmed from a secondary citation to the StatPearls article), NBK519010 Omphalocele, NBK562142 Hirschsprung, NBK431105 Horseshoe Kidney, NBK482122 Hypospadias, NBK559309 Embryology Genitourinary (used for bicornuate uterus and AMH), NBK557704 Syndactyly, NBK560848 Esophageal Atresia, NBK547660 Fallopian Tubes anatomy (ampulla = most common ectopic site).
+- Figures follow the cited sources (e.g. oesophageal atresia with distal fistula ~84%, isolated atresia ~8%, H-type ~4%, ampulla ~70% of tubal ectopics).
+- QA: duplicate scan across the whole bank (no overlap on tested facts); correct-answer re-derivation; format checks. A separate commit shortened the correct options in IDs 885 and 886 to avoid a length cue.
+- The app builds subtopic lists from the data, so a new subtopic needs no code change.
+
+**Next:** remaining embryology groups (neural crest/pharyngeal arches, cardiac development, respiratory, skin/breast, general embryology), then Upper Limb gaps (~25), then Lower Limb, Head & Neck, Thorax, Abdomen applied gaps, and neuroanatomy gaps. Run the dedicated QA pass after every 20 new questions.
