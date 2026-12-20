@@ -16551,5 +16551,195 @@
     "reference": "StatPearls — Sexual Assault Evidence Collection and Documentation",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK557397/",
     "cognitive_level": "applying"
+  },
+  {
+    "id": 881,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "Persistence of the proximal part of the vitelline duct results in which anomaly?",
+    "options": [
+      "Annular pancreas",
+      "Intestinal malrotation",
+      "Meckel diverticulum",
+      "Gastroschisis",
+      "Duodenal atresia"
+    ],
+    "correct": 2,
+    "explanation": "Meckel diverticulum is a remnant of the omphalomesenteric (vitelline) duct, which normally separates from the gut and involutes around week 7, and it arises on the antimesenteric border of the ileum. It is the most common congenital anomaly of the gastrointestinal tract and follows the rule of 2s (about 2% of people, about 2 feet from the ileocaecal valve, about 2 inches long). Duodenal atresia, annular pancreas, malrotation and gastroschisis arise from other developmental errors and do not involve the vitelline duct.",
+    "reference": "StatPearls — Meckel Diverticulum",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK499960/",
+    "cognitive_level": "recall"
+  },
+  {
+    "id": 882,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "Herniated bowel covered by a peritoneal-amniotic membrane at the base of the umbilical cord is characteristic of which defect?",
+    "options": [
+      "Omphalocele",
+      "Gastroschisis",
+      "Umbilical hernia",
+      "Patent urachus",
+      "Congenital diaphragmatic hernia"
+    ],
+    "correct": 0,
+    "explanation": "Omphalocele is a midline defect in which abdominal contents fail to return to the abdominal cavity and stay herniated at the base of the umbilical cord, enclosed in a sac of peritoneum and amnion. It is frequently associated with other anomalies and syndromes, such as Beckwith-Wiedemann syndrome and trisomies 13, 18 and 21. Gastroschisis is the main differential, a paraumbilical defect usually to the right of the cord with free-floating, uncovered bowel.",
+    "reference": "StatPearls — Omphalocele",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK519010/",
+    "cognitive_level": "understanding"
+  },
+  {
+    "id": 883,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "clinical",
+    "question": "A neonate fails to pass meconium, and rectal biopsy shows no ganglion cells. Which embryonic cells failed to migrate into the gut wall?",
+    "options": [
+      "Somatic mesoderm",
+      "Endodermal cells",
+      "Paraxial mesoderm",
+      "Surface ectoderm cells",
+      "Neural crest cells"
+    ],
+    "correct": 4,
+    "explanation": "Hirschsprung disease results from disrupted rostrocaudal migration of neural crest cells, which normally form the enteric ganglia of the submucosal (Meissner) and myenteric (Auerbach) plexuses. The terminal rectum is affected and the aganglionic segment extends proximally for a variable distance, leaving a contracted segment with proximal dilatation (megacolon). Mesoderm and endoderm form the muscle layers and epithelial lining of the gut but do not give rise to enteric ganglion cells.",
+    "reference": "StatPearls — Hirschsprung Disease",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK562142/",
+    "cognitive_level": "applying"
+  },
+  {
+    "id": 884,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "A horseshoe kidney is classically held back from ascending by which artery?",
+    "options": [
+      "Superior mesenteric artery",
+      "Inferior mesenteric artery",
+      "Celiac trunk",
+      "Renal artery",
+      "Common iliac artery"
+    ],
+    "correct": 1,
+    "explanation": "In horseshoe kidney the fused lower poles form an isthmus that is classically held back by the inferior mesenteric artery as the kidneys ascend, so the organ stays low in the abdomen. Because of the isthmus the kidneys also malrotate, so the ureters pass anterior to the isthmus. The superior mesenteric artery and celiac trunk arise higher up and do not obstruct the ascent, and horseshoe kidney is the most common renal fusion anomaly.",
+    "reference": "StatPearls — Horseshoe Kidney",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK431105/",
+    "cognitive_level": "recall"
+  },
+  {
+    "id": 885,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "Hypospadias results from incomplete fusion of which embryonic structures?",
+    "options": [
+      "Labioscrotal swellings",
+      "Genital tubercle",
+      "Urorectal septum",
+      "Urethral (urogenital) folds",
+      "Mesonephric ducts"
+    ],
+    "correct": 3,
+    "explanation": "Hypospadias results from incomplete fusion of the urethral folds on the ventral surface of the developing penis, leaving the urethral opening on the underside, most often at the glans or distal shaft. The folds normally fuse from proximal to distal under the influence of androgens. The labioscrotal swellings form the scrotum and the genital tubercle forms the penile body, while the urorectal septum divides the cloaca and the mesonephric ducts form internal genital structures.",
+    "reference": "StatPearls — Hypospadias",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK482122/",
+    "cognitive_level": "understanding"
+  },
+  {
+    "id": 886,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "Failure of fusion of which embryonic structures produces a bicornuate uterus?",
+    "options": [
+      "Mesonephric (Wolffian) ducts",
+      "Paramesonephric (Müllerian) ducts",
+      "Urogenital sinus",
+      "Genital tubercles",
+      "Ureteric buds"
+    ],
+    "correct": 1,
+    "explanation": "The uterus and upper vagina derive from the paramesonephric (Müllerian) ducts, whose caudal parts fuse in the midline to form a single uterovaginal canal. Incomplete fusion of the paired ducts produces a bicornuate uterus with two endometrial cavities, whereas failure of the midline septum to resorb produces a septate uterus instead. The mesonephric ducts regress in females apart from vestiges, and the urogenital sinus forms the lower vagina and urethra.",
+    "reference": "StatPearls — Embryology, Genitourinary",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK559309/",
+    "cognitive_level": "understanding"
+  },
+  {
+    "id": 887,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "Which fetal testicular cells secrete anti-Müllerian hormone?",
+    "options": [
+      "Leydig cells",
+      "Spermatogonia",
+      "Theca cells",
+      "Granulosa cells",
+      "Sertoli cells"
+    ],
+    "correct": 4,
+    "explanation": "Sertoli cells, which differentiate under the influence of the SRY gene, secrete anti-Müllerian hormone from about weeks 8 to 10, causing the paramesonephric ducts to regress. Leydig cells secrete testosterone from about week 9, which maintains the mesonephric ducts, and its conversion to dihydrotestosterone masculinises the external genitalia. Theca and granulosa cells are ovarian cell types and spermatogonia are germ cells, so none of them produces anti-Müllerian hormone.",
+    "reference": "StatPearls — Embryology, Genitourinary",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK559309/",
+    "cognitive_level": "recall"
+  },
+  {
+    "id": 888,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "Syndactyly results from failure of which process in the developing hand plate?",
+    "options": [
+      "Proliferation of the apical ectodermal ridge",
+      "Formation of extra digital rays",
+      "Apoptosis of interdigital tissue",
+      "Migration of neural crest cells",
+      "Ossification of the phalanges"
+    ],
+    "correct": 2,
+    "explanation": "Programmed cell death (apoptosis) of the interdigital mesenchyme between the digital rays normally separates the fingers and toes during the seventh and eighth weeks. Failure of this apoptosis leaves the digits webbed, producing syndactyly, which most often involves the third web space between the middle and ring fingers. Polydactyly instead reflects extra digital rays, and the apical ectodermal ridge drives limb outgrowth rather than digit separation.",
+    "reference": "StatPearls — Syndactyly",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK557704/",
+    "cognitive_level": "understanding"
+  },
+  {
+    "id": 889,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "What is the most common form of oesophageal atresia?",
+    "options": [
+      "Atresia without fistula",
+      "H-type fistula without atresia",
+      "Atresia with proximal fistula",
+      "Atresia with distal fistula",
+      "Atresia with proximal and distal fistulas"
+    ],
+    "correct": 3,
+    "explanation": "About 84% of cases are oesophageal atresia with a distal tracheoesophageal fistula (Gross type C), in which the upper oesophagus ends blindly and the lower segment connects to the trachea. It arises from faulty separation of the common foregut tube into trachea and oesophagus, and the distal fistula lets air pass into the stomach, which appears distended on a chest X-ray. Isolated atresia (about 8%) and H-type fistula (about 4%) are far less frequent, and atresia with a proximal fistula (about 1%) is the rarest.",
+    "reference": "StatPearls — Esophageal Atresia",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK560848/",
+    "cognitive_level": "recall"
+  },
+  {
+    "id": 890,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "In which part of the uterine tube do most tubal ectopic pregnancies implant?",
+    "options": [
+      "Ampulla",
+      "Isthmus",
+      "Infundibulum",
+      "Interstitial (intramural) part",
+      "Fimbriae"
+    ],
+    "correct": 0,
+    "explanation": "About 70% of tubal ectopic pregnancies implant in the ampulla, the widest part of the uterine tube. The ampulla is also the usual site of fertilisation, so an embryo retained by tubal damage, for example after pelvic infection, often implants there. The isthmus, infundibulum, fimbriae and interstitial part account for far fewer tubal ectopic pregnancies.",
+    "reference": "StatPearls — Anatomy, Abdomen and Pelvis: Fallopian Tubes",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK547660/",
+    "cognitive_level": "recall"
   }
 ]
