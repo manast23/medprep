@@ -16638,7 +16638,7 @@
       "Labioscrotal swellings",
       "Genital tubercle",
       "Urorectal septum",
-      "Urethral (urogenital) folds",
+      "Urethral folds",
       "Mesonephric ducts"
     ],
     "correct": 3,
@@ -16655,7 +16655,7 @@
     "question": "Failure of fusion of which embryonic structures produces a bicornuate uterus?",
     "options": [
       "Mesonephric (Wolffian) ducts",
-      "Paramesonephric (Müllerian) ducts",
+      "Paramesonephric ducts",
       "Urogenital sinus",
       "Genital tubercles",
       "Ureteric buds"
