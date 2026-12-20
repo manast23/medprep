@@ -5,6 +5,16 @@
 
 ---
 
+## 0. READ FIRST — Current Status & How We Work (updated Dec 2026)
+
+**Bank now:** 890 questions, 8 subjects, 77 subtopics (Anatomy 125, Physiology 121, Forensic Medicine 116, Pathology 110, Pharmacology 110, Microbiology 110, Biochemistry 110, Community Medicine 88). Sections 7-9 below describe older states; the Dec 2026 sections at the end of this file are the newest. Newest standards: 5 options for all NEW questions, exactly 3-sentence explanations everywhere, cognitive-level ratios in Section 6a.
+
+**Where the latest rules live:** 5-option rule (Section 6a), Autopilot batch procedure (Section 10a), Year 1 coverage plan and Anatomy gap-fill (near the end), Marketing and content plan (Section 12). Do not ask the founder to re-explain these; follow them.
+
+**Working style of the founder (Anas):** short messages; prefers a clear recommendation with reasoning, then decides; when he says "decide yourself / just do it", act without further questions and report briefly afterwards. Wants honest limits, not overclaiming. Pastes a fresh GitHub PAT each session; never store it, delete it from the sandbox when done and remind him to revoke it.
+
+---
+
 ## 1. What is MedPrep?
 
 MedPrep is a medical MCQ practice web app for medical students. It tests **basic factual and conceptual knowledge the way a real university subject exam does** — not clinical reasoning, not licensing-exam-style integrated vignettes.
@@ -425,6 +435,27 @@ Any fixes found are pushed as a normal commit, and the QA pass itself (what was 
 
 ---
 
+## 10a. Autopilot Batch Procedure (added Dec 2026 — follow this for every new-question batch)
+
+**Mode:** If the founder says "write and push, don't show me", do not paste questions in chat. Write, validate, push, then report briefly (IDs, counts, commits, anything flagged). Otherwise default to showing questions for review before pushing (Section 10).
+
+**Steps**
+1. Fetch this doc and `data/questions.json` live (use `Accept: application/vnd.github.raw+json`; base64 `content` no longer works, file is >1 MB). Confirm the file round-trips: `json.dumps(data, ensure_ascii=False, indent=2) == raw` so commits make minimal diffs.
+2. Pick topics from the syllabus gap list (Section "Year 1 coverage plan"). Scan the WHOLE bank by regex for the planned facts to avoid duplicates, across subjects, before writing.
+3. Write to Section 6 / 6a: 5 options; exactly 3-sentence explanation (why right, reinforcing mechanism, why the main distractor is wrong); stem 15-25 words with a one-line trigger at most for Anatomy/Physiology/Biochemistry, direct fact statements for para-clinical subjects; no EXCEPT/NOT; no always/never/usually/often in stems; no vague words (commonly/frequently/rarely/may) in options; homogeneous parallel options; correct option NOT the longest (check it); no all/none of the above; no cross-item cueing (don't let one item's wording give away another's answer, e.g. repeating a rare term across neighbours); no cross-subject dressing.
+4. Cognitive mix per batch follows the Section 6a table for the subject group (pre-clinical target 45-55% recall / 35-45% understanding / 10-15% applying). Keep `applying` to about 1 in 10 for Anatomy/Physiology/Biochemistry. `type: "clinical"` only for a genuine one-line trigger and only in those three subjects.
+5. Spread correct-answer positions evenly across A-E within the batch.
+6. References: StatPearls / NCBI Bookshelf / MSD Manual / Radiopaedia only. Verify each via web search; the NBK URL must actually appear in search results (or in a StatPearls reference list citing it). The sandbox cannot reach ncbi.nlm.nih.gov and `web_fetch` refuses URLs not already seen, so never construct or guess an NBK ID. If only a statpearls.com URL appears, find the Bookshelf URL or use a verified related NBK page that genuinely supports the fact. Use the format `"StatPearls — Title"` for `reference` and a trailing-slash Bookshelf URL. Numbers in explanations must match the cited source (e.g. oesophageal atresia with distal fistula is ~84% in StatPearls, not 85%); delete any claim the source does not support.
+7. Validate programmatically before pushing: ids sequential from current max+1 and unique; 5 distinct options; `correct` index matches the intended option; explanation sentence count == 3 (splitter must not break on e.g./i.e./vs.); correct option not the longest; no negatives; cognitive and position counts; type rules; `reference_url` present.
+8. Independent re-derivation: re-answer each question from scratch without looking at `correct`, and confirm the explanation actually supports it.
+9. Push: GET fresh SHA immediately before each PUT (never reuse); PUT with a descriptive commit message; fixes go in their own commit, separate from content commits. Re-fetch afterwards and confirm count and ids.
+10. Update this doc after every batch or policy change (progress, reference list, anything unusual). Run the dedicated QA pass after every 20 new questions (Section 9a / 10).
+11. The sandbox can reset between turns: do each batch in one go, and never rely on files persisting. Delete the stored token at the end of the turn.
+
+**New subtopics:** the app derives subtopic lists from the data (`pages/index.js`), so adding a subtopic needs no code change. Subtopic names are free text, so keep spelling identical across all questions of that subtopic.
+
+---
+
 ## 11. Monetization Plan (Future, unchanged)
 
 Phase 1 — Free launch. Phase 2 — Freemium (free tier limited/day, paid tier full bank + timed mode + progress tracking). Phase 3 — Scale (annual plan, subject packs, institutional access).
@@ -504,3 +535,21 @@ Requested after launch prep: a medium batch (~50–100) spread across all 8 subj
 - The app builds subtopic lists from the data, so a new subtopic needs no code change.
 
 **Next:** remaining embryology groups (neural crest/pharyngeal arches, cardiac development, respiratory, skin/breast, general embryology), then Upper Limb gaps (~25), then Lower Limb, Head & Neck, Thorax, Abdomen applied gaps, and neuroanatomy gaps. Run the dedicated QA pass after every 20 new questions.
+
+---
+
+## 12. Marketing & Content Plan (added Dec 2026)
+
+**Audience decision:** first target medical college students (Year 1 first). Exam-prep graduates (NRE/FMG) expect exam-targeted questions and are hard to win trust with, so they are a later side channel; if used, frame honestly as "basic-science revision following the NRE syllabus topics", never "NRE-style questions" (the bank is factual/conceptual recall by design, Section 2).
+
+**Channels (priority):** WhatsApp class groups and class representatives; a Telegram "Question of the Day" channel; Instagram (carousels and short reels); Facebook student groups (help first, link only where rules allow); YouTube long-form later. Skip TikTok/Reddit for now. WeChat only for sharing links in groups if the audience is at universities in China. Tag every channel link (`?utm_source=...`) and read results in Vercel Analytics and Search Console.
+
+**Content types:** (1) question-of-the-day carousels and videos generated from the bank; (2) topic weeks matched to what Year 1 is studying; (3) 30-45 s explainer reels in the founder's own voice (hook with the question, 5 s think time, 3-sentence explanation read aloud, "link in bio"); (4) mistake posts built from explanations; (5) pre-exam revision packs; (6) 20-30 min YouTube solve-along sessions (screen recording of the app, chapters per question), each cut into 5-8 shorts. Long-form needs enough questions per topic, which is why coverage work comes first.
+
+**Generated-asset spec (assets are produced in the Claude sandbox with Python/PIL/ffmpeg; the scripts are not stored in the repo):** brand colours from Section 3 (background gradient #064e3b to #022c22 to near-black, green #10b981, mint #95d3ba), Inter font, header "MEDPREP" plus "SUBJECT · SUBTOPIC". Carousel 1080x1350, 5 slides: question with options; answer highlighted; "why it's right" (sentences 1-2); "why not the others" (sentence 3); call to action ("Test yourself on the whole topic ... link in bio", "Save this post for revision"). Video 1080x1920 about 40 s, silent (add Instagram's licensed music when posting): question with 5 s then 1 s countdown frames, answer reveal, one explanation sentence per frame, call to action. Week-1 batch used Upper Limb questions 11, 16, 20 (carousels) and 17, 12 (videos).
+
+**Claims allowed on posts:** every question has a source link; clear 3-sentence explanations; practise topic by topic. Do not claim "free" or exam-style unless confirmed. Do not copy textbook or Google images (copyright); use own sketches or openly licensed images with attribution.
+
+**Effort budget:** about 20-30 minutes a day from the founder; Claude writes copy, calendars and graphics, and cannot post, join groups or record. Expect slow growth (first ~100 users from personal network and groups).
+
+**Open items:** custom domain then move hard-coded URLs (OG tags, sitemap, robots.txt, Search Console) and set up GA4; AdSense after domain and traffic, with Privacy Policy update; check whether the quiz can deep-link straight to a subtopic and how it behaves when a subtopic has fewer questions than the quiz length (`pages/quiz.js`); thin subtopics (all Forensic Medicine subtopics under 10 questions; a few Physiology/Pathology/Pharmacology/Community subtopics at 7-8); captions and the 30-day calendar still to be written; pilot with one class once the university and year are known.
