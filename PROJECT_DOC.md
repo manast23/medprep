@@ -11,6 +11,8 @@
 
 **Where the latest rules live:** 5-option rule (Section 6a), Autopilot batch procedure (Section 10a), Year 1 coverage plan and Anatomy gap-fill (near the end), Marketing and content plan (Section 12). Do not ask the founder to re-explain these; follow them.
 
+**STANDING RULE — KEEP THIS FILE CURRENT:** Whenever a new point, decision, rule, preference, plan or lesson is made or discussed in a session (even a small one), write it into this file in that same session, in the right section, and push it. Do this without being asked. Do not wait for the end of the session. If no GitHub token is available in that session, say so plainly, list the pending doc updates in the reply, and push them as soon as a token is pasted. Before ending any session, check: "did we decide anything that is not yet in this file?"
+
 **Working style of the founder (Anas):** short messages; prefers a clear recommendation with reasoning, then decides; when he says "decide yourself / just do it", act without further questions and report briefly afterwards. Wants honest limits, not overclaiming. Pastes a fresh GitHub PAT each session; never store it, delete it from the sandbox when done and remind him to revoke it.
 
 ---
@@ -431,7 +433,7 @@ With all three remaining tasks complete, the question bank (800 questions, 8 sub
 
 Any fixes found are pushed as a normal commit, and the QA pass itself (what was checked, what if anything was fixed) is noted in this document under the relevant subject's progress table.
 
-**This document:** Updated and pushed to the repo immediately after any of: completing a subtopic/subject batch, a standard/policy correction, a roadmap change, or a QA pass. Treat it as living documentation, not a session summary.
+**This document:** Updated and pushed to the repo immediately after any of: completing a subtopic/subject batch, a standard/policy correction, a roadmap change, a QA pass, or ANY new decision, rule, preference, plan or point discussed with the founder (see the standing rule in Section 0). Treat it as living documentation, not a session summary.
 
 ---
 
