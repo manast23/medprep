@@ -16741,5 +16741,195 @@
     "reference": "StatPearls — Anatomy, Abdomen and Pelvis: Fallopian Tubes",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK547660/",
     "cognitive_level": "recall"
+  },
+  {
+    "id": 891,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "Which pharyngeal arch gives rise to the stapes and the muscles of facial expression?",
+    "options": [
+      "First arch",
+      "Third arch",
+      "Fourth arch",
+      "Second arch",
+      "Sixth arch"
+    ],
+    "correct": 3,
+    "explanation": "The second pharyngeal arch (Reichert's cartilage) forms the stapes, the styloid process, the lesser horn and upper part of the body of the hyoid, and the muscles of facial expression, all supplied by the facial nerve (CN VII). The facial nerve's supply to these muscles reflects their origin from this arch. The first arch gives the muscles of mastication with the trigeminal nerve, the third arch gives stylopharyngeus with CN IX, and the fourth and sixth arches contribute the laryngeal cartilages and muscles.",
+    "reference": "StatPearls — Embryology, Craniofacial Growth, And Development",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK572156/",
+    "cognitive_level": "recall"
+  },
+  {
+    "id": 892,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "Treacher Collins syndrome is characterised by abnormal development of which pharyngeal arches?",
+    "options": [
+      "First and second arches",
+      "Second and third arches",
+      "Third and fourth arches",
+      "Fourth and sixth arches",
+      "First and third arches"
+    ],
+    "correct": 0,
+    "explanation": "Treacher Collins syndrome causes bilateral, symmetric abnormalities of the first and second pharyngeal arches and is commonly due to a TCOF1 mutation. The first arch forms the maxilla, mandible, malleus and incus, and the second forms the stapes and facial muscles, which explains the hypoplastic jaw, zygoma and ear malformations. The laryngeal cartilages derive from the fourth and sixth arches and are not the main sites of malformation in this syndrome.",
+    "reference": "StatPearls — Embryology, Craniofacial Growth, And Development",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK572156/",
+    "cognitive_level": "understanding"
+  },
+  {
+    "id": 893,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "DiGeorge syndrome results from abnormal development of which pharyngeal pouches?",
+    "options": [
+      "First and second pouches",
+      "Third and fourth pouches",
+      "Second and third pouches",
+      "Fourth and fifth pouches",
+      "First and fourth pouches"
+    ],
+    "correct": 1,
+    "explanation": "DiGeorge syndrome involves abnormal development of the third and fourth pharyngeal pouches, from which the thymus and the parathyroid glands originate. This explains the thymic hypoplasia with T-cell deficiency and the hypocalcaemia from parathyroid hypoplasia, usually in association with a 22q11.2 deletion. The first and second pouches form the auditory tube and middle ear cavity and the palatine tonsil, so they are not the source of these glands.",
+    "reference": "StatPearls — Embryology, Craniofacial Growth, And Development",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK572156/",
+    "cognitive_level": "understanding"
+  },
+  {
+    "id": 894,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "clinical",
+    "question": "A child has a cyst along the anterior border of the sternocleidomastoid. It most likely arises from persistence of which structure?",
+    "options": [
+      "Third pharyngeal pouch",
+      "Thyroglossal duct",
+      "Second pharyngeal pouch",
+      "Ultimobranchial body",
+      "Second pharyngeal cleft"
+    ],
+    "correct": 4,
+    "explanation": "Branchial cleft cysts arise from incomplete obliteration of the pharyngeal clefts, and second cleft lesions account for 90 to 95% of branchial cleft anomalies. The expanding second arch overlaps the second to fourth clefts and forms the cervical sinus, whose persistence produces a cyst along the anterior border of the sternocleidomastoid. Thyroglossal duct cysts lie in the midline and rise on tongue protrusion, so they differ from a lateral neck cyst.",
+    "reference": "StatPearls — Embryology, Craniofacial Growth, And Development",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK572156/",
+    "cognitive_level": "applying"
+  },
+  {
+    "id": 895,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "The external auditory meatus develops from which pharyngeal structure?",
+    "options": [
+      "First pharyngeal pouch",
+      "Second pharyngeal arch",
+      "First pharyngeal cleft",
+      "Third pharyngeal pouch",
+      "Fourth pharyngeal arch"
+    ],
+    "correct": 2,
+    "explanation": "The first pharyngeal cleft, an ectoderm-lined recess between the first and second arches, forms the external auditory meatus. The second to fourth clefts are overlapped by the expanding second arch and form the cervical sinus, which normally disappears. Pharyngeal pouches are lined by endoderm on the inside of the pharynx, so they do not form the external ear canal.",
+    "reference": "StatPearls — Embryology, Craniofacial Growth, And Development",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK572156/",
+    "cognitive_level": "recall"
+  },
+  {
+    "id": 896,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "The primary palate forms from the fusion of which structures?",
+    "options": [
+      "Medial nasal prominences",
+      "Lateral nasal prominences",
+      "Mandibular prominences",
+      "Maxillary prominences",
+      "Lateral lingual swellings"
+    ],
+    "correct": 0,
+    "explanation": "The primary palate forms from the fusion of the medial nasal prominences and makes up the anterior part of the palate. The secondary palate forms behind it later in development. The lateral nasal prominences form the sides of the nose, the mandibular prominences form the lower jaw, and the lateral lingual swellings form part of the tongue.",
+    "reference": "StatPearls — Embryology, Craniofacial Growth, And Development",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK572156/",
+    "cognitive_level": "recall"
+  },
+  {
+    "id": 897,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "Failure of which structures to fuse in the midline results in cleft palate?",
+    "options": [
+      "Lateral nasal prominences",
+      "Mandibular prominences",
+      "Frontonasal prominence",
+      "Nasal placodes",
+      "Palatine shelves"
+    ],
+    "correct": 4,
+    "explanation": "The palatine shelves are outgrowths of the maxillary prominences that grow downward, elevate and fuse in the midline by the end of the sixth week to form the secondary palate (hard palate), and failure of this fusion causes cleft palate. The nasal septum grows down to fuse with the secondary palate, dividing the nasal cavity into two. The lateral nasal prominences form the sides of the nose and the mandibular prominences form the lower jaw, so neither closes the palate.",
+    "reference": "StatPearls — Embryology, Craniofacial Growth, And Development",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK572156/",
+    "cognitive_level": "understanding"
+  },
+  {
+    "id": 898,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "Failure of which structures to fuse produces an ostium primum atrial septal defect?",
+    "options": [
+      "Septum primum and septum secundum",
+      "Bulbar and truncal ridges",
+      "Sinus venosus and right atrium",
+      "Septum primum and endocardial cushions",
+      "Muscular septum and endocardial cushions"
+    ],
+    "correct": 3,
+    "explanation": "The septum primum grows toward the atrioventricular endocardial cushions and normally fuses with them to close the ostium primum, and failure of this fusion leaves an ostium primum defect. It is the third most common type of atrial septal defect, after patent foramen ovale and ostium secundum defect, and it is associated with atrioventricular valve abnormalities. Failure of the septum primum and septum secundum to approximate produces a patent foramen ovale, and excessive resorption of the septum primum produces an ostium secundum defect.",
+    "reference": "StatPearls — Atrial Septal Defect",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK535440/",
+    "cognitive_level": "understanding"
+  },
+  {
+    "id": 899,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "Tetralogy of Fallot consists of right ventricular outflow obstruction, an overriding aorta, right ventricular hypertrophy and which other feature?",
+    "options": [
+      "Atrial septal defect",
+      "Ventricular septal defect",
+      "Patent ductus arteriosus",
+      "Coarctation of the aorta",
+      "Persistent truncus arteriosus"
+    ],
+    "correct": 1,
+    "explanation": "Classic tetralogy of Fallot comprises four anatomical alterations: a large, anteriorly malaligned ventricular septal defect, an overriding aorta, right ventricular outflow obstruction and secondary right ventricular hypertrophy. It is a conotruncal defect and the most common cyanotic congenital heart disease, with right-to-left shunting across the ventricular septal defect causing the desaturation. Atrial septal defect, patent ductus arteriosus, coarctation and persistent truncus arteriosus are not part of the classic tetrad.",
+    "reference": "StatPearls — Tetralogy of Fallot",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK513288/",
+    "cognitive_level": "recall"
+  },
+  {
+    "id": 900,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "The bones of the face (viscerocranium) derive mainly from which tissue?",
+    "options": [
+      "Paraxial mesoderm",
+      "Surface ectoderm",
+      "Neural crest mesenchyme",
+      "Pharyngeal endoderm",
+      "Lateral plate mesoderm"
+    ],
+    "correct": 2,
+    "explanation": "The bones of the face (viscerocranium) are derived primarily from neural crest mesenchyme. Neural crest cells migrate into the pharyngeal arches and frontonasal prominence to form the bones of the skull and jaw, the ear ossicles and the head and neck cartilages. Within the arches, mesoderm forms the muscles, ectoderm covers the outer surface and endoderm lines the inner surface.",
+    "reference": "StatPearls — Embryology, Craniofacial Growth, And Development",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK572156/",
+    "cognitive_level": "recall"
   }
 ]
