@@ -7,7 +7,7 @@
 
 ## 0. READ FIRST — Current Status & How We Work (updated Dec 2026)
 
-**Bank now:** 890 questions, 8 subjects, 77 subtopics (Anatomy 125, Physiology 121, Forensic Medicine 116, Pathology 110, Pharmacology 110, Microbiology 110, Biochemistry 110, Community Medicine 88). Sections 7-9 below describe older states; the Dec 2026 sections at the end of this file are the newest. Newest standards: 5 options for all NEW questions, exactly 3-sentence explanations everywhere, cognitive-level ratios in Section 6a.
+**Bank now:** 900 questions, 8 subjects, 77 subtopics (Anatomy 135, Physiology 121, Forensic Medicine 116, Pathology 110, Pharmacology 110, Microbiology 110, Biochemistry 110, Community Medicine 88). Sections 7-9 below describe older states; the Dec 2026 sections at the end of this file are the newest. Newest standards: 5 options for all NEW questions, exactly 3-sentence explanations everywhere, cognitive-level ratios in Section 6a.
 
 **Where the latest rules live:** 5-option rule (Section 6a), Autopilot batch procedure (Section 10a), Year 1 coverage plan and Anatomy gap-fill (near the end), Marketing and content plan (Section 12). Do not ask the founder to re-explain these; follow them.
 
@@ -536,7 +536,13 @@ Requested after launch prep: a medium batch (~50–100) spread across all 8 subj
 - QA: duplicate scan across the whole bank (no overlap on tested facts); correct-answer re-derivation; format checks. A separate commit shortened the correct options in IDs 885 and 886 to avoid a length cue.
 - The app builds subtopic lists from the data, so a new subtopic needs no code change.
 
-**Next:** remaining embryology groups (neural crest/pharyngeal arches, cardiac development, respiratory, skin/breast, general embryology), then Upper Limb gaps (~25), then Lower Limb, Head & Neck, Thorax, Abdomen applied gaps, and neuroanatomy gaps. Run the dedicated QA pass after every 20 new questions.
+**Embryology batch 2 (IDs 891-900, `subtopic: "Embryology"`):** second-arch derivatives, Treacher Collins (arches 1 and 2), DiGeorge (pouches 3 and 4), lateral neck cyst (second cleft), external auditory meatus (first cleft), primary palate (medial nasal prominences), cleft palate (palatine shelves), ostium primum ASD, tetralogy of Fallot components, facial skeleton from neural crest. Mix 5 recall / 4 understanding / 1 applying, 9 factual + 1 clinical, 2 correct answers per letter. References: NBK572156 StatPearls "Embryology, Craniofacial Growth, And Development" (8 questions), NBK535440 Atrial Septal Defect, NBK513288 Tetralogy of Fallot. The thyroglossal cyst topic was dropped because ID 77 already covers it. The DiGeorge embryology item is a different angle from ID 515 (Microbiology, immunodeficiency).
+
+**QA pass #1 (IDs 881-900, Dec 2026):** format checks (5 options, 3-sentence explanations, sequential ids, Bookshelf references), cross-item cue scan (no answer text appears in another item's stem), duplicate-answer scan (none), cognitive mix 10 recall / 8 understanding / 2 applying (50/40/10), correct-answer positions even (4 per letter). One length cue found (ID 900, correct option 1 character longer than the longest distractor) and fixed in a separate commit. Next dedicated QA pass is due after another 20 new questions.
+
+**Decision (Dec 2026):** founder chose to write questions before the launch kit (captions, bios, class-rep message); the week-1 posts are made but not yet captioned.
+
+**Next:** remaining embryology groups (gut and urogenital beyond batch 1: atresias, malrotation, pyloric stenosis, renal agenesis, cryptorchidism, disorders of sex development; musculoskeletal: polydactyly, clubfoot, hip dysplasia; respiratory development and surfactant; skin and breast; general embryology: twins, placenta, teratogens, IVF; neural tube defects; cardiac: transposition, PDA, coarctation, truncus; cleft lip), then Upper Limb gaps (~25), then Lower Limb, Head & Neck, Thorax, Abdomen applied gaps, and neuroanatomy gaps. Run the dedicated QA pass after every 20 new questions.
 
 ---
 
