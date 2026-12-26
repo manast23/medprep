@@ -571,3 +571,17 @@ Requested after launch prep: a medium batch (~50–100) spread across all 8 subj
 **Effort budget:** about 20-30 minutes a day from the founder; Claude writes copy, calendars and graphics, and cannot post, join groups or record. Expect slow growth (first ~100 users from personal network and groups).
 
 **Open items:** custom domain then move hard-coded URLs (OG tags, sitemap, robots.txt, Search Console) and set up GA4; AdSense after domain and traffic, with Privacy Policy update; check whether the quiz can deep-link straight to a subtopic and how it behaves when a subtopic has fewer questions than the quiz length (`pages/quiz.js`); thin subtopics (all Forensic Medicine subtopics under 10 questions; a few Physiology/Pathology/Pharmacology/Community subtopics at 7-8); captions and the 30-day calendar still to be written; pilot with one class once the university and year are known.
+
+---
+
+## 13. Automating Question Writing (researched Dec 2026 — PROPOSAL, not yet built)
+
+**Goal (founder):** the agent reads the SOPs and writes question batches in the background without the founder opening a chat, even when his laptop is off.
+
+**Options found in official docs (verify current limits before relying on them):**
+1. **Cloud scheduled tasks in Claude Code (formerly "routines")**, https://code.claude.com/docs/en/routines : created at claude.ai/code/routines or with `/schedule`; run on Anthropic-managed cloud, so they run with the laptop closed; need a plan with Claude Code on the web (Pro/Max/Ultra/Team/Enterprise); research preview; minimum interval 1 hour; daily run allowance per account; each run clones the repo and pushes to `claude/`-prefixed branches by default (pushing to existing branches needs an explicit permission); runs autonomously with no approval prompts; environment variables are visible to anyone using the environment.
+2. **Claude Code GitHub Action** (`anthropics/claude-code-action@v1`), https://code.claude.com/docs/en/github-actions : runs on GitHub-hosted runners on a `schedule:` cron with a `prompt`; auth by `ANTHROPIC_API_KEY` (pay per token) or `CLAUDE_CODE_OAUTH_TOKEN` (subscription); costs GitHub Actions minutes plus tokens; scheduled workflows only run from the default branch; schedule is disabled in public repos after 60 days without repo activity; cap with `--max-turns` and timeouts.
+
+**Design decisions to make it safe:** (a) the agent works on a branch or PR, never straight to main, because main deploys to students via Vercel; (b) a plain-Python validator (format, 5 options, 3-sentence explanations, duplicate and cue scans, ids, concept field) runs on the PR; (c) founder reviews and merges about weekly; (d) each run writes about 10 questions and logs itself here; (e) every run starts with no chat memory, so everything it needs must be in the repo: the SOPs (this file, plus a short `CLAUDE.md` pointing here), the syllabus as text (currently only in the Claude project files, not in the repo), a next-topics queue, and coverage tracking by `concept`; (f) chat sessions and the automation must not write to `data/questions.json` at the same time (merge conflicts on ids); (g) reference verification needs web access to NCBI from the run environment and must be tested.
+
+**Status:** nothing built yet. Recommended first step is preparing the repo (CLAUDE.md, validator, syllabus text, queue file), then the founder creates the scheduled task at claude.ai/code/routines.
