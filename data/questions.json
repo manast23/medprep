@@ -16931,5 +16931,195 @@
     "reference": "StatPearls — Embryology, Craniofacial Growth, And Development",
     "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK572156/",
     "cognitive_level": "recall"
+  },
+  {
+    "id": 901,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "Which description fits the contents of a meningomyelocele sac?",
+    "options": [
+      "Meninges and CSF only",
+      "Exposed neural tissue without meninges or skin",
+      "Meninges, CSF and neural tissue",
+      "Fat and fibrous tissue only",
+      "Intact cord and meninges within the canal"
+    ],
+    "correct": 2,
+    "explanation": "A meningomyelocele (myelomeningocele) results from failed closure of the neural tube during primary neurulation, producing a cystic sac of meninges that contains cerebrospinal fluid and neural tissue, including spinal cord and nerve roots, protruding through a bone and skin defect. Because neural tissue lies within the sac, the lesion typically causes neurological deficits below its level, which is the key difference from a simple meningocele. A meningocele contains meninges and CSF only, myeloschisis leaves neural tissue exposed without meninges or skin, and spina bifida occulta involves no herniation.",
+    "reference": "StatPearls — Spinal Dysraphism and Myelomeningocele",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK557722/",
+    "cognitive_level": "understanding"
+  },
+  {
+    "id": 902,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "Congenital diaphragmatic hernia most directly causes which complication in the newborn?",
+    "options": [
+      "Pulmonary hypoplasia",
+      "Tracheomalacia",
+      "Hyaline membrane disease",
+      "Duodenal atresia",
+      "Transient tachypnoea of the newborn"
+    ],
+    "correct": 0,
+    "explanation": "Herniation of abdominal contents into the thorax interferes with the development of the lungs and causes varying degrees of pulmonary hypoplasia. Persistent pulmonary hypertension often accompanies it, and together they drive the respiratory failure seen in these newborns. Hyaline membrane disease is surfactant deficiency of prematurity, tracheomalacia is weakness of the tracheal wall, duodenal atresia is a failure of gut recanalisation and transient tachypnoea reflects delayed clearance of lung fluid, so none of them is the direct result of the diaphragmatic defect.",
+    "reference": "StatPearls — Bochdalek Hernia",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK539767/",
+    "cognitive_level": "recall"
+  },
+  {
+    "id": 903,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "A Bochdalek hernia results from failure of closure of which structures?",
+    "options": [
+      "Pleuropericardial membranes",
+      "Ventral mesogastrium",
+      "Cervical myotomes",
+      "Falciform ligament",
+      "Pleuroperitoneal membranes"
+    ],
+    "correct": 4,
+    "explanation": "The posterolateral parts of the diaphragm form from the pleuroperitoneal membranes, and the pleuroperitoneal canal (foramen of Bochdalek) normally closes around week 8, so failure of closure leaves a Bochdalek hernia. The right canal closes before the left, so about 85% of Bochdalek hernias are left-sided. The pleuropericardial membranes separate the pericardial and pleural cavities, the ventral mesogastrium forms the falciform ligament and the cervical myotomes supply the diaphragmatic muscle, so none of them closes this canal.",
+    "reference": "StatPearls — Bochdalek Hernia",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK539767/",
+    "cognitive_level": "understanding"
+  },
+  {
+    "id": 904,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "The mammary glands develop from ectodermal thickenings known as which structures?",
+    "options": [
+      "Apical ectodermal ridges",
+      "Mammary (milk) ridges",
+      "Neural folds",
+      "Gonadal ridges",
+      "Pharyngeal arches"
+    ],
+    "correct": 1,
+    "explanation": "The mammary glands develop from ectodermal thickenings called mammary ridges (milk ridges or milk lines), which appear on the chest around the 4th intercostal space and give rise to rudimentary mammary buds by the fifth week of gestation. The primary buds then grow downward and develop into secondary buds and mammary lobules over the following 7 weeks. The apical ectodermal ridge induces limb outgrowth, the neural folds form the neural tube and the gonadal ridges form the gonads, so none of them gives rise to breast tissue.",
+    "reference": "StatPearls — Anatomy, Thorax, Mammary Gland",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK547666/",
+    "cognitive_level": "recall"
+  },
+  {
+    "id": 905,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "Splitting of the inner cell mass of a single blastocyst typically produces which type of twins?",
+    "options": [
+      "Dichorionic diamniotic monozygotic twins",
+      "Monochorionic monoamniotic twins",
+      "Conjoined twins",
+      "Monochorionic diamniotic twins",
+      "Dizygotic twins"
+    ],
+    "correct": 3,
+    "explanation": "Splitting of the inner cell mass at the blastocyst stage, between about days 3 and 8 after fertilisation, produces monochorionic diamniotic twins that share one placenta but have separate amniotic sacs. Splitting earlier, within the first 3 days, produces dichorionic diamniotic twins, splitting between about days 8 and 13 produces monochorionic monoamniotic twins, and later splitting produces conjoined twins. Dizygotic twins arise from two separate zygotes and therefore have separate chorions and amnions, so they are not the result of splitting a single blastocyst.",
+    "reference": "StatPearls — Twin-to-Twin Transfusion Syndrome",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK563133/",
+    "cognitive_level": "understanding"
+  },
+  {
+    "id": 906,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "Transposition of the great arteries results from failure of which septum to spiral?",
+    "options": [
+      "Aorticopulmonary septum",
+      "Interventricular septum",
+      "Interatrial septum",
+      "Atrioventricular septum",
+      "Septum transversum"
+    ],
+    "correct": 0,
+    "explanation": "The aorticopulmonary (conotruncal) septum normally spirals to divide the truncus arteriosus and conus cordis into the aorta and pulmonary trunk, so that the aorta connects to the left ventricle and the pulmonary trunk to the right ventricle. In transposition of the great arteries the septum follows a straight rather than spiral course, so the aorta arises from the right ventricle and the pulmonary trunk from the left, creating parallel circulations. The interventricular, interatrial and atrioventricular septa partition the heart chambers and do not determine the connections of the great vessels, and the septum transversum forms the central tendon of the diaphragm.",
+    "reference": "StatPearls — Transposition of the Great Arteries",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK538434/",
+    "cognitive_level": "understanding"
+  },
+  {
+    "id": 907,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "clinical",
+    "question": "A 16-year-old phenotypic girl has primary amenorrhoea, breast development, scant pubic hair, a blind-ending vagina and a 46,XY karyotype. Which defect is most likely?",
+    "options": [
+      "5α-reductase 2 deficiency",
+      "Anti-Müllerian hormone receptor mutation",
+      "Androgen receptor mutation",
+      "Aromatase deficiency",
+      "LH receptor mutation"
+    ],
+    "correct": 2,
+    "explanation": "Complete androgen insensitivity syndrome results from loss-of-function mutations in the androgen receptor gene, so a 46,XY individual with functioning testes develops a female phenotype with a blind-ending vagina and no uterus. The testes still produce anti-Müllerian hormone, which regresses the Müllerian structures, while androgen resistance prevents development of the male internal and external genitalia. Breast development occurs at puberty because testosterone is aromatised to oestrogen, whereas 5α-reductase 2 deficiency virilises at puberty, an anti-Müllerian hormone receptor defect leaves a uterus in a male, and aromatase deficiency affects XX fetuses.",
+    "reference": "StatPearls — Androgen Insensitivity Syndrome",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK542206/",
+    "cognitive_level": "applying"
+  },
+  {
+    "id": 908,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "The maternal part of the placenta is formed by which structure?",
+    "options": [
+      "Decidua capsularis",
+      "Decidua parietalis",
+      "Villous chorion",
+      "Amnion",
+      "Decidua basalis"
+    ],
+    "correct": 4,
+    "explanation": "The maternal part of the placenta is formed by the decidua basalis, the part of the endometrium that lies deep to the implantation site. The fetal part is the villous chorion, whose branching villi are bathed in maternal blood without the two bloods mixing. The decidua capsularis covers the implantation site and the decidua parietalis lines the rest of the uterus, so neither forms the maternal part of the placenta, and the amnion is a fetal membrane.",
+    "reference": "StatPearls — Embryology, Placenta",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK551634/",
+    "cognitive_level": "recall"
+  },
+  {
+    "id": 909,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "What vessels does the normal umbilical cord contain?",
+    "options": [
+      "One artery and two veins",
+      "Two arteries and one vein",
+      "Two arteries and two veins",
+      "One artery and one vein",
+      "Three arteries and one vein"
+    ],
+    "correct": 1,
+    "explanation": "The normal umbilical cord contains two umbilical arteries and one umbilical vein surrounded by Wharton's jelly. The arteries carry deoxygenated fetal blood to the placenta, and the vein carries oxygenated blood back to the fetus. Embryonic structures regress near the end of the first trimester, leaving this arrangement, so the other combinations are not normal.",
+    "reference": "StatPearls — Embryology, Umbilical Cord",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK557490/",
+    "cognitive_level": "recall"
+  },
+  {
+    "id": 910,
+    "subject": "Anatomy",
+    "subtopic": "Embryology",
+    "type": "factual",
+    "question": "Secondary neurulation forms which part of the nervous system?",
+    "options": [
+      "Cerebellum",
+      "Dorsal root ganglia",
+      "Choroid plexus",
+      "Caudal spinal cord",
+      "Neurohypophysis"
+    ],
+    "correct": 3,
+    "explanation": "Secondary neurulation, which begins around day 28, forms the caudal spinal cord and the filum terminale from the tail bud (medullary cord) rather than by folding of the neural plate. Defects at this stage produce closed neural tube defects, such as lipomyelomeningocele and tethered cord, in which neural tissue is not exposed. The cerebellum, choroid plexus and neurohypophysis arise from the brain vesicles, and the dorsal root ganglia come from neural crest, so none of them forms by secondary neurulation.",
+    "reference": "StatPearls — Spinal Dysraphism and Myelomeningocele",
+    "reference_url": "https://www.ncbi.nlm.nih.gov/books/NBK557722/",
+    "cognitive_level": "recall"
   }
 ]
