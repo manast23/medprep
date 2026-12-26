@@ -588,4 +588,39 @@ Requested after launch prep: a medium batch (~50–100) spread across all 8 subj
 
 **Option 3 — free route with Google Gemini (discussed Dec 2026, not built):** a GitHub Actions workflow on a cron schedule runs a Python script that sends the SOP, the next-topics queue and existing questions to the Gemini API, runs the same validator, checks references by script against NCBI (HTTP fetch and keyword match, not by asking a model), and opens a PR for human review. Facts from Google's docs: the Gemini API has a free tier with free tokens on limited models and lower rate limits (limits change often, check ai.google.dev/gemini-api/docs/rate-limits); on the free tier Google may use prompts and responses to improve its products, which the paid tier does not; the API and AI Studio are available in Pakistan. Caveats: the quality of Gemini's medical MCQs against our SOP is untested; the Claude chat sandbox cannot reach Google's API, so the script can only be tested inside GitHub Actions; GitHub scheduled runs are best-effort. Plan if chosen: run a bake-off first (the same 10 topics written by Gemini and by Claude, scored with the validator plus founder review) before turning on a schedule. Human review of every PR stays mandatory.
 
+**Option 4 — manual hybrid (founder's proposal, Dec 2026):** the founder pastes the drafting prompt in Appendix A into Google AI Studio (free), has Gemini write a batch of about 10 questions as JSON, then pastes that JSON into a Claude chat to be checked. Claude then: validates the format against the SOP; checks cognitive mix, positions, cueing and duplicates against the whole bank; verifies each factual claim and finds or confirms a Bookshelf reference (Gemini supplies only `source_title` and `source_claim`, never URLs); fixes or drops weak items (and reports what was changed and why); assigns ids; pushes; and updates this file. Claude keeps a running tally of Gemini's error rates (format failures, factual errors, dropped items) to decide later whether to automate Gemini fully (Option 3). Free-tier caveat: Google may use AI Studio free-tier prompts to improve its products, which is acceptable because the prompt contains only the SOP and public medical facts. Final medical accuracy remains a shared responsibility: the founder (MBBS) skims every batch.
+
 **Status:** nothing built yet. Recommended first step is preparing the repo (CLAUDE.md, validator, syllabus text, queue file), then the founder creates the scheduled task at claude.ai/code/routines.
+
+---
+
+## Appendix A. Gemini Drafting Prompt (Option 4)
+
+Fill in the three placeholders (subject, subtopic, concepts) and paste into Google AI Studio. Keep this prompt in sync with Sections 6, 6a and 10a whenever those change.
+
+```
+You are a medical question writer for MedPrep, a free MCQ practice app for MBBS students. Write exactly 10 multiple-choice questions and return ONLY a JSON array (no commentary, no markdown fences).
+
+SUBJECT: {subject}
+SUBTOPIC: {subtopic}
+CONCEPTS TO COVER (one question per concept unless I say otherwise): {list of concepts}
+
+STYLE
+- Anatomy, Physiology, Biochemistry: direct fact, mechanism or identification questions. A "clinical" question may use a ONE-line trigger only (no staged cases).
+- Pathology, Pharmacology, Microbiology: direct fact questions only, no patient vignettes ("type" must be "factual").
+- Community Medicine, Forensic Medicine: direct fact or short applied questions.
+- Stems are one or two short sentences (about 8 to 25 words).
+
+FORMAT RULES
+1. Exactly 5 options, exactly one correct. "correct" is the zero-based index (0 to 4). Across the batch, spread the correct answers evenly over positions 0 to 4.
+2. Options must be plausible, grammatically parallel and similar in length. The correct option must NOT be the longest. No "all of the above", "none of the above" or "both A and B".
+3. No negative stems (NOT, EXCEPT, LEAST). No "always", "never", "usually" or "often" in stems. No vague words such as "commonly", "frequently", "rarely" or "may" in options.
+4. Each question tests ONE concept. No question's wording may give away another question's answer. Do not repeat the same correct answer across questions.
+5. "explanation" must be EXACTLY 3 sentences: (1) why the correct answer is right, (2) a key mechanism or fact that reinforces it, (3) why the main wrong options are wrong. No bullet points and no line breaks.
+6. Cognitive mix for the batch. Anatomy, Physiology, Biochemistry: recall 45-55%, understanding 35-45%, applying 10-15%. Pathology, Pharmacology, Microbiology, Community, Forensic: recall 30-40%, understanding 40-45%, applying 20-25%.
+7. Use only well-established facts from standard references (StatPearls, standard textbooks). Do not invent statistics, percentages or dates; if you are not sure of a number, leave it out. If sources commonly disagree on a fact, choose a different fact.
+8. Do not write image-based questions and do not include URLs.
+
+JSON FIELDS FOR EACH QUESTION
+"subject", "subtopic", "type" ("factual" or "clinical"), "question", "options" (array of 5 strings), "correct" (0 to 4), "explanation", "cognitive_level" ("recall", "understanding" or "applying"), "concept" (short kebab-case id, for example "erbs-palsy-roots"), "source_title" (the StatPearls article or textbook chapter you relied on), "source_claim" (one sentence from that source that supports the correct answer).
+```
