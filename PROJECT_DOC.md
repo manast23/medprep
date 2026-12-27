@@ -11,9 +11,11 @@
 
 **Where the latest rules live:** 5-option rule (Section 6a), Autopilot batch procedure (Section 10a), Year 1 coverage plan and Anatomy gap-fill (near the end), Marketing and content plan (Section 12). Do not ask the founder to re-explain these; follow them.
 
+**THIS REPOSITORY IS PUBLIC (checked Dec 2026): anyone can read this file and `data/questions.json`. Never put personal details, finances, business strategy, tokens or anything private here; keep those in the chat and project memory only. If paid content is ever planned, consider making the repository private first (Vercel can deploy private repositories).**
+
 **STANDING RULE — KEEP THIS FILE CURRENT:** Whenever a new point, decision, rule, preference, plan or lesson is made or discussed in a session (even a small one), write it into this file in that same session, in the right section, and push it. Do this without being asked. Do not wait for the end of the session. If no GitHub token is available in that session, say so plainly, list the pending doc updates in the reply, and push them as soon as a token is pasted. Before ending any session, check: "did we decide anything that is not yet in this file?"
 
-**Working style of the founder (Anas):** short messages; prefers a clear recommendation with reasoning, then decides; when he says "decide yourself / just do it", act without further questions and report briefly afterwards. Wants honest limits, not overclaiming. Pastes a fresh GitHub PAT each session; never store it, delete it from the sandbox when done and remind him to revoke it.
+**Working style of the founder:** short messages; prefers a clear recommendation with reasoning, then decides; when he says "decide yourself / just do it", act without further questions and report briefly afterwards. Wants honest limits, not overclaiming. Pastes a fresh GitHub PAT each session; never store it, delete it from the sandbox when done and remind him to revoke it.
 
 ---
 
@@ -647,6 +649,6 @@ JSON FIELDS FOR EACH QUESTION
 
 **Open item 4 — marketing assets:** the week-1 Instagram posts (three carousels from Upper Limb ids 11, 16, 20 and two videos from ids 17 and 12) were generated in a chat sandbox and exist only there; they would need regenerating from the spec in Section 12. Captions, bios and the class-representative message are not written yet.
 
-**Parked, not for this repo unless the founder asks:** he is weighing other income options (for example a CPC exam-prep product, where AMA CPT licensing is a risk, and a free ICD-10-CM Excludes-note checker built from CDC's public-domain Tabular List XML). No MedPrep changes were requested for these.
+**Out of scope here:** other ideas discussed outside MedPrep are deliberately not recorded in this file because the repository is public.
 
 **Recommended next steps, in order:** (1) founder decides whether to fix and push the eight usable Gemini questions (re-paste the JSON) or to skip them; (2) write the next batch with `concept` tags, either remaining Embryology topics (Section "Next") or the Upper Limb gap questions (about 25: fractures of clavicle/radius/ulna/hamate, dislocations, rotator cuff, Dupuytren and hand infections, cannulation vessels, breast); (3) dedicated QA pass when ids reach 920; (4) get the pilot university and year, then write the launch kit; (5) decide on automation; (6) after the initial Anatomy phase, build the deferred quiz fixes; (7) token hygiene: use a fresh fine-grained token limited to this repo with a short expiry each session, delete it from the sandbox at the end, and revoke the old ones.
